@@ -1,0 +1,11 @@
+{
+  "model_type": "edge_mlp",
+  "threshold": 0.3319025933742523,
+  "comparison": "attack_score >= threshold",
+  "selected_on": "validation",
+  "criterion": "maximum binary F1",
+  "checkpoint_epoch": 1,
+  "checkpoint_sha256": "b781dec717a20e98065fbfc7c084e7a18302dd754a542653b1e923035e960aa0",
+  "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+  "graph_manifest_sha256": "7c63e5b8852d7e47685c71ef816cd05207922d0950042753632f039583944748"
+}

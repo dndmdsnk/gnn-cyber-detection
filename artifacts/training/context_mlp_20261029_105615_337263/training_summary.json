@@ -1,0 +1,32 @@
+{
+  "model_type": "context_mlp",
+  "parameter_count": 34274,
+  "last_completed_epoch": 6,
+  "best_epoch": 3,
+  "best_validation_average_precision": 0.8912339201140601,
+  "best_epoch_validation": {
+    "unweighted_cross_entropy": 0.02086550071755485,
+    "threshold": 0.5,
+    "precision": 0.3535602696924848,
+    "recall": 0.970216606498195,
+    "f1": 0.5182596119079185,
+    "false_positive_rate": 0.008606703639074566,
+    "roc_auc": 0.9959625870567717,
+    "average_precision": 0.8912339201140601,
+    "confusion_matrix": [
+      [
+        452806,
+        3931
+      ],
+      [
+        66,
+        2150
+      ]
+    ],
+    "confusion_matrix_layout": "[[TN, FP], [FN, TP]]",
+    "rows": 458953,
+    "attack_rows": 2216
+  },
+  "stopped_early": true,
+  "best_checkpoint": "D:\\gnn-cyber-detection\\artifacts\\training\\context_mlp_20261029_105615_337263\\best.pt"
+}

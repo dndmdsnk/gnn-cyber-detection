@@ -1,0 +1,3791 @@
+[
+  {
+    "original_record": "74",
+    "export_record": "74",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "128",
+    "export_record": "128",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "12.27817553281784"
+  },
+  {
+    "original_record": "134",
+    "export_record": "134",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "3.417045772075653"
+  },
+  {
+    "original_record": "135",
+    "export_record": "135",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "3.417045772075653"
+  },
+  {
+    "original_record": "137",
+    "export_record": "137",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "3.417045772075653"
+  },
+  {
+    "original_record": "138",
+    "export_record": "138",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "3.417045772075653"
+  },
+  {
+    "original_record": "140",
+    "export_record": "140",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "3.417045772075653"
+  },
+  {
+    "original_record": "141",
+    "export_record": "141",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "3.417045772075653"
+  },
+  {
+    "original_record": "142",
+    "export_record": "142",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "3.417045772075653"
+  },
+  {
+    "original_record": "143",
+    "export_record": "143",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "3.417045772075653"
+  },
+  {
+    "original_record": "145",
+    "export_record": "145",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "3.417045772075653"
+  },
+  {
+    "original_record": "146",
+    "export_record": "146",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "3.417045772075653"
+  },
+  {
+    "original_record": "147",
+    "export_record": "147",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "3.417045772075653"
+  },
+  {
+    "original_record": "148",
+    "export_record": "148",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "71",
+    "features_beyond_tolerance": "4",
+    "maximum_absolute_difference": "4.663160800933838"
+  },
+  {
+    "original_record": "152",
+    "export_record": "152",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "3.417045772075653"
+  },
+  {
+    "original_record": "153",
+    "export_record": "153",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "12.27817553281784"
+  },
+  {
+    "original_record": "155",
+    "export_record": "155",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "69",
+    "features_beyond_tolerance": "6",
+    "maximum_absolute_difference": "1.125395655632019"
+  },
+  {
+    "original_record": "157",
+    "export_record": "157",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "71",
+    "features_beyond_tolerance": "4",
+    "maximum_absolute_difference": "3.978397846221924"
+  },
+  {
+    "original_record": "158",
+    "export_record": "158",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "3.417045772075653"
+  },
+  {
+    "original_record": "159",
+    "export_record": "159",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "0.19433480501174927"
+  },
+  {
+    "original_record": "162",
+    "export_record": "162",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "69",
+    "features_beyond_tolerance": "6",
+    "maximum_absolute_difference": "1.0"
+  },
+  {
+    "original_record": "163",
+    "export_record": "163",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "69",
+    "features_beyond_tolerance": "6",
+    "maximum_absolute_difference": "1.0"
+  },
+  {
+    "original_record": "164",
+    "export_record": "164",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "69",
+    "features_beyond_tolerance": "6",
+    "maximum_absolute_difference": "1.0435504913330078"
+  },
+  {
+    "original_record": "165",
+    "export_record": "165",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "69",
+    "features_beyond_tolerance": "6",
+    "maximum_absolute_difference": "1.1714513301849365"
+  },
+  {
+    "original_record": "167",
+    "export_record": "167",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "69",
+    "features_beyond_tolerance": "6",
+    "maximum_absolute_difference": "1.0"
+  },
+  {
+    "original_record": "168",
+    "export_record": "168",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "69",
+    "features_beyond_tolerance": "6",
+    "maximum_absolute_difference": "1.0435504913330078"
+  },
+  {
+    "original_record": "169",
+    "export_record": "169",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "69",
+    "features_beyond_tolerance": "6",
+    "maximum_absolute_difference": "1.0"
+  },
+  {
+    "original_record": "170",
+    "export_record": "170",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "69",
+    "features_beyond_tolerance": "6",
+    "maximum_absolute_difference": "1.0"
+  },
+  {
+    "original_record": "171",
+    "export_record": "171",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "69",
+    "features_beyond_tolerance": "6",
+    "maximum_absolute_difference": "1.0"
+  },
+  {
+    "original_record": "172",
+    "export_record": "172",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "69",
+    "features_beyond_tolerance": "6",
+    "maximum_absolute_difference": "1.0"
+  },
+  {
+    "original_record": "175",
+    "export_record": "175",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "69",
+    "features_beyond_tolerance": "6",
+    "maximum_absolute_difference": "1.0934617519378662"
+  },
+  {
+    "original_record": "176",
+    "export_record": "176",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "71",
+    "features_beyond_tolerance": "4",
+    "maximum_absolute_difference": "1.0"
+  },
+  {
+    "original_record": "178",
+    "export_record": "178",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "69",
+    "features_beyond_tolerance": "6",
+    "maximum_absolute_difference": "1.0"
+  },
+  {
+    "original_record": "179",
+    "export_record": "179",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "71",
+    "features_beyond_tolerance": "4",
+    "maximum_absolute_difference": "1.0"
+  },
+  {
+    "original_record": "180",
+    "export_record": "180",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "69",
+    "features_beyond_tolerance": "6",
+    "maximum_absolute_difference": "1.0088269710540771"
+  },
+  {
+    "original_record": "181",
+    "export_record": "181",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "69",
+    "features_beyond_tolerance": "6",
+    "maximum_absolute_difference": "1.2576156854629517"
+  },
+  {
+    "original_record": "182",
+    "export_record": "182",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "69",
+    "features_beyond_tolerance": "6",
+    "maximum_absolute_difference": "1.0088269710540771"
+  },
+  {
+    "original_record": "188",
+    "export_record": "188",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "0.16364538669586182"
+  },
+  {
+    "original_record": "190",
+    "export_record": "190",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "74",
+    "features_beyond_tolerance": "1",
+    "maximum_absolute_difference": "0.01495504379272461"
+  },
+  {
+    "original_record": "191",
+    "export_record": "191",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "69",
+    "features_beyond_tolerance": "6",
+    "maximum_absolute_difference": "1.24376380443573"
+  },
+  {
+    "original_record": "192",
+    "export_record": "192",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "0.13792407512664795"
+  },
+  {
+    "original_record": "193",
+    "export_record": "193",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "0.14311373233795166"
+  },
+  {
+    "original_record": "195",
+    "export_record": "195",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "202",
+    "export_record": "202",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "297",
+    "export_record": "297",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "3.417045772075653"
+  },
+  {
+    "original_record": "298",
+    "export_record": "298",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "468",
+    "export_record": "468",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "1.934057891368866"
+  },
+  {
+    "original_record": "480",
+    "export_record": "480",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "1.934057891368866"
+  },
+  {
+    "original_record": "512",
+    "export_record": "512",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "1.934057891368866"
+  },
+  {
+    "original_record": "516",
+    "export_record": "516",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "524",
+    "export_record": "524",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "74",
+    "features_beyond_tolerance": "1",
+    "maximum_absolute_difference": "0.04393458366394043"
+  },
+  {
+    "original_record": "548",
+    "export_record": "548",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "74",
+    "features_beyond_tolerance": "1",
+    "maximum_absolute_difference": "0.1397184133529663"
+  },
+  {
+    "original_record": "550",
+    "export_record": "550",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "1.934057891368866"
+  },
+  {
+    "original_record": "554",
+    "export_record": "554",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "74",
+    "features_beyond_tolerance": "1",
+    "maximum_absolute_difference": "0.04393458366394043"
+  },
+  {
+    "original_record": "692",
+    "export_record": "692",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "0.8753938674926758"
+  },
+  {
+    "original_record": "1208",
+    "export_record": "1208",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "1766",
+    "export_record": "1766",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "2097",
+    "export_record": "2097",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "2159",
+    "export_record": "2159",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "2322",
+    "export_record": "2322",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "2758",
+    "export_record": "2758",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "3279",
+    "export_record": "3279",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "3428",
+    "export_record": "3428",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "4699",
+    "export_record": "4699",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "6022",
+    "export_record": "6022",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "7019",
+    "export_record": "7019",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "3.417045772075653"
+  },
+  {
+    "original_record": "7191",
+    "export_record": "7191",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "8122",
+    "export_record": "8122",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "9988",
+    "export_record": "9988",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "11346",
+    "export_record": "11346",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "13260",
+    "export_record": "13260",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "13824",
+    "export_record": "13824",
+    "protocol": "6",
+    "model_comparison_status": "invalid_duration_not_transformed",
+    "exact_equal_features": "",
+    "features_beyond_tolerance": "",
+    "maximum_absolute_difference": ""
+  },
+  {
+    "original_record": "14534",
+    "export_record": "14534",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "15439",
+    "export_record": "15439",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "15455",
+    "export_record": "15455",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "16853",
+    "export_record": "16853",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "16882",
+    "export_record": "16882",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "71",
+    "features_beyond_tolerance": "4",
+    "maximum_absolute_difference": "3.556619644165039"
+  },
+  {
+    "original_record": "16905",
+    "export_record": "16905",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "17607",
+    "export_record": "17607",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "18208",
+    "export_record": "18208",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "18882",
+    "export_record": "18882",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "12.27817553281784"
+  },
+  {
+    "original_record": "19964",
+    "export_record": "19964",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "21082",
+    "export_record": "21082",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "22994",
+    "export_record": "22994",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "24751",
+    "export_record": "24751",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "24856",
+    "export_record": "24856",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "24983",
+    "export_record": "24983",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "26943",
+    "export_record": "26943",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "28486",
+    "export_record": "28486",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "29050",
+    "export_record": "29050",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "29645",
+    "export_record": "29645",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "29696",
+    "export_record": "29696",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "12.27817553281784"
+  },
+  {
+    "original_record": "29719",
+    "export_record": "29719",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "0.8753938674926758"
+  },
+  {
+    "original_record": "32429",
+    "export_record": "32429",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "33415",
+    "export_record": "33415",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "6.044360458850861"
+  },
+  {
+    "original_record": "34402",
+    "export_record": "34402",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "35898",
+    "export_record": "35898",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "37238",
+    "export_record": "37238",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "38985",
+    "export_record": "38985",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "39344",
+    "export_record": "39344",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "42060",
+    "export_record": "42060",
+    "protocol": "6",
+    "model_comparison_status": "invalid_duration_not_transformed",
+    "exact_equal_features": "",
+    "features_beyond_tolerance": "",
+    "maximum_absolute_difference": ""
+  },
+  {
+    "original_record": "42189",
+    "export_record": "42189",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "42485",
+    "export_record": "42485",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "45064",
+    "export_record": "45064",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "46918",
+    "export_record": "46918",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "48872",
+    "export_record": "48872",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "51218",
+    "export_record": "51218",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "52698",
+    "export_record": "52698",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "54523",
+    "export_record": "54523",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "54598",
+    "export_record": "54598",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "3.417045772075653"
+  },
+  {
+    "original_record": "55383",
+    "export_record": "55383",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "55954",
+    "export_record": "55954",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "56686",
+    "export_record": "56686",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "58568",
+    "export_record": "58568",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "60572",
+    "export_record": "60572",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "63458",
+    "export_record": "63458",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "65380",
+    "export_record": "65380",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "67486",
+    "export_record": "67487",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "69292",
+    "export_record": "69293",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "71779",
+    "export_record": "71778",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "72173",
+    "export_record": "72172",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "73313",
+    "export_record": "73312",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "74175",
+    "export_record": "74174",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "74539",
+    "export_record": "74538",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "77632",
+    "export_record": "77633",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "78161",
+    "export_record": "78160",
+    "protocol": "6",
+    "model_comparison_status": "invalid_duration_not_transformed",
+    "exact_equal_features": "",
+    "features_beyond_tolerance": "",
+    "maximum_absolute_difference": ""
+  },
+  {
+    "original_record": "79175",
+    "export_record": "79174",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "79643",
+    "export_record": "79642",
+    "protocol": "6",
+    "model_comparison_status": "invalid_duration_not_transformed",
+    "exact_equal_features": "",
+    "features_beyond_tolerance": "",
+    "maximum_absolute_difference": ""
+  },
+  {
+    "original_record": "80313",
+    "export_record": "80312",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "81551",
+    "export_record": "81550",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "81636",
+    "export_record": "81637",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "82445",
+    "export_record": "82444",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "84700",
+    "export_record": "84701",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "87215",
+    "export_record": "87214",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "89152",
+    "export_record": "89153",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "90314",
+    "export_record": "90315",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "91341",
+    "export_record": "91340",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "92944",
+    "export_record": "92945",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "94410",
+    "export_record": "94411",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "95274",
+    "export_record": "95275",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "97122",
+    "export_record": "97123",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "99589",
+    "export_record": "99588",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "101171",
+    "export_record": "101170",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "103382",
+    "export_record": "103383",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "105795",
+    "export_record": "105794",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "107732",
+    "export_record": "107733",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "109984",
+    "export_record": "109985",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "111442",
+    "export_record": "111443",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "111444",
+    "export_record": "111445",
+    "protocol": "6",
+    "model_comparison_status": "invalid_duration_not_transformed",
+    "exact_equal_features": "",
+    "features_beyond_tolerance": "",
+    "maximum_absolute_difference": ""
+  },
+  {
+    "original_record": "111988",
+    "export_record": "111989",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "113238",
+    "export_record": "113239",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "114205",
+    "export_record": "114204",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "6.044360458850861"
+  },
+  {
+    "original_record": "114704",
+    "export_record": "114705",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "116828",
+    "export_record": "116829",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "119454",
+    "export_record": "119455",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "120530",
+    "export_record": "120531",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "123566",
+    "export_record": "123567",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "125234",
+    "export_record": "125235",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "125245",
+    "export_record": "125244",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "127706",
+    "export_record": "127707",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "129788",
+    "export_record": "129789",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "130540",
+    "export_record": "130541",
+    "protocol": "6",
+    "model_comparison_status": "invalid_duration_not_transformed",
+    "exact_equal_features": "",
+    "features_beyond_tolerance": "",
+    "maximum_absolute_difference": ""
+  },
+  {
+    "original_record": "130682",
+    "export_record": "130683",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "133121",
+    "export_record": "133123",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "134544",
+    "export_record": "134546",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "134674",
+    "export_record": "134672",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "136766",
+    "export_record": "136764",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "139267",
+    "export_record": "139265",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "139802",
+    "export_record": "139800",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "141257",
+    "export_record": "141259",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "143694",
+    "export_record": "143692",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "145043",
+    "export_record": "145041",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "145739",
+    "export_record": "145737",
+    "protocol": "6",
+    "model_comparison_status": "invalid_duration_not_transformed",
+    "exact_equal_features": "",
+    "features_beyond_tolerance": "",
+    "maximum_absolute_difference": ""
+  },
+  {
+    "original_record": "147658",
+    "export_record": "147656",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "149645",
+    "export_record": "149647",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "151671",
+    "export_record": "151669",
+    "protocol": "6",
+    "model_comparison_status": "invalid_duration_not_transformed",
+    "exact_equal_features": "",
+    "features_beyond_tolerance": "",
+    "maximum_absolute_difference": ""
+  },
+  {
+    "original_record": "152293",
+    "export_record": "152295",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "154418",
+    "export_record": "154416",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "155300",
+    "export_record": "155302",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "155729",
+    "export_record": "155731",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "156465",
+    "export_record": "156467",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "158095",
+    "export_record": "158093",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "159419",
+    "export_record": "159417",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "161742",
+    "export_record": "161740",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "163161",
+    "export_record": "163163",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "164266",
+    "export_record": "164264",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "166177",
+    "export_record": "166179",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "167293",
+    "export_record": "167295",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "167485",
+    "export_record": "167487",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "169742",
+    "export_record": "169740",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "171101",
+    "export_record": "171103",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "172079",
+    "export_record": "172077",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "173555",
+    "export_record": "173553",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "174044",
+    "export_record": "174046",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "174689",
+    "export_record": "174691",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "176754",
+    "export_record": "176752",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "178145",
+    "export_record": "178147",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "179373",
+    "export_record": "179375",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "180196",
+    "export_record": "180198",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "181044",
+    "export_record": "181046",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "181174",
+    "export_record": "181172",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "182559",
+    "export_record": "182557",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "183159",
+    "export_record": "183157",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "183491",
+    "export_record": "183489",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "184676",
+    "export_record": "184678",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "185245",
+    "export_record": "185247",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "185406",
+    "export_record": "185404",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "186201",
+    "export_record": "186203",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "187682",
+    "export_record": "187680",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "188484",
+    "export_record": "188486",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "188802",
+    "export_record": "188800",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "191050",
+    "export_record": "191048",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "191829",
+    "export_record": "191831",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "192240",
+    "export_record": "192242",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "193118",
+    "export_record": "193116",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "193924",
+    "export_record": "193926",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "195530",
+    "export_record": "195528",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "195903",
+    "export_record": "195901",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "196596",
+    "export_record": "196598",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "197929",
+    "export_record": "197930",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "198583",
+    "export_record": "198580",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "199035",
+    "export_record": "199032",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "200521",
+    "export_record": "200522",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "202047",
+    "export_record": "202044",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "202969",
+    "export_record": "202970",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "203370",
+    "export_record": "203369",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "203437",
+    "export_record": "203438",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "204027",
+    "export_record": "204024",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "204704",
+    "export_record": "204707",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "205853",
+    "export_record": "205854",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "206922",
+    "export_record": "206921",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "207670",
+    "export_record": "207669",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "208797",
+    "export_record": "208798",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "209087",
+    "export_record": "209084",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "12.27817553281784"
+  },
+  {
+    "original_record": "209667",
+    "export_record": "209664",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "209904",
+    "export_record": "209907",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "210932",
+    "export_record": "210935",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "212281",
+    "export_record": "212282",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "214017",
+    "export_record": "214018",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "215170",
+    "export_record": "215169",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "216507",
+    "export_record": "216504",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "218015",
+    "export_record": "218012",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "220172",
+    "export_record": "220175",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "221266",
+    "export_record": "221265",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "222699",
+    "export_record": "222696",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "222838",
+    "export_record": "222837",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "223878",
+    "export_record": "223877",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "226163",
+    "export_record": "226160",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "226480",
+    "export_record": "226483",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "227503",
+    "export_record": "227500",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "228159",
+    "export_record": "228156",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "229096",
+    "export_record": "229099",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "230953",
+    "export_record": "230954",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "232469",
+    "export_record": "232470",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "232790",
+    "export_record": "232789",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "233477",
+    "export_record": "233478",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "234806",
+    "export_record": "234805",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "235579",
+    "export_record": "235576",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "237287",
+    "export_record": "237284",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "238460",
+    "export_record": "238465",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "239588",
+    "export_record": "239593",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "240120",
+    "export_record": "240125",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "241787",
+    "export_record": "241786",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "241824",
+    "export_record": "241829",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "243919",
+    "export_record": "243918",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "244909",
+    "export_record": "244912",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "245549",
+    "export_record": "245552",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "246791",
+    "export_record": "246790",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "248092",
+    "export_record": "248097",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "248918",
+    "export_record": "248919",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "249888",
+    "export_record": "249893",
+    "protocol": "6",
+    "model_comparison_status": "invalid_duration_not_transformed",
+    "exact_equal_features": "",
+    "features_beyond_tolerance": "",
+    "maximum_absolute_difference": ""
+  },
+  {
+    "original_record": "250394",
+    "export_record": "250395",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "250573",
+    "export_record": "250576",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "250862",
+    "export_record": "250863",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "251877",
+    "export_record": "251880",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "252281",
+    "export_record": "252284",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "253444",
+    "export_record": "253449",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "253639",
+    "export_record": "253638",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "74",
+    "features_beyond_tolerance": "1",
+    "maximum_absolute_difference": "0.1354443021118641"
+  },
+  {
+    "original_record": "253990",
+    "export_record": "253991",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "254451",
+    "export_record": "254450",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "1.8227991461753845"
+  },
+  {
+    "original_record": "254872",
+    "export_record": "254877",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "256007",
+    "export_record": "256006",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "256232",
+    "export_record": "256237",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "256830",
+    "export_record": "256831",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "257240",
+    "export_record": "257245",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "257773",
+    "export_record": "257776",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "258554",
+    "export_record": "258555",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "260152",
+    "export_record": "260157",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "261419",
+    "export_record": "261418",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "262188",
+    "export_record": "262186",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "262891",
+    "export_record": "262897",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "263348",
+    "export_record": "263346",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "1.8227991461753845"
+  },
+  {
+    "original_record": "264393",
+    "export_record": "264399",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "264503",
+    "export_record": "264501",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "265577",
+    "export_record": "265583",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "266755",
+    "export_record": "266761",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "267889",
+    "export_record": "267895",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "269576",
+    "export_record": "269582",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "271047",
+    "export_record": "271045",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "272460",
+    "export_record": "272458",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "274039",
+    "export_record": "274037",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "274450",
+    "export_record": "274456",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "275251",
+    "export_record": "275257",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "275990",
+    "export_record": "275988",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "276974",
+    "export_record": "276972",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "278174",
+    "export_record": "278172",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "279327",
+    "export_record": "279325",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "280060",
+    "export_record": "280058",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "280495",
+    "export_record": "280493",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "281087",
+    "export_record": "281085",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "281190",
+    "export_record": "281188",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "282036",
+    "export_record": "282034",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "282536",
+    "export_record": "282542",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "282666",
+    "export_record": "282672",
+    "protocol": "6",
+    "model_comparison_status": "invalid_duration_not_transformed",
+    "exact_equal_features": "",
+    "features_beyond_tolerance": "",
+    "maximum_absolute_difference": ""
+  },
+  {
+    "original_record": "282916",
+    "export_record": "282914",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "283376",
+    "export_record": "283382",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "284113",
+    "export_record": "284119",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "284853",
+    "export_record": "284851",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "285153",
+    "export_record": "285159",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "286469",
+    "export_record": "286467",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "286678",
+    "export_record": "286676",
+    "protocol": "6",
+    "model_comparison_status": "invalid_duration_not_transformed",
+    "exact_equal_features": "",
+    "features_beyond_tolerance": "",
+    "maximum_absolute_difference": ""
+  },
+  {
+    "original_record": "287384",
+    "export_record": "287390",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "287477",
+    "export_record": "287475",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "288758",
+    "export_record": "288756",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "290263",
+    "export_record": "290261",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "291830",
+    "export_record": "291828",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "293629",
+    "export_record": "293627",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "295162",
+    "export_record": "295168",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "295854",
+    "export_record": "295852",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "296927",
+    "export_record": "296925",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "298218",
+    "export_record": "298224",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "298691",
+    "export_record": "298697",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "300145",
+    "export_record": "300151",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "300814",
+    "export_record": "300812",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "302114",
+    "export_record": "302120",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "303514",
+    "export_record": "303520",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "304521",
+    "export_record": "304527",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "305380",
+    "export_record": "305378",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "305570",
+    "export_record": "305576",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "306713",
+    "export_record": "306719",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "306860",
+    "export_record": "306858",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "307873",
+    "export_record": "307879",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "309130",
+    "export_record": "309136",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "310655",
+    "export_record": "310653",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "311205",
+    "export_record": "311203",
+    "protocol": "6",
+    "model_comparison_status": "invalid_duration_not_transformed",
+    "exact_equal_features": "",
+    "features_beyond_tolerance": "",
+    "maximum_absolute_difference": ""
+  },
+  {
+    "original_record": "312961",
+    "export_record": "312967",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "315581",
+    "export_record": "315579",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "317142",
+    "export_record": "317140",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "318472",
+    "export_record": "318478",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "319369",
+    "export_record": "319375",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "319972",
+    "export_record": "319970",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "321597",
+    "export_record": "321595",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "323756",
+    "export_record": "323754",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "324582",
+    "export_record": "324580",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "326297",
+    "export_record": "326303",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "328242",
+    "export_record": "328249",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "330547",
+    "export_record": "330552",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "331725",
+    "export_record": "331722",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "333793",
+    "export_record": "333798",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "334148",
+    "export_record": "334147",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "335168",
+    "export_record": "335175",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "335599",
+    "export_record": "335596",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "336480",
+    "export_record": "336487",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "341212",
+    "export_record": "341181",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "12.27817553281784"
+  },
+  {
+    "original_record": "344497",
+    "export_record": "344559",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "12.27817553281784"
+  },
+  {
+    "original_record": "347581",
+    "export_record": "407220",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "348129",
+    "export_record": "361217",
+    "protocol": "6",
+    "model_comparison_status": "invalid_duration_not_transformed",
+    "exact_equal_features": "",
+    "features_beyond_tolerance": "",
+    "maximum_absolute_difference": ""
+  },
+  {
+    "original_record": "348271",
+    "export_record": "526301",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "6.044360458850861"
+  },
+  {
+    "original_record": "353609",
+    "export_record": "359801",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "362907",
+    "export_record": "420760",
+    "protocol": "6",
+    "model_comparison_status": "invalid_duration_not_transformed",
+    "exact_equal_features": "",
+    "features_beyond_tolerance": "",
+    "maximum_absolute_difference": ""
+  },
+  {
+    "original_record": "363460",
+    "export_record": "363630",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "71",
+    "features_beyond_tolerance": "4",
+    "maximum_absolute_difference": "3.556619644165039"
+  },
+  {
+    "original_record": "368915",
+    "export_record": "398711",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "6.044360458850861"
+  },
+  {
+    "original_record": "377262",
+    "export_record": "422933",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "12.27817553281784"
+  },
+  {
+    "original_record": "378014",
+    "export_record": "378154",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "74",
+    "features_beyond_tolerance": "1",
+    "maximum_absolute_difference": "1.0303491353988647"
+  },
+  {
+    "original_record": "384041",
+    "export_record": "384248",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "386300",
+    "export_record": "453406",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "3.5204581022262573"
+  },
+  {
+    "original_record": "393702",
+    "export_record": "393843",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "71",
+    "features_beyond_tolerance": "4",
+    "maximum_absolute_difference": "3.556619644165039"
+  },
+  {
+    "original_record": "395491",
+    "export_record": "395585",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "3.417045772075653"
+  },
+  {
+    "original_record": "396665",
+    "export_record": "529611",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "400314",
+    "export_record": "393193",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "3.5204581022262573"
+  },
+  {
+    "original_record": "403077",
+    "export_record": "504440",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "406364",
+    "export_record": "515934",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "414684",
+    "export_record": "468679",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "3.417045772075653"
+  },
+  {
+    "original_record": "416963",
+    "export_record": "416747",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "421294",
+    "export_record": "472338",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "3.5204581022262573"
+  },
+  {
+    "original_record": "428695",
+    "export_record": "501903",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "74",
+    "features_beyond_tolerance": "1",
+    "maximum_absolute_difference": "0.2431241311132908"
+  },
+  {
+    "original_record": "430053",
+    "export_record": "429581",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "430247",
+    "export_record": "429781",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "433867",
+    "export_record": "480844",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "3.5204581022262573"
+  },
+  {
+    "original_record": "439316",
+    "export_record": "413205",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "442478",
+    "export_record": "441881",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "447039",
+    "export_record": "446629",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "447776",
+    "export_record": "338570",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "448770",
+    "export_record": "380183",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "1.214339792728424"
+  },
+  {
+    "original_record": "451866",
+    "export_record": "449907",
+    "protocol": "6",
+    "model_comparison_status": "invalid_duration_not_transformed",
+    "exact_equal_features": "",
+    "features_beyond_tolerance": "",
+    "maximum_absolute_difference": ""
+  },
+  {
+    "original_record": "453999",
+    "export_record": "505909",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "454327",
+    "export_record": "454131",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "74",
+    "features_beyond_tolerance": "1",
+    "maximum_absolute_difference": "1.0303491353988647"
+  },
+  {
+    "original_record": "456928",
+    "export_record": "434221",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "5.239844918251038"
+  },
+  {
+    "original_record": "460345",
+    "export_record": "460246",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "74",
+    "features_beyond_tolerance": "1",
+    "maximum_absolute_difference": "1.0303491353988647"
+  },
+  {
+    "original_record": "462445",
+    "export_record": "462386",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "1.594246506690979"
+  },
+  {
+    "original_record": "470556",
+    "export_record": "431847",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "1.594246506690979"
+  },
+  {
+    "original_record": "471118",
+    "export_record": "468686",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "14.100974678993225"
+  },
+  {
+    "original_record": "480166",
+    "export_record": "519897",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "483828",
+    "export_record": "406231",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "3.417045772075653"
+  },
+  {
+    "original_record": "484264",
+    "export_record": "508959",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "14.100974678993225"
+  },
+  {
+    "original_record": "484329",
+    "export_record": "484206",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "494394",
+    "export_record": "494418",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "3.417045772075653"
+  },
+  {
+    "original_record": "497484",
+    "export_record": "400121",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "3.417045772075653"
+  },
+  {
+    "original_record": "498268",
+    "export_record": "498283",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "498743",
+    "export_record": "498765",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "12.27817553281784"
+  },
+  {
+    "original_record": "503521",
+    "export_record": "456140",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "0.07490921020507812"
+  },
+  {
+    "original_record": "504106",
+    "export_record": "504314",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "74",
+    "features_beyond_tolerance": "1",
+    "maximum_absolute_difference": "1.0303491353988647"
+  },
+  {
+    "original_record": "507158",
+    "export_record": "397066",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "3.417045772075653"
+  },
+  {
+    "original_record": "509175",
+    "export_record": "509313",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "71",
+    "features_beyond_tolerance": "4",
+    "maximum_absolute_difference": "1.542670488357544"
+  },
+  {
+    "original_record": "512960",
+    "export_record": "438076",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "3.417045772075653"
+  },
+  {
+    "original_record": "515894",
+    "export_record": "516012",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "3.417045772075653"
+  },
+  {
+    "original_record": "522265",
+    "export_record": "522271",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "74",
+    "features_beyond_tolerance": "1",
+    "maximum_absolute_difference": "0.9563959836959839"
+  },
+  {
+    "original_record": "522333",
+    "export_record": "522337",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "0.15246784687042236"
+  },
+  {
+    "original_record": "523075",
+    "export_record": "365224",
+    "protocol": "0",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "2.872805595397949"
+  },
+  {
+    "original_record": "524871",
+    "export_record": "381562",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "72",
+    "features_beyond_tolerance": "3",
+    "maximum_absolute_difference": "1.594246506690979"
+  },
+  {
+    "original_record": "529634",
+    "export_record": "529661",
+    "protocol": "17",
+    "model_comparison_status": "model_feature_mismatches",
+    "exact_equal_features": "73",
+    "features_beyond_tolerance": "2",
+    "maximum_absolute_difference": "12.27817553281784"
+  }
+]

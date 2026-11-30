@@ -1,0 +1,170 @@
+[
+  {
+    "epoch": 1,
+    "epoch_seed": 43,
+    "training_weighted_cross_entropy": 0.2351158379020119,
+    "validation": {
+      "unweighted_cross_entropy": 0.00807454944100041,
+      "threshold": 0.5,
+      "precision": 0.7322097378277154,
+      "recall": 0.17644404332129965,
+      "f1": 0.2843636363636364,
+      "false_positive_rate": 0.0003130904656290163,
+      "roc_auc": 0.9972680483659047,
+      "average_precision": 0.7685190590667603,
+      "confusion_matrix": [
+        [
+          456594,
+          143
+        ],
+        [
+          1825,
+          391
+        ]
+      ],
+      "confusion_matrix_layout": "[[TN, FP], [FN, TP]]",
+      "rows": 458953,
+      "attack_rows": 2216
+    }
+  },
+  {
+    "epoch": 2,
+    "epoch_seed": 44,
+    "training_weighted_cross_entropy": 0.019415940217691094,
+    "validation": {
+      "unweighted_cross_entropy": 0.01072051083136681,
+      "threshold": 0.5,
+      "precision": 0.8349514563106796,
+      "recall": 0.970216606498195,
+      "f1": 0.8975161761636402,
+      "false_positive_rate": 0.0009305136216246987,
+      "roc_auc": 0.9964054657955168,
+      "average_precision": 0.8819372511398774,
+      "confusion_matrix": [
+        [
+          456312,
+          425
+        ],
+        [
+          66,
+          2150
+        ]
+      ],
+      "confusion_matrix_layout": "[[TN, FP], [FN, TP]]",
+      "rows": 458953,
+      "attack_rows": 2216
+    }
+  },
+  {
+    "epoch": 3,
+    "epoch_seed": 45,
+    "training_weighted_cross_entropy": 0.015279169972973725,
+    "validation": {
+      "unweighted_cross_entropy": 0.02086550071755485,
+      "threshold": 0.5,
+      "precision": 0.3535602696924848,
+      "recall": 0.970216606498195,
+      "f1": 0.5182596119079185,
+      "false_positive_rate": 0.008606703639074566,
+      "roc_auc": 0.9959625870567717,
+      "average_precision": 0.8912339201140601,
+      "confusion_matrix": [
+        [
+          452806,
+          3931
+        ],
+        [
+          66,
+          2150
+        ]
+      ],
+      "confusion_matrix_layout": "[[TN, FP], [FN, TP]]",
+      "rows": 458953,
+      "attack_rows": 2216
+    }
+  },
+  {
+    "epoch": 4,
+    "epoch_seed": 46,
+    "training_weighted_cross_entropy": 0.015307156787332863,
+    "validation": {
+      "unweighted_cross_entropy": 0.01933213841981222,
+      "threshold": 0.5,
+      "precision": 0.35008025682182986,
+      "recall": 0.9842057761732852,
+      "f1": 0.5164574946720341,
+      "false_positive_rate": 0.008865058009313894,
+      "roc_auc": 0.9964266794905368,
+      "average_precision": 0.881899659903794,
+      "confusion_matrix": [
+        [
+          452688,
+          4049
+        ],
+        [
+          35,
+          2181
+        ]
+      ],
+      "confusion_matrix_layout": "[[TN, FP], [FN, TP]]",
+      "rows": 458953,
+      "attack_rows": 2216
+    }
+  },
+  {
+    "epoch": 5,
+    "epoch_seed": 47,
+    "training_weighted_cross_entropy": 0.013327256876777344,
+    "validation": {
+      "unweighted_cross_entropy": 0.011363767037727122,
+      "threshold": 0.5,
+      "precision": 0.6489883507050889,
+      "recall": 0.9553249097472925,
+      "f1": 0.7729098211025922,
+      "false_positive_rate": 0.0025069131688477174,
+      "roc_auc": 0.9956561973167553,
+      "average_precision": 0.8493726038660918,
+      "confusion_matrix": [
+        [
+          455592,
+          1145
+        ],
+        [
+          99,
+          2117
+        ]
+      ],
+      "confusion_matrix_layout": "[[TN, FP], [FN, TP]]",
+      "rows": 458953,
+      "attack_rows": 2216
+    }
+  },
+  {
+    "epoch": 6,
+    "epoch_seed": 48,
+    "training_weighted_cross_entropy": 0.008631565601362598,
+    "validation": {
+      "unweighted_cross_entropy": 0.012126871695528329,
+      "threshold": 0.5,
+      "precision": 0.5177935943060499,
+      "recall": 0.5252707581227437,
+      "f1": 0.521505376344086,
+      "false_positive_rate": 0.0023733570960968787,
+      "roc_auc": 0.992357382771744,
+      "average_precision": 0.5115193552974168,
+      "confusion_matrix": [
+        [
+          455653,
+          1084
+        ],
+        [
+          1052,
+          1164
+        ]
+      ],
+      "confusion_matrix_layout": "[[TN, FP], [FN, TP]]",
+      "rows": 458953,
+      "attack_rows": 2216
+    }
+  }
+]

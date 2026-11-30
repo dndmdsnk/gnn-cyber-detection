@@ -1,0 +1,16 @@
+{
+  "status": "local_checks_passed",
+  "native_v7_reference_pairs": 48,
+  "checks": [
+    "reversed export order",
+    "ambiguous signatures retained",
+    "unmatched signature reported",
+    "feature mutation detected",
+    "negative duration excluded from transformation",
+    "unexpected duplicate header rejected",
+    "post-alignment label summaries reconcile",
+    "changing labels does not change matching",
+    "Python syntax compilation"
+  ],
+  "full_tuesday_comparison_run_locally": false
+}

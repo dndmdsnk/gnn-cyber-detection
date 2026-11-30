@@ -1,0 +1,11 @@
+{
+  "status": "local_checks_passed",
+  "checks": [
+    "All 520 uploaded fragment bytes and source record hashes verified; 130 complete groups excluded from selected endpoints",
+    "Changed sample bytes, changed fragment bytes, unknown source frames and incomplete verification rejected",
+    "Selected fragmented endpoints, missing first/terminal fragments, conflicting duplicate payloads, gaps and wide IP-ID time spans rejected",
+    "Extractor preserved selected UDP and preceding TCP context bytes/order while verifying unrelated fragment omissions",
+    "Existing native 25-reference comparison, context-byte reproduction, mixed TCP/UDP deduplication, ambiguity and feature-perturbation checks passed"
+  ],
+  "native_windows_audit_executed_here": false
+}

@@ -1,0 +1,9 @@
+{
+  "java_compilation": "passed; host JDK21 source/target8",
+  "java_flow_core": "5 reference flows, 75/75 exactly equal float32 features each",
+  "udp_header_inputs": "Observed preceding TCP header values supplied to Java flow core; native PacketReader not executed locally",
+  "context_extraction_tests": "passed",
+  "mismatch_detection_test": "passed",
+  "windows_native_execution": "pending on user machine",
+  "full_exporter_compatibility_established": false
+}

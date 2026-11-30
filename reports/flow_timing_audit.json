@@ -1,0 +1,129 @@
+{
+  "totals": {
+    "input_rows": 2830743,
+    "invalid_duration_rows": 115,
+    "valid_duration_rows": 2830628,
+    "minute_only_timestamp_rows": 2300725,
+    "end_at_or_after_start_window_end": 85313,
+    "uncertainty_scenario_at_or_after_window_end": 576361,
+    "estimated_end_on_different_date": 0,
+    "uncertainty_scenario_on_different_date": 0
+  },
+  "invalid_duration_label_counts": {
+    "BENIGN": 115
+  },
+  "files": [
+    {
+      "file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "counts": {
+        "input_rows": 225745,
+        "invalid_duration_rows": 2,
+        "valid_duration_rows": 225743,
+        "minute_only_timestamp_rows": 225743,
+        "end_at_or_after_start_window_end": 6727,
+        "uncertainty_scenario_at_or_after_window_end": 50279,
+        "estimated_end_on_different_date": 0,
+        "uncertainty_scenario_on_different_date": 0
+      }
+    },
+    {
+      "file": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+      "counts": {
+        "input_rows": 286467,
+        "invalid_duration_rows": 36,
+        "valid_duration_rows": 286431,
+        "minute_only_timestamp_rows": 286431,
+        "end_at_or_after_start_window_end": 2732,
+        "uncertainty_scenario_at_or_after_window_end": 67034,
+        "estimated_end_on_different_date": 0,
+        "uncertainty_scenario_on_different_date": 0
+      }
+    },
+    {
+      "file": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+      "counts": {
+        "input_rows": 191033,
+        "invalid_duration_rows": 9,
+        "valid_duration_rows": 191024,
+        "minute_only_timestamp_rows": 191024,
+        "end_at_or_after_start_window_end": 3911,
+        "uncertainty_scenario_at_or_after_window_end": 41968,
+        "estimated_end_on_different_date": 0,
+        "uncertainty_scenario_on_different_date": 0
+      }
+    },
+    {
+      "file": "Monday-WorkingHours.pcap_ISCX.csv",
+      "counts": {
+        "input_rows": 529918,
+        "invalid_duration_rows": 15,
+        "valid_duration_rows": 529903,
+        "minute_only_timestamp_rows": 0,
+        "end_at_or_after_start_window_end": 19742,
+        "uncertainty_scenario_at_or_after_window_end": 19742,
+        "estimated_end_on_different_date": 0,
+        "uncertainty_scenario_on_different_date": 0
+      }
+    },
+    {
+      "file": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+      "counts": {
+        "input_rows": 288602,
+        "invalid_duration_rows": 4,
+        "valid_duration_rows": 288598,
+        "minute_only_timestamp_rows": 288598,
+        "end_at_or_after_start_window_end": 4343,
+        "uncertainty_scenario_at_or_after_window_end": 63931,
+        "estimated_end_on_different_date": 0,
+        "uncertainty_scenario_on_different_date": 0
+      }
+    },
+    {
+      "file": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+      "counts": {
+        "input_rows": 170366,
+        "invalid_duration_rows": 11,
+        "valid_duration_rows": 170355,
+        "minute_only_timestamp_rows": 170355,
+        "end_at_or_after_start_window_end": 4492,
+        "uncertainty_scenario_at_or_after_window_end": 41824,
+        "estimated_end_on_different_date": 0,
+        "uncertainty_scenario_on_different_date": 0
+      }
+    },
+    {
+      "file": "Tuesday-WorkingHours.pcap_ISCX.csv",
+      "counts": {
+        "input_rows": 445909,
+        "invalid_duration_rows": 17,
+        "valid_duration_rows": 445892,
+        "minute_only_timestamp_rows": 445892,
+        "end_at_or_after_start_window_end": 9103,
+        "uncertainty_scenario_at_or_after_window_end": 103659,
+        "estimated_end_on_different_date": 0,
+        "uncertainty_scenario_on_different_date": 0
+      }
+    },
+    {
+      "file": "Wednesday-workingHours.pcap_ISCX.csv",
+      "counts": {
+        "input_rows": 692703,
+        "invalid_duration_rows": 21,
+        "valid_duration_rows": 692682,
+        "minute_only_timestamp_rows": 692682,
+        "end_at_or_after_start_window_end": 34263,
+        "uncertainty_scenario_at_or_after_window_end": 187924,
+        "estimated_end_on_different_date": 0,
+        "uncertainty_scenario_on_different_date": 0
+      }
+    }
+  ],
+  "assumptions": [
+    "Interpreted Timestamp is treated as flow start.",
+    "Flow Duration is measured in microseconds.",
+    "Start plus duration estimates last-packet time.",
+    "For minute-only timestamps, an additional 60 seconds is examined as an uncertainty scenario.",
+    "Actual exporter delay is unknown."
+  ],
+  "rows_removed": 0
+}

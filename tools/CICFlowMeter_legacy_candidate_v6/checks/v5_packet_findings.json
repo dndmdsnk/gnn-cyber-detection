@@ -1,0 +1,323 @@
+[
+  {
+    "record": 195633,
+    "core": {
+      "Flow Duration": 102,
+      "Total Fwd Packets": 2,
+      "Total Backward Packets": 0,
+      "Total Length of Fwd Packets": 12,
+      "Total Length of Bwd Packets": 0
+    },
+    "packet_count": 2,
+    "forward": 2,
+    "backward": 0,
+    "first_window": 62851,
+    "last_packets": [
+      {
+        "t": 1499097855391950,
+        "endpoints": [
+          "192.168.10.14",
+          54789,
+          "188.165.32.247",
+          443
+        ],
+        "flags": 16,
+        "window": 62851
+      },
+      {
+        "t": 1499097855392052,
+        "endpoints": [
+          "192.168.10.14",
+          54789,
+          "188.165.32.247",
+          443
+        ],
+        "flags": 17,
+        "window": 62851
+      }
+    ],
+    "gaps_over_5s": [],
+    "features": [
+      "Init_Win_bytes_backward",
+      "Init_Win_bytes_backward__missing"
+    ]
+  },
+  {
+    "record": 191005,
+    "core": {
+      "Flow Duration": 94,
+      "Total Fwd Packets": 2,
+      "Total Backward Packets": 0,
+      "Total Length of Fwd Packets": 12,
+      "Total Length of Bwd Packets": 0
+    },
+    "packet_count": 2,
+    "forward": 2,
+    "backward": 0,
+    "first_window": 253,
+    "last_packets": [
+      {
+        "t": 1499097354338295,
+        "endpoints": [
+          "192.168.10.14",
+          54408,
+          "129.146.12.101",
+          443
+        ],
+        "flags": 16,
+        "window": 253
+      },
+      {
+        "t": 1499097354338389,
+        "endpoints": [
+          "192.168.10.14",
+          54408,
+          "129.146.12.101",
+          443
+        ],
+        "flags": 17,
+        "window": 253
+      }
+    ],
+    "gaps_over_5s": [],
+    "features": [
+      "Init_Win_bytes_backward",
+      "Init_Win_bytes_backward__missing"
+    ]
+  },
+  {
+    "record": 58945,
+    "core": {
+      "Flow Duration": 5316814,
+      "Total Fwd Packets": 4,
+      "Total Backward Packets": 4,
+      "Total Length of Fwd Packets": 391,
+      "Total Length of Bwd Packets": 706
+    },
+    "packet_count": 8,
+    "forward": 4,
+    "backward": 4,
+    "first_window": 29200,
+    "last_packets": [
+      {
+        "t": 1499088090949699,
+        "endpoints": [
+          "78.109.86.56",
+          80,
+          "192.168.10.51",
+          54338
+        ],
+        "flags": 24,
+        "window": 122
+      },
+      {
+        "t": 1499088090949758,
+        "endpoints": [
+          "192.168.10.51",
+          54338,
+          "78.109.86.56",
+          80
+        ],
+        "flags": 16,
+        "window": 240
+      },
+      {
+        "t": 1499088095973068,
+        "endpoints": [
+          "78.109.86.56",
+          80,
+          "192.168.10.51",
+          54338
+        ],
+        "flags": 17,
+        "window": 122
+      }
+    ],
+    "gaps_over_5s": [
+      [
+        7,
+        5023310,
+        17
+      ]
+    ],
+    "features": [
+      "Active Mean",
+      "Active Max",
+      "Active Min",
+      "Idle Mean",
+      "Idle Max",
+      "Idle Min"
+    ]
+  },
+  {
+    "record": 277805,
+    "core": {
+      "Flow Duration": 14899120,
+      "Total Fwd Packets": 11,
+      "Total Backward Packets": 6,
+      "Total Length of Fwd Packets": 686,
+      "Total Length of Bwd Packets": 560
+    },
+    "packet_count": 17,
+    "forward": 11,
+    "backward": 6,
+    "first_window": 8192,
+    "last_packets": [
+      {
+        "t": 1499106608686677,
+        "endpoints": [
+          "192.168.10.9",
+          6738,
+          "192.168.10.3",
+          135
+        ],
+        "flags": 16,
+        "window": 255
+      },
+      {
+        "t": 1499106608686681,
+        "endpoints": [
+          "192.168.10.9",
+          6738,
+          "192.168.10.3",
+          135
+        ],
+        "flags": 16,
+        "window": 255
+      },
+      {
+        "t": 1499106623386467,
+        "endpoints": [
+          "192.168.10.9",
+          6738,
+          "192.168.10.3",
+          135
+        ],
+        "flags": 17,
+        "window": 255
+      }
+    ],
+    "gaps_over_5s": [
+      [
+        16,
+        14699786,
+        17
+      ]
+    ],
+    "features": [
+      "Active Mean",
+      "Active Max",
+      "Active Min",
+      "Idle Mean",
+      "Idle Max",
+      "Idle Min"
+    ]
+  },
+  {
+    "record": 69518,
+    "core": {
+      "Flow Duration": 6010311,
+      "Total Fwd Packets": 3,
+      "Total Backward Packets": 1,
+      "Total Length of Fwd Packets": 0,
+      "Total Length of Bwd Packets": 0
+    },
+    "packet_count": 4,
+    "forward": 3,
+    "backward": 1,
+    "first_window": 29200,
+    "last_packets": [
+      {
+        "t": 1499088693801180,
+        "endpoints": [
+          "52.21.27.87",
+          80,
+          "192.168.10.51",
+          36210
+        ],
+        "flags": 18,
+        "window": 26847
+      },
+      {
+        "t": 1499088693801200,
+        "endpoints": [
+          "192.168.10.51",
+          36210,
+          "52.21.27.87",
+          80
+        ],
+        "flags": 16,
+        "window": 229
+      },
+      {
+        "t": 1499088699760919,
+        "endpoints": [
+          "192.168.10.51",
+          36210,
+          "52.21.27.87",
+          80
+        ],
+        "flags": 17,
+        "window": 229
+      }
+    ],
+    "gaps_over_5s": [
+      [
+        3,
+        5959719,
+        17
+      ]
+    ],
+    "features": [
+      "Active Mean",
+      "Active Max",
+      "Active Min",
+      "Idle Mean",
+      "Idle Max",
+      "Idle Min"
+    ]
+  },
+  {
+    "record": 22306,
+    "core": {
+      "Flow Duration": 4508551,
+      "Total Fwd Packets": 2,
+      "Total Backward Packets": 0,
+      "Total Length of Fwd Packets": 12,
+      "Total Length of Bwd Packets": 0
+    },
+    "packet_count": 2,
+    "forward": 2,
+    "backward": 0,
+    "first_window": 256,
+    "last_packets": [
+      {
+        "t": 1499085805411040,
+        "endpoints": [
+          "192.168.10.5",
+          51779,
+          "52.15.54.115",
+          443
+        ],
+        "flags": 16,
+        "window": 256
+      },
+      {
+        "t": 1499085809919591,
+        "endpoints": [
+          "192.168.10.5",
+          51779,
+          "52.15.54.115",
+          443
+        ],
+        "flags": 17,
+        "window": 256
+      }
+    ],
+    "gaps_over_5s": [],
+    "features": [
+      "Init_Win_bytes_backward",
+      "Init_Win_bytes_backward__missing"
+    ]
+  }
+]

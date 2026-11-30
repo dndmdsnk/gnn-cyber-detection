@@ -1,0 +1,14 @@
+{
+  "java_compilation": "passed (local Java compiler target 8; native Windows JDK8 compilation pending)",
+  "short_core_and_flags": "passed",
+  "long_fixture_subflow_checks": "passed",
+  "long_record_remaining_mismatch_counts": {
+    "tcp_60537": 3,
+    "tcp_39778": 0,
+    "udp_55421": 9
+  },
+  "all_unrelated_long_output_columns_unchanged": true,
+  "source_and_overwrite_guards": "passed",
+  "native_windows_v3_execution": "pending",
+  "full_compatibility_established": false
+}

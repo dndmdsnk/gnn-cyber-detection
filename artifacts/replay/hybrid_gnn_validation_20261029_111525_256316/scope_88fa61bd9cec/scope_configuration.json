@@ -1,0 +1,6 @@
+{
+  "internal_networks": [
+    "192.168.10.0/24"
+  ],
+  "external_definition": "Address outside all configured internal networks"
+}

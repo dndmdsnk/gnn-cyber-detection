@@ -1,0 +1,1336 @@
+{
+  "status": "native_context_comparison_complete",
+  "profile": "legacy_candidate_v5",
+  "native_csv_sha256": "17eb9d95e28fc55875ee57ff900e36a28810cb0586aad0e5a720ecbf09524047",
+  "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+  "native_csv_rows": 452,
+  "reference_flows": 25,
+  "summary": {
+    "model_features_match": 25
+  },
+  "records": [
+    {
+      "original_record": 289,
+      "group": "60_to_120_seconds",
+      "matching_segments": 1,
+      "core_alignment_checks_passed": true,
+      "status": "model_features_match",
+      "numeric_column_checks": 80,
+      "numeric_mismatches": [],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original": "40",
+          "candidate": "40",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original": "40",
+          "candidate": "40",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original": "40",
+          "candidate": "40",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original": "20",
+          "candidate": "20",
+          "matches": true
+        }
+      ],
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 8833,
+      "group": "60_to_120_seconds",
+      "matching_segments": 1,
+      "core_alignment_checks_passed": true,
+      "status": "model_features_match",
+      "numeric_column_checks": 80,
+      "numeric_mismatches": [],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original": "52",
+          "candidate": "52",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original": "52",
+          "candidate": "52",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original": "52",
+          "candidate": "52",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original": "20",
+          "candidate": "20",
+          "matches": true
+        }
+      ],
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 18151,
+      "group": "60_to_120_seconds",
+      "matching_segments": 1,
+      "core_alignment_checks_passed": true,
+      "status": "model_features_match",
+      "numeric_column_checks": 80,
+      "numeric_mismatches": [],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original": "104",
+          "candidate": "104",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original": "112",
+          "candidate": "112",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original": "104",
+          "candidate": "104",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original": "20",
+          "candidate": "20",
+          "matches": true
+        }
+      ],
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 39248,
+      "group": "1_to_under_60_seconds",
+      "matching_segments": 1,
+      "core_alignment_checks_passed": true,
+      "status": "model_features_match",
+      "numeric_column_checks": 80,
+      "numeric_mismatches": [],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original": "52",
+          "candidate": "52",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original": "52",
+          "candidate": "52",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original": "52",
+          "candidate": "52",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original": "20",
+          "candidate": "20",
+          "matches": true
+        }
+      ],
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 51174,
+      "group": "60_to_120_seconds",
+      "matching_segments": 1,
+      "core_alignment_checks_passed": true,
+      "status": "model_features_match",
+      "numeric_column_checks": 80,
+      "numeric_mismatches": [],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original": "40",
+          "candidate": "40",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original": "40",
+          "candidate": "40",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original": "40",
+          "candidate": "40",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original": "20",
+          "candidate": "20",
+          "matches": true
+        }
+      ],
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 74929,
+      "group": "1_to_under_60_seconds",
+      "matching_segments": 1,
+      "core_alignment_checks_passed": true,
+      "status": "model_features_match",
+      "numeric_column_checks": 80,
+      "numeric_mismatches": [],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original": "52",
+          "candidate": "52",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original": "64",
+          "candidate": "64",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original": "52",
+          "candidate": "52",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original": "20",
+          "candidate": "20",
+          "matches": true
+        }
+      ],
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 131752,
+      "group": "under_1_second",
+      "matching_segments": 1,
+      "core_alignment_checks_passed": true,
+      "status": "model_features_match",
+      "numeric_column_checks": 80,
+      "numeric_mismatches": [],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original": "32",
+          "candidate": "32",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original": "32",
+          "candidate": "32",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original": "32",
+          "candidate": "32",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original": "32",
+          "candidate": "32",
+          "matches": true
+        }
+      ],
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 149451,
+      "group": "60_to_120_seconds",
+      "matching_segments": 1,
+      "core_alignment_checks_passed": true,
+      "status": "model_features_match",
+      "numeric_column_checks": 80,
+      "numeric_mismatches": [],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original": "64",
+          "candidate": "64",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original": "52",
+          "candidate": "52",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original": "64",
+          "candidate": "64",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original": "20",
+          "candidate": "20",
+          "matches": true
+        }
+      ],
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 217209,
+      "group": "60_to_120_seconds",
+      "matching_segments": 1,
+      "core_alignment_checks_passed": true,
+      "status": "model_features_match",
+      "numeric_column_checks": 80,
+      "numeric_mismatches": [],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original": "64",
+          "candidate": "64",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original": "64",
+          "candidate": "64",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original": "64",
+          "candidate": "64",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original": "32",
+          "candidate": "32",
+          "matches": true
+        }
+      ],
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 246523,
+      "group": "1_to_under_60_seconds",
+      "matching_segments": 1,
+      "core_alignment_checks_passed": true,
+      "status": "model_features_match",
+      "numeric_column_checks": 80,
+      "numeric_mismatches": [],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original": "32",
+          "candidate": "32",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original": "20",
+          "candidate": "20",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original": "32",
+          "candidate": "32",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original": "32",
+          "candidate": "32",
+          "matches": true
+        }
+      ],
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 307123,
+      "group": "under_1_second",
+      "matching_segments": 1,
+      "core_alignment_checks_passed": true,
+      "status": "model_features_match",
+      "numeric_column_checks": 80,
+      "numeric_mismatches": [
+        {
+          "field": "Bwd Avg Bytes/Bulk",
+          "original_column_position": 66,
+          "original": "0",
+          "candidate": "368",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Packets/Bulk",
+          "original_column_position": 67,
+          "original": "0",
+          "candidate": "6",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Bulk Rate",
+          "original_column_position": 68,
+          "original": "0",
+          "candidate": "1423",
+          "matches": false
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original": "80",
+          "candidate": "80",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original": "40",
+          "candidate": "40",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original": "80",
+          "candidate": "80",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original": "20",
+          "candidate": "20",
+          "matches": true
+        }
+      ],
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 311818,
+      "group": "under_1_second",
+      "matching_segments": 1,
+      "core_alignment_checks_passed": true,
+      "status": "model_features_match",
+      "numeric_column_checks": 80,
+      "numeric_mismatches": [],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original": "32",
+          "candidate": "32",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original": "32",
+          "candidate": "32",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original": "32",
+          "candidate": "32",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original": "32",
+          "candidate": "32",
+          "matches": true
+        }
+      ],
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 323248,
+      "group": "1_to_under_60_seconds",
+      "matching_segments": 1,
+      "core_alignment_checks_passed": true,
+      "status": "model_features_match",
+      "numeric_column_checks": 80,
+      "numeric_mismatches": [],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original": "72",
+          "candidate": "72",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original": "64",
+          "candidate": "64",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original": "72",
+          "candidate": "72",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original": "32",
+          "candidate": "32",
+          "matches": true
+        }
+      ],
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 326897,
+      "group": "under_1_second",
+      "matching_segments": 1,
+      "core_alignment_checks_passed": true,
+      "status": "model_features_match",
+      "numeric_column_checks": 80,
+      "numeric_mismatches": [
+        {
+          "field": "Bwd Avg Bytes/Bulk",
+          "original_column_position": 66,
+          "original": "0",
+          "candidate": "416",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Packets/Bulk",
+          "original_column_position": 67,
+          "original": "0",
+          "candidate": "4",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Bulk Rate",
+          "original_column_position": 68,
+          "original": "0",
+          "candidate": "2236559",
+          "matches": false
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original": "64",
+          "candidate": "64",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original": "64",
+          "candidate": "64",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original": "64",
+          "candidate": "64",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original": "32",
+          "candidate": "32",
+          "matches": true
+        }
+      ],
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 327607,
+      "group": "previous_development_anchor",
+      "matching_segments": 1,
+      "core_alignment_checks_passed": true,
+      "status": "model_features_match",
+      "numeric_column_checks": 80,
+      "numeric_mismatches": [
+        {
+          "field": "Bwd Avg Bytes/Bulk",
+          "original_column_position": 66,
+          "original": "0",
+          "candidate": "328",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Packets/Bulk",
+          "original_column_position": 67,
+          "original": "0",
+          "candidate": "4",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Bulk Rate",
+          "original_column_position": 68,
+          "original": "0",
+          "candidate": "1802197",
+          "matches": false
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original": "104",
+          "candidate": "104",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original": "64",
+          "candidate": "64",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original": "104",
+          "candidate": "104",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original": "20",
+          "candidate": "20",
+          "matches": true
+        }
+      ],
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 327983,
+      "group": "60_to_120_seconds",
+      "matching_segments": 1,
+      "core_alignment_checks_passed": true,
+      "status": "model_features_match",
+      "numeric_column_checks": 80,
+      "numeric_mismatches": [
+        {
+          "field": "Bwd Avg Bytes/Bulk",
+          "original_column_position": 66,
+          "original": "0",
+          "candidate": "298",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Packets/Bulk",
+          "original_column_position": 67,
+          "original": "0",
+          "candidate": "4",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Bulk Rate",
+          "original_column_position": 68,
+          "original": "0",
+          "candidate": "1980066",
+          "matches": false
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original": "104",
+          "candidate": "104",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original": "104",
+          "candidate": "104",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original": "104",
+          "candidate": "104",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original": "20",
+          "candidate": "20",
+          "matches": true
+        }
+      ],
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 353090,
+      "group": "1_to_under_60_seconds",
+      "matching_segments": 1,
+      "core_alignment_checks_passed": true,
+      "status": "model_features_match",
+      "numeric_column_checks": 80,
+      "numeric_mismatches": [
+        {
+          "field": "Bwd Avg Bytes/Bulk",
+          "original_column_position": 66,
+          "original": "0",
+          "candidate": "3016",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Packets/Bulk",
+          "original_column_position": 67,
+          "original": "0",
+          "candidate": "17",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Bulk Rate",
+          "original_column_position": 68,
+          "original": "0",
+          "candidate": "9045",
+          "matches": false
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original": "1040",
+          "candidate": "1040",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original": "0",
+          "candidate": "0",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original": "1040",
+          "candidate": "1040",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original": "20",
+          "candidate": "20",
+          "matches": true
+        }
+      ],
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 364868,
+      "group": "1_to_under_60_seconds",
+      "matching_segments": 1,
+      "core_alignment_checks_passed": true,
+      "status": "model_features_match",
+      "numeric_column_checks": 80,
+      "numeric_mismatches": [
+        {
+          "field": "Bwd Avg Bytes/Bulk",
+          "original_column_position": 66,
+          "original": "0",
+          "candidate": "339",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Packets/Bulk",
+          "original_column_position": 67,
+          "original": "0",
+          "candidate": "4",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Bulk Rate",
+          "original_column_position": 68,
+          "original": "0",
+          "candidate": "1904494",
+          "matches": false
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original": "80",
+          "candidate": "80",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original": "80",
+          "candidate": "80",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original": "80",
+          "candidate": "80",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original": "20",
+          "candidate": "20",
+          "matches": true
+        }
+      ],
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 378929,
+      "group": "1_to_under_60_seconds",
+      "matching_segments": 1,
+      "core_alignment_checks_passed": true,
+      "status": "model_features_match",
+      "numeric_column_checks": 80,
+      "numeric_mismatches": [],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original": "52",
+          "candidate": "52",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original": "52",
+          "candidate": "52",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original": "52",
+          "candidate": "52",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original": "20",
+          "candidate": "20",
+          "matches": true
+        }
+      ],
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 382426,
+      "group": "under_1_second",
+      "matching_segments": 1,
+      "core_alignment_checks_passed": true,
+      "status": "model_features_match",
+      "numeric_column_checks": 80,
+      "numeric_mismatches": [
+        {
+          "field": "Bwd Avg Bytes/Bulk",
+          "original_column_position": 66,
+          "original": "0",
+          "candidate": "284",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Packets/Bulk",
+          "original_column_position": 67,
+          "original": "0",
+          "candidate": "4",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Bulk Rate",
+          "original_column_position": 68,
+          "original": "0",
+          "candidate": "3670",
+          "matches": false
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original": "64",
+          "candidate": "64",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original": "40",
+          "candidate": "40",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original": "64",
+          "candidate": "64",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original": "32",
+          "candidate": "32",
+          "matches": true
+        }
+      ],
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 400623,
+      "group": "under_1_second",
+      "matching_segments": 1,
+      "core_alignment_checks_passed": true,
+      "status": "model_features_match",
+      "numeric_column_checks": 80,
+      "numeric_mismatches": [
+        {
+          "field": "Bwd Avg Bytes/Bulk",
+          "original_column_position": 66,
+          "original": "0",
+          "candidate": "358",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Packets/Bulk",
+          "original_column_position": 67,
+          "original": "0",
+          "candidate": "4",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Bulk Rate",
+          "original_column_position": 68,
+          "original": "0",
+          "candidate": "1570175",
+          "matches": false
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original": "80",
+          "candidate": "80",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original": "64",
+          "candidate": "64",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original": "80",
+          "candidate": "80",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original": "40",
+          "candidate": "40",
+          "matches": true
+        }
+      ],
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 430088,
+      "group": "60_to_120_seconds",
+      "matching_segments": 1,
+      "core_alignment_checks_passed": true,
+      "status": "model_features_match",
+      "numeric_column_checks": 80,
+      "numeric_mismatches": [],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original": "64",
+          "candidate": "64",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original": "40",
+          "candidate": "40",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original": "64",
+          "candidate": "64",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original": "32",
+          "candidate": "32",
+          "matches": true
+        }
+      ],
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 430543,
+      "group": "1_to_under_60_seconds",
+      "matching_segments": 1,
+      "core_alignment_checks_passed": true,
+      "status": "model_features_match",
+      "numeric_column_checks": 80,
+      "numeric_mismatches": [
+        {
+          "field": "Bwd Avg Bytes/Bulk",
+          "original_column_position": 66,
+          "original": "0",
+          "candidate": "114239",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Packets/Bulk",
+          "original_column_position": 67,
+          "original": "0",
+          "candidate": "134",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Bulk Rate",
+          "original_column_position": 68,
+          "original": "0",
+          "candidate": "96129",
+          "matches": false
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original": "2280",
+          "candidate": "2280",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original": "4208",
+          "candidate": "4208",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original": "2280",
+          "candidate": "2280",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original": "20",
+          "candidate": "20",
+          "matches": true
+        }
+      ],
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 451650,
+      "group": "under_1_second",
+      "matching_segments": 1,
+      "core_alignment_checks_passed": true,
+      "status": "model_features_match",
+      "numeric_column_checks": 80,
+      "numeric_mismatches": [
+        {
+          "field": "Bwd Avg Bytes/Bulk",
+          "original_column_position": 66,
+          "original": "0",
+          "candidate": "284",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Packets/Bulk",
+          "original_column_position": 67,
+          "original": "0",
+          "candidate": "4",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Bulk Rate",
+          "original_column_position": 68,
+          "original": "0",
+          "candidate": "5888",
+          "matches": false
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original": "64",
+          "candidate": "64",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original": "40",
+          "candidate": "40",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original": "64",
+          "candidate": "64",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original": "32",
+          "candidate": "32",
+          "matches": true
+        }
+      ],
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 467625,
+      "group": "under_1_second",
+      "matching_segments": 1,
+      "core_alignment_checks_passed": true,
+      "status": "model_features_match",
+      "numeric_column_checks": 80,
+      "numeric_mismatches": [
+        {
+          "field": "Bwd Avg Bytes/Bulk",
+          "original_column_position": 66,
+          "original": "0",
+          "candidate": "316",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Packets/Bulk",
+          "original_column_position": 67,
+          "original": "0",
+          "candidate": "4",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Bulk Rate",
+          "original_column_position": 68,
+          "original": "0",
+          "candidate": "1511961",
+          "matches": false
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original": "64",
+          "candidate": "64",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original": "64",
+          "candidate": "64",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original": "64",
+          "candidate": "64",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original": "32",
+          "candidate": "32",
+          "matches": true
+        }
+      ],
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    }
+  ],
+  "rtol": 1e-06,
+  "atol": 1e-06,
+  "preprocessing_refitted": false,
+  "model_inference_performed": false,
+  "full_exporter_compatibility_established": false,
+  "scope": "25 selected UDP development flows; explicit previous-IPv4-TCP-header emulation. These flows informed the candidate, so this is not independent validation. No node features, complete windows, predictions, IPv6 or fragment behaviour validated."
+}

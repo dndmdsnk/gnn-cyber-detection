@@ -1,0 +1,28 @@
+{
+  "profile": "legacy_candidate_v1",
+  "javac": "javac 1.8.0_504",
+  "original_source": "D:\\gnn-cyber-detection\\tools\\CICFlowMeter-first-packet",
+  "original_runtime": "D:\\gnn-cyber-detection\\tools\\first_packet_runtime_20261030_105958_865\\CICFlowMeter-4.0",
+  "original_runtime_jar_sha256": "05fe2a14c2b95b86e8788bf1e3d944c153359ccd96411df23261321fb3380cde",
+  "candidate_jar_sha256": "a86c6bd2374c3d7279b2bb068d5ff3fe5f12b9193b6fa1a323ddf82fcd0eebf9",
+  "fixture_pcap_sha256": "6fddf293f1ed4b6665fc392c65780b04f545485101ff9269350484a7e6a9ce33",
+  "patched_files": {
+    "src/main/java/cic/cs/unb/ca/jnetpcap/PacketReader.java": {
+      "source_normalized_sha256": "af2c08f298fef4fde099b8f2d833cf63ddc9ff88e46a82a4dee27481b6f6e2f3",
+      "patched_normalized_sha256": "4a586bf1e62f5b75940896340c175dd33a0e6f52958cd6f0fea7cc7f68d019cc",
+      "patch_file": "patched/PacketReader.java"
+    },
+    "src/main/java/cic/cs/unb/ca/jnetpcap/FlowGenerator.java": {
+      "source_normalized_sha256": "c66cb2d4fd97b8f3d0dac74e116e0cf12fe7de99508350222b474d876237e05e",
+      "patched_normalized_sha256": "4dc091dc2525c5c519dabb4e9155a43d42f49bdb2ba4fa1c847ebed0568433c4",
+      "patch_file": "patched/FlowGenerator.java"
+    },
+    "src/main/java/cic/cs/unb/ca/jnetpcap/BasicFlow.java": {
+      "source_normalized_sha256": "4426eec437dcec592df48a095c89a76ba4d1f3cfa94fe53cc8db2a8d772583db",
+      "patched_normalized_sha256": "f26d0597ace991ee201e61b38ef1054dc2c2676a7d2c123902c19ace35726791",
+      "patch_file": "patched/BasicFlow.java"
+    }
+  },
+  "model_inference_performed": false,
+  "existing_project_modified": false
+}

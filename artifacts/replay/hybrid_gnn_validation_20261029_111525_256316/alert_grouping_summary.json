@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "model_type": "hybrid_gnn",
+  "checkpoint_sha256": "7b89605ee514ed1911c6dcd42df7e2340a3e3c167253e839bf817b4d3692cecd",
+  "decision_policy_sha256": "5dd3db5618b58f63d6171eaa049bec63a11e11f4b7d89db317088cc66449dfda",
+  "threshold": 0.861933171749115,
+  "input_flow_alerts": 2362,
+  "unique_alert_ids": 2362,
+  "windows_with_alerts": 21,
+  "grouped_alert_records": 122,
+  "flows_preserved_in_groups": 2362,
+  "largest_group_flow_count": 196,
+  "grouping_fields": [
+    "window_start",
+    "window_end",
+    "source_ip",
+    "destination_ip",
+    "protocol",
+    "destination_port"
+  ],
+  "original_alert_file_modified": false,
+  "grouped_alert_file": "D:\\gnn-cyber-detection\\artifacts\\replay\\hybrid_gnn_validation_20261029_111525_256316\\grouped_alerts.jsonl"
+}

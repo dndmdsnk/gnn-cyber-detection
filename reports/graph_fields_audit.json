@@ -1,0 +1,205 @@
+[
+  {
+    "file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "expected_date": "2017-07-07",
+    "counts": {
+      "parsed_rows": 225745,
+      "empty_rows": 0,
+      "nonempty_rows": 225745,
+      "invalid_source_ip": 0,
+      "invalid_destination_ip": 0,
+      "unparsed_timestamp": 0,
+      "unexpected_date": 0
+    },
+    "observed_dates": {
+      "2017-07-07": 225745
+    },
+    "observed_hours": {
+      "03": 52500,
+      "04": 171693,
+      "05": 1552
+    },
+    "problem_examples": []
+  },
+  {
+    "file": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "expected_date": "2017-07-07",
+    "counts": {
+      "parsed_rows": 286467,
+      "empty_rows": 0,
+      "nonempty_rows": 286467,
+      "invalid_source_ip": 0,
+      "invalid_destination_ip": 0,
+      "unparsed_timestamp": 0,
+      "unexpected_date": 0
+    },
+    "observed_dates": {
+      "2017-07-07": 286467
+    },
+    "observed_hours": {
+      "01": 43037,
+      "02": 191591,
+      "03": 51839
+    },
+    "problem_examples": []
+  },
+  {
+    "file": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+    "expected_date": "2017-07-07",
+    "counts": {
+      "parsed_rows": 191033,
+      "empty_rows": 0,
+      "nonempty_rows": 191033,
+      "invalid_source_ip": 0,
+      "invalid_destination_ip": 0,
+      "unparsed_timestamp": 0,
+      "unexpected_date": 0
+    },
+    "observed_dates": {
+      "2017-07-07": 191033
+    },
+    "observed_hours": {
+      "08": 2,
+      "09": 49983,
+      "10": 71574,
+      "11": 55425,
+      "12": 14049
+    },
+    "problem_examples": []
+  },
+  {
+    "file": "Monday-WorkingHours.pcap_ISCX.csv",
+    "expected_date": "2017-07-03",
+    "counts": {
+      "parsed_rows": 529918,
+      "empty_rows": 0,
+      "nonempty_rows": 529918,
+      "invalid_source_ip": 0,
+      "invalid_destination_ip": 0,
+      "unparsed_timestamp": 0,
+      "unexpected_date": 0
+    },
+    "observed_dates": {
+      "2017-07-03": 529918
+    },
+    "observed_hours": {
+      "01": 57600,
+      "02": 48567,
+      "03": 48916,
+      "04": 65875,
+      "05": 1841,
+      "08": 809,
+      "09": 74418,
+      "10": 85079,
+      "11": 88872,
+      "12": 57941
+    },
+    "problem_examples": []
+  },
+  {
+    "file": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+    "expected_date": "2017-07-06",
+    "counts": {
+      "parsed_rows": 288602,
+      "empty_rows": 0,
+      "nonempty_rows": 288602,
+      "invalid_source_ip": 0,
+      "invalid_destination_ip": 0,
+      "unparsed_timestamp": 0,
+      "unexpected_date": 0
+    },
+    "observed_dates": {
+      "2017-07-06": 288602
+    },
+    "observed_hours": {
+      "01": 50104,
+      "02": 57695,
+      "03": 129511,
+      "04": 48825,
+      "05": 2467
+    },
+    "problem_examples": []
+  },
+  {
+    "file": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+    "expected_date": "2017-07-06",
+    "counts": {
+      "parsed_rows": 458968,
+      "empty_rows": 288602,
+      "nonempty_rows": 170366,
+      "invalid_source_ip": 0,
+      "invalid_destination_ip": 0,
+      "unparsed_timestamp": 0,
+      "unexpected_date": 0
+    },
+    "observed_dates": {
+      "2017-07-06": 170366
+    },
+    "observed_hours": {
+      "08": 6,
+      "09": 62318,
+      "10": 45814,
+      "11": 42676,
+      "12": 19552
+    },
+    "problem_examples": []
+  },
+  {
+    "file": "Tuesday-WorkingHours.pcap_ISCX.csv",
+    "expected_date": "2017-07-04",
+    "counts": {
+      "parsed_rows": 445909,
+      "empty_rows": 0,
+      "nonempty_rows": 445909,
+      "invalid_source_ip": 0,
+      "invalid_destination_ip": 0,
+      "unparsed_timestamp": 0,
+      "unexpected_date": 0
+    },
+    "observed_dates": {
+      "2017-07-04": 445909
+    },
+    "observed_hours": {
+      "01": 36801,
+      "02": 72649,
+      "03": 48144,
+      "04": 63007,
+      "05": 165,
+      "08": 1683,
+      "09": 89694,
+      "10": 58516,
+      "11": 57171,
+      "12": 18079
+    },
+    "problem_examples": []
+  },
+  {
+    "file": "Wednesday-workingHours.pcap_ISCX.csv",
+    "expected_date": "2017-07-05",
+    "counts": {
+      "parsed_rows": 692703,
+      "empty_rows": 0,
+      "nonempty_rows": 692703,
+      "invalid_source_ip": 0,
+      "invalid_destination_ip": 0,
+      "unparsed_timestamp": 0,
+      "unexpected_date": 0
+    },
+    "observed_dates": {
+      "2017-07-05": 692703
+    },
+    "observed_hours": {
+      "01": 48902,
+      "02": 63868,
+      "03": 66142,
+      "04": 44878,
+      "05": 3547,
+      "08": 14107,
+      "09": 54304,
+      "10": 301876,
+      "11": 71086,
+      "12": 23993
+    },
+    "problem_examples": []
+  }
+]

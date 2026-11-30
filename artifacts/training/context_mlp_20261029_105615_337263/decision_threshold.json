@@ -1,0 +1,11 @@
+{
+  "model_type": "context_mlp",
+  "threshold": 0.8648957014083862,
+  "comparison": "attack_score >= threshold",
+  "selected_on": "validation",
+  "criterion": "maximum binary F1",
+  "checkpoint_epoch": 3,
+  "checkpoint_sha256": "f69e06fa41fe23347bd7936c4e734b5947d8d6dc5415f86407dbc6186ad92742",
+  "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+  "graph_manifest_sha256": "7c63e5b8852d7e47685c71ef816cd05207922d0950042753632f039583944748"
+}

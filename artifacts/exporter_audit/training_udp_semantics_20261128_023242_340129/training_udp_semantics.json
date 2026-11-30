@@ -1,0 +1,529 @@
+{
+  "status": "inspection_complete",
+  "scope": "Original Mon-Wed training CSVs, protocol 17, valid duration",
+  "files": [
+    {
+      "source_csv": "D:\\gnn-cyber-detection\\data\\raw\\cicids2017\\extracted\\Monday-WorkingHours.pcap_ISCX.csv",
+      "source_sha256": "96f26aea87d513073769b48ce204c2921791149e1c6225f7db65a3fed7973820",
+      "duplicate_headers_preserved_by_position": {
+        "Fwd Header Length": 2
+      },
+      "counts": {
+        "parsed_records": 529918,
+        "non_udp_records": 305740,
+        "udp_records": 224178,
+        "udp_valid_duration_records": 224178,
+        "empty_records": 0,
+        "invalid_protocol_records": 0,
+        "udp_invalid_duration_excluded": 0,
+        "udp_duplicate_fwd_header_values_differ": 0
+      },
+      "window_value_categories": {
+        "Init_Win_bytes_forward": {
+          "minus_one": 224178
+        },
+        "Init_Win_bytes_backward": {
+          "minus_one": 224178
+        }
+      },
+      "header_comparisons": {
+        "Fwd Header Length": {
+          "differs_from_8_times_packet_count": 224146,
+          "invalid_header_or_packet_count": 23,
+          "equals_8_times_packet_count": 9
+        },
+        "Bwd Header Length": {
+          "differs_from_8_times_packet_count": 221752,
+          "equals_8_times_packet_count": 2409,
+          "invalid_header_or_packet_count": 17
+        }
+      },
+      "minimum_segment_categories": {
+        "positive_integer": 224143,
+        "zero": 12,
+        "other_negative": 23
+      },
+      "minimum_segment_distinct_finite_values": 16,
+      "minimum_segment_most_common_values": [
+        [
+          "20",
+          106784
+        ],
+        [
+          "32",
+          103238
+        ],
+        [
+          "40",
+          10012
+        ],
+        [
+          "44",
+          3934
+        ],
+        [
+          "28",
+          71
+        ],
+        [
+          "8",
+          25
+        ],
+        [
+          "-83885313",
+          23
+        ],
+        [
+          "60",
+          23
+        ],
+        [
+          "24",
+          20
+        ],
+        [
+          "0",
+          12
+        ],
+        [
+          "56",
+          12
+        ],
+        [
+          "48",
+          10
+        ],
+        [
+          "12",
+          4
+        ],
+        [
+          "93",
+          4
+        ],
+        [
+          "78",
+          4
+        ]
+      ],
+      "first_header_difference_examples": [
+        {
+          "parsed_source_record": 122,
+          "fields": {
+            "Protocol": "17",
+            "Flow Duration": "65511209",
+            "min_seg_size_forward": "20",
+            "Init_Win_bytes_forward": "-1",
+            "Init_Win_bytes_backward": "-1",
+            "Fwd Header Length": "120",
+            "Total Fwd Packets": "6",
+            "Bwd Header Length": "120",
+            "Total Backward Packets": "6"
+          }
+        },
+        {
+          "parsed_source_record": 128,
+          "fields": {
+            "Protocol": "17",
+            "Flow Duration": "113976922",
+            "min_seg_size_forward": "0",
+            "Init_Win_bytes_forward": "-1",
+            "Init_Win_bytes_backward": "-1",
+            "Fwd Header Length": "5078",
+            "Total Fwd Packets": "267",
+            "Bwd Header Length": "0",
+            "Total Backward Packets": "0"
+          }
+        },
+        {
+          "parsed_source_record": 134,
+          "fields": {
+            "Protocol": "17",
+            "Flow Duration": "67037196",
+            "min_seg_size_forward": "8",
+            "Init_Win_bytes_forward": "-1",
+            "Init_Win_bytes_backward": "-1",
+            "Fwd Header Length": "160",
+            "Total Fwd Packets": "8",
+            "Bwd Header Length": "160",
+            "Total Backward Packets": "8"
+          }
+        },
+        {
+          "parsed_source_record": 135,
+          "fields": {
+            "Protocol": "17",
+            "Flow Duration": "68045057",
+            "min_seg_size_forward": "8",
+            "Init_Win_bytes_forward": "-1",
+            "Init_Win_bytes_backward": "-1",
+            "Fwd Header Length": "160",
+            "Total Fwd Packets": "8",
+            "Bwd Header Length": "160",
+            "Total Backward Packets": "8"
+          }
+        },
+        {
+          "parsed_source_record": 136,
+          "fields": {
+            "Protocol": "17",
+            "Flow Duration": "70053281",
+            "min_seg_size_forward": "20",
+            "Init_Win_bytes_forward": "-1",
+            "Init_Win_bytes_backward": "-1",
+            "Fwd Header Length": "72",
+            "Total Fwd Packets": "3",
+            "Bwd Header Length": "72",
+            "Total Backward Packets": "3"
+          }
+        }
+      ]
+    },
+    {
+      "source_csv": "D:\\gnn-cyber-detection\\data\\raw\\cicids2017\\extracted\\Tuesday-WorkingHours.pcap_ISCX.csv",
+      "source_sha256": "ae9c88e10c41a8eb1ff454ae98bc513454925097d0b0b57180f94e79de445815",
+      "duplicate_headers_preserved_by_position": {
+        "Fwd Header Length": 2
+      },
+      "counts": {
+        "parsed_records": 445909,
+        "non_udp_records": 246097,
+        "udp_records": 199812,
+        "udp_valid_duration_records": 199812,
+        "empty_records": 0,
+        "invalid_protocol_records": 0,
+        "udp_invalid_duration_excluded": 0,
+        "udp_duplicate_fwd_header_values_differ": 0
+      },
+      "window_value_categories": {
+        "Init_Win_bytes_forward": {
+          "minus_one": 199812
+        },
+        "Init_Win_bytes_backward": {
+          "minus_one": 199812
+        }
+      },
+      "header_comparisons": {
+        "Fwd Header Length": {
+          "differs_from_8_times_packet_count": 199801,
+          "invalid_header_or_packet_count": 11
+        },
+        "Bwd Header Length": {
+          "differs_from_8_times_packet_count": 197223,
+          "equals_8_times_packet_count": 2584,
+          "invalid_header_or_packet_count": 5
+        }
+      },
+      "minimum_segment_categories": {
+        "positive_integer": 199736,
+        "other_negative": 11,
+        "zero": 65
+      },
+      "minimum_segment_distinct_finite_values": 17,
+      "minimum_segment_most_common_values": [
+        [
+          "20",
+          99171
+        ],
+        [
+          "32",
+          92030
+        ],
+        [
+          "40",
+          7002
+        ],
+        [
+          "44",
+          1339
+        ],
+        [
+          "28",
+          94
+        ],
+        [
+          "0",
+          65
+        ],
+        [
+          "52",
+          25
+        ],
+        [
+          "56",
+          19
+        ],
+        [
+          "24",
+          19
+        ],
+        [
+          "48",
+          13
+        ],
+        [
+          "60",
+          11
+        ],
+        [
+          "-536870660",
+          9
+        ],
+        [
+          "14",
+          7
+        ],
+        [
+          "-536870661",
+          2
+        ],
+        [
+          "12",
+          2
+        ]
+      ],
+      "first_header_difference_examples": [
+        {
+          "parsed_source_record": 57,
+          "fields": {
+            "Protocol": "17",
+            "Flow Duration": "64015367",
+            "min_seg_size_forward": "20",
+            "Init_Win_bytes_forward": "-1",
+            "Init_Win_bytes_backward": "-1",
+            "Fwd Header Length": "80",
+            "Total Fwd Packets": "4",
+            "Bwd Header Length": "80",
+            "Total Backward Packets": "4"
+          }
+        },
+        {
+          "parsed_source_record": 96,
+          "fields": {
+            "Protocol": "17",
+            "Flow Duration": "46870",
+            "min_seg_size_forward": "20",
+            "Init_Win_bytes_forward": "-1",
+            "Init_Win_bytes_backward": "-1",
+            "Fwd Header Length": "20",
+            "Total Fwd Packets": "1",
+            "Bwd Header Length": "20",
+            "Total Backward Packets": "1"
+          }
+        },
+        {
+          "parsed_source_record": 166,
+          "fields": {
+            "Protocol": "17",
+            "Flow Duration": "62958",
+            "min_seg_size_forward": "20",
+            "Init_Win_bytes_forward": "-1",
+            "Init_Win_bytes_backward": "-1",
+            "Fwd Header Length": "20",
+            "Total Fwd Packets": "1",
+            "Bwd Header Length": "20",
+            "Total Backward Packets": "1"
+          }
+        },
+        {
+          "parsed_source_record": 209,
+          "fields": {
+            "Protocol": "17",
+            "Flow Duration": "12",
+            "min_seg_size_forward": "32",
+            "Init_Win_bytes_forward": "-1",
+            "Init_Win_bytes_backward": "-1",
+            "Fwd Header Length": "288",
+            "Total Fwd Packets": "9",
+            "Bwd Header Length": "0",
+            "Total Backward Packets": "0"
+          }
+        },
+        {
+          "parsed_source_record": 267,
+          "fields": {
+            "Protocol": "17",
+            "Flow Duration": "86388852",
+            "min_seg_size_forward": "20",
+            "Init_Win_bytes_forward": "-1",
+            "Init_Win_bytes_backward": "-1",
+            "Fwd Header Length": "144",
+            "Total Fwd Packets": "6",
+            "Bwd Header Length": "144",
+            "Total Backward Packets": "6"
+          }
+        }
+      ]
+    },
+    {
+      "source_csv": "D:\\gnn-cyber-detection\\data\\raw\\cicids2017\\extracted\\Wednesday-workingHours.pcap_ISCX.csv",
+      "source_sha256": "ed538e85b84181e8897dedb3d37d365982f44b27eccd67c477581a8b65f3d170",
+      "duplicate_headers_preserved_by_position": {
+        "Fwd Header Length": 2
+      },
+      "counts": {
+        "parsed_records": 692703,
+        "non_udp_records": 489780,
+        "udp_records": 202923,
+        "udp_valid_duration_records": 202923,
+        "empty_records": 0,
+        "invalid_protocol_records": 0,
+        "udp_invalid_duration_excluded": 0,
+        "udp_duplicate_fwd_header_values_differ": 0
+      },
+      "window_value_categories": {
+        "Init_Win_bytes_forward": {
+          "minus_one": 202923
+        },
+        "Init_Win_bytes_backward": {
+          "minus_one": 202923
+        }
+      },
+      "header_comparisons": {
+        "Fwd Header Length": {
+          "differs_from_8_times_packet_count": 202922,
+          "invalid_header_or_packet_count": 1
+        },
+        "Bwd Header Length": {
+          "equals_8_times_packet_count": 2144,
+          "differs_from_8_times_packet_count": 200779
+        }
+      },
+      "minimum_segment_categories": {
+        "positive_integer": 202922,
+        "minus_one": 1
+      },
+      "minimum_segment_distinct_finite_values": 12,
+      "minimum_segment_most_common_values": [
+        [
+          "32",
+          96865
+        ],
+        [
+          "20",
+          93659
+        ],
+        [
+          "40",
+          11265
+        ],
+        [
+          "44",
+          969
+        ],
+        [
+          "56",
+          54
+        ],
+        [
+          "28",
+          40
+        ],
+        [
+          "48",
+          33
+        ],
+        [
+          "52",
+          15
+        ],
+        [
+          "24",
+          11
+        ],
+        [
+          "60",
+          10
+        ],
+        [
+          "-1",
+          1
+        ],
+        [
+          "36",
+          1
+        ]
+      ],
+      "first_header_difference_examples": [
+        {
+          "parsed_source_record": 96,
+          "fields": {
+            "Protocol": "17",
+            "Flow Duration": "56005079",
+            "min_seg_size_forward": "20",
+            "Init_Win_bytes_forward": "-1",
+            "Init_Win_bytes_backward": "-1",
+            "Fwd Header Length": "880",
+            "Total Fwd Packets": "44",
+            "Bwd Header Length": "0",
+            "Total Backward Packets": "0"
+          }
+        },
+        {
+          "parsed_source_record": 98,
+          "fields": {
+            "Protocol": "17",
+            "Flow Duration": "56087185",
+            "min_seg_size_forward": "20",
+            "Init_Win_bytes_forward": "-1",
+            "Init_Win_bytes_backward": "-1",
+            "Fwd Header Length": "40",
+            "Total Fwd Packets": "2",
+            "Bwd Header Length": "52",
+            "Total Backward Packets": "2"
+          }
+        },
+        {
+          "parsed_source_record": 99,
+          "fields": {
+            "Protocol": "17",
+            "Flow Duration": "58021487",
+            "min_seg_size_forward": "20",
+            "Init_Win_bytes_forward": "-1",
+            "Init_Win_bytes_backward": "-1",
+            "Fwd Header Length": "40",
+            "Total Fwd Packets": "2",
+            "Bwd Header Length": "40",
+            "Total Backward Packets": "2"
+          }
+        },
+        {
+          "parsed_source_record": 101,
+          "fields": {
+            "Protocol": "17",
+            "Flow Duration": "57040420",
+            "min_seg_size_forward": "20",
+            "Init_Win_bytes_forward": "-1",
+            "Init_Win_bytes_backward": "-1",
+            "Fwd Header Length": "40",
+            "Total Fwd Packets": "2",
+            "Bwd Header Length": "40",
+            "Total Backward Packets": "2"
+          }
+        },
+        {
+          "parsed_source_record": 102,
+          "fields": {
+            "Protocol": "17",
+            "Flow Duration": "56042887",
+            "min_seg_size_forward": "20",
+            "Init_Win_bytes_forward": "-1",
+            "Init_Win_bytes_backward": "-1",
+            "Fwd Header Length": "52",
+            "Total Fwd Packets": "2",
+            "Bwd Header Length": "52",
+            "Total Backward Packets": "2"
+          }
+        }
+      ]
+    }
+  ],
+  "header_comparison_basis": "8-byte UDP transport header per packet; an audit reference, not proof of the historical CSV feature definition",
+  "limitations": [
+    "CSV statistics do not establish the cause of header mismatches.",
+    "Selected-fixture agreement does not establish full exporter or model compatibility."
+  ],
+  "input_modified": false,
+  "model_inference_performed": false,
+  "preprocessing_refitted": false
+}

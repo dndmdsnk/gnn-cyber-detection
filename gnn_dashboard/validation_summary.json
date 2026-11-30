@@ -1,0 +1,9 @@
+{
+  "backend_tests": 9,
+  "backend_tests_status": "passed",
+  "http_smoke_checks": "passed",
+  "javascript_syntax": "passed",
+  "browser_rendering": "not_run_usable_chromium_unavailable",
+  "actual_model_inference": "pending_user_windows_checkpoint",
+  "existing_scripts_modified": false
+}

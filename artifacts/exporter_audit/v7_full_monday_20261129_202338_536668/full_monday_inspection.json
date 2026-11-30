@@ -1,0 +1,140 @@
+{
+  "status": "structure_inspection_complete",
+  "input_csv": "D:\\gnn-cyber-detection\\artifacts\\exporter_audit\\v7_full_monday_20261129_202338_536668\\flows\\Monday-WorkingHours_compat.pcap_Flow.csv",
+  "input_csv_sha256": "c7ee00927ad135da8f7c8af31f6610d5bae86e0357c02e364351e341361e3462",
+  "column_count": 95,
+  "counts": {
+    "nonempty_data_rows": 529918,
+    "end_before_start_rows": 15,
+    "negative_duration_rows": 15,
+    "empty_records": 0,
+    "malformed_records": 0,
+    "unexpected_metadata_version_rows": 0,
+    "invalid_epoch_metadata_rows": 0,
+    "invalid_duration_rows": 0,
+    "duration_vs_metadata_difference_rows": 0
+  },
+  "protocol_counts": {
+    "6": 305424,
+    "0": 316,
+    "17": 224178
+  },
+  "metadata_versions": {
+    "legacy_candidate_v7": 529918
+  },
+  "minimum_flow_start_unix_us": 1499082958598308,
+  "maximum_flow_last_seen_unix_us": 1499112094472889,
+  "first_20_issue_examples": [
+    {
+      "record": 13824,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 42060,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 78160,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 79642,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 111445,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 130541,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 145737,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 151669,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 249893,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 282672,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 286676,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 311203,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 361217,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 420760,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 449907,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    }
+  ],
+  "rows_removed": 0,
+  "input_modified": false,
+  "model_inference_performed": false,
+  "reference_feature_comparison_performed": false,
+  "full_exporter_compatibility_established": false,
+  "missing_context_log_lines": 0
+}

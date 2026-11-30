@@ -1,0 +1,10 @@
+{
+  "uploaded_native_udp_recomparison": "25/25, all75float32equal",
+  "context_fixture_byte_reproduction": "passed",
+  "mixed_protocol_packet_deduplication": "passed",
+  "ambiguity_handling": "passed",
+  "mismatch_detection": "passed",
+  "deterministic_selection_and_exclusions": "passed",
+  "new_48_reference_windows_audit": "not run locally",
+  "full_exporter_compatibility_established": false
+}

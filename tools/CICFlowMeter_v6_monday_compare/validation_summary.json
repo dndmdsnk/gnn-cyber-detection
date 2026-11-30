@@ -1,0 +1,11 @@
+{
+  "native_reference_flows_tested": 48,
+  "exact_float32_features_per_reference": 75,
+  "reversed_order_test": "passed",
+  "ambiguous_signature_test": "passed",
+  "unmatched_signature_test": "passed",
+  "feature_mutation_test": "passed",
+  "negative_duration_pair_test": "passed",
+  "duplicate_header_test": "passed",
+  "full_monday_comparison_run_locally": false
+}

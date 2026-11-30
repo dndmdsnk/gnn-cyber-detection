@@ -1,0 +1,23 @@
+--- V6/PacketReader.java
++++ V7/PacketReader.java
+@@ -147,7 +147,8 @@
+ 				}else if(packet.hasHeader(this.udp)){
+ 					packetInfo.setSrcPort(udp.source());
+ 					packetInfo.setDstPort(udp.destination());
+-					packetInfo.setPayloadBytes(udp.getPayloadLength());
++					// V7 experimental legacy length: include captured bytes after the UDP header.
++					packetInfo.setPayloadBytes(packet.size() - udp.getOffset() - udp.getHeaderLength());
+ 					// Experimental legacy CSV emulation, scoped to contextual IPv4 fixtures.
+                     // Keep an explicit value rather than reading stale native memory.
+                     if (legacyPreviousIpv4TcpHeaderBytes < 0) {
+--- V6/BasicFlow.java
++++ V7/BasicFlow.java
+@@ -1281,7 +1281,7 @@
+         dump.append(separator).append(exportFirstPacketFlags.toCsv());
+         dump.append(separator).append(flowStartTime);
+         dump.append(separator).append(flowLastSeen);
+-        dump.append(separator).append("legacy_candidate_v6");
++        dump.append(separator).append("legacy_candidate_v7");
+ 
+     	
+     	return dump.toString();

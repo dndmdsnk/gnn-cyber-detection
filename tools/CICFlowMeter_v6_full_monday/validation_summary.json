@@ -1,0 +1,13 @@
+{
+  "status": "local_checks_passed",
+  "native_csv_rows_checked": 452,
+  "checks": [
+    "Exact 95-column schema",
+    "Wrong header rejected",
+    "Malformed and empty records counted",
+    "Negative duration counted without removing row",
+    "Invalid epoch metadata counted",
+    "Unexpected exporter version counted"
+  ],
+  "full_native_export_executed_locally": false
+}

@@ -1,0 +1,67 @@
+{
+  "task": "Binary flow classification: BENIGN=0, ATTACK=1",
+  "split_rule": {
+    "2017-07-03": "train",
+    "2017-07-04": "train",
+    "2017-07-05": "train",
+    "2017-07-06": "validation",
+    "2017-07-07": "test"
+  },
+  "window_minutes": 5,
+  "splits": {
+    "train": {
+      "windows": 300,
+      "rows": 1668530,
+      "benign_rows": 1402023,
+      "attack_rows": 266507,
+      "original_label_counts": {
+        "BENIGN": 1402023,
+        "DoS GoldenEye": 10293,
+        "DoS Hulk": 231073,
+        "DoS Slowhttptest": 5499,
+        "DoS slowloris": 5796,
+        "FTP-Patator": 7938,
+        "Heartbleed": 11,
+        "SSH-Patator": 5897
+      },
+      "labels_absent_from_training": []
+    },
+    "validation": {
+      "windows": 98,
+      "rows": 458968,
+      "benign_rows": 456752,
+      "attack_rows": 2216,
+      "original_label_counts": {
+        "BENIGN": 456752,
+        "Infiltration": 36,
+        "Web Attack – Brute Force": 1507,
+        "Web Attack – Sql Injection": 21,
+        "Web Attack – XSS": 652
+      },
+      "labels_absent_from_training": [
+        "Infiltration",
+        "Web Attack – Brute Force",
+        "Web Attack – Sql Injection",
+        "Web Attack – XSS"
+      ]
+    },
+    "test": {
+      "windows": 98,
+      "rows": 703245,
+      "benign_rows": 414322,
+      "attack_rows": 288923,
+      "original_label_counts": {
+        "BENIGN": 414322,
+        "Bot": 1966,
+        "DDoS": 128027,
+        "PortScan": 158930
+      },
+      "labels_absent_from_training": [
+        "Bot",
+        "DDoS",
+        "PortScan"
+      ]
+    }
+  },
+  "status": "Window assignment only. Flow availability, duplicate placement, and temporal-context checks remain pending."
+}

@@ -1,0 +1,68 @@
+{
+  "status": "development_regression_complete",
+  "reference_flows": 127,
+  "exact_75_feature_matches": 127,
+  "all_reference_features_exact": true,
+  "tasks": [
+    {
+      "task": "v5_failed_audit_regression",
+      "reference_flows": 48,
+      "summary": {
+        "model_features_match": 48
+      },
+      "exact_75_feature_matches": 48
+    },
+    {
+      "task": "previous_udp_development",
+      "reference_flows": 25,
+      "summary": {
+        "model_features_match": 25
+      },
+      "exact_75_feature_matches": 25
+    },
+    {
+      "task": "previous_short_tcp",
+      "reference_flows": 2,
+      "summary": {
+        "model_features_match": 2
+      },
+      "exact_75_feature_matches": 2
+    },
+    {
+      "task": "tcp_60537",
+      "reference_flows": 1,
+      "summary": {
+        "model_features_match": 1
+      },
+      "exact_75_feature_matches": 1
+    },
+    {
+      "task": "tcp_39778",
+      "reference_flows": 1,
+      "summary": {
+        "model_features_match": 1
+      },
+      "exact_75_feature_matches": 1
+    },
+    {
+      "task": "v6_holdout_now_regression",
+      "reference_flows": 48,
+      "summary": {
+        "model_features_match": 48
+      },
+      "exact_75_feature_matches": 48
+    },
+    {
+      "task": "udp_padding_development",
+      "reference_flows": 2,
+      "summary": {
+        "model_features_match": 2
+      },
+      "exact_75_feature_matches": 2
+    }
+  ],
+  "candidate_jar_sha256": "5fdd58df87bee51f7140b5f2cde668a488eaf2dd7536ecf5b27f70b983d04cfb",
+  "independent_validation": false,
+  "full_exporter_compatibility_established": false,
+  "model_inference_performed": false
+}

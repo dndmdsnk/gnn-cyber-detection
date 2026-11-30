@@ -1,0 +1,428 @@
+{
+  "file_count": 8,
+  "total_rows": 3119345,
+  "total_label_counts": {
+    "BENIGN": 2273097,
+    "DDoS": 128027,
+    "PortScan": 158930,
+    "Bot": 1966,
+    "Infiltration": 36,
+    "Web Attack – Brute Force": 1507,
+    "Web Attack – XSS": 652,
+    "Web Attack – Sql Injection": 21,
+    "<MISSING>": 288602,
+    "FTP-Patator": 7938,
+    "SSH-Patator": 5897,
+    "DoS slowloris": 5796,
+    "DoS Slowhttptest": 5499,
+    "DoS Hulk": 231073,
+    "DoS GoldenEye": 10293,
+    "Heartbleed": 11
+  },
+  "numeric_columns_checked": [
+    "Flow Duration",
+    "Total Fwd Packets",
+    "Total Backward Packets",
+    "Total Length of Fwd Packets",
+    "Total Length of Bwd Packets",
+    "Flow Bytes/s",
+    "Flow Packets/s"
+  ],
+  "files": [
+    {
+      "file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "rows": 225745,
+      "label_counts": {
+        "BENIGN": 97718,
+        "DDoS": 128027
+      },
+      "missing_values_by_column": {
+        "Flow Bytes/s": 4
+      },
+      "invalid_nonmissing_numeric": {
+        "Flow Duration": 0,
+        "Total Fwd Packets": 0,
+        "Total Backward Packets": 0,
+        "Total Length of Fwd Packets": 0,
+        "Total Length of Bwd Packets": 0,
+        "Flow Bytes/s": 0,
+        "Flow Packets/s": 0
+      },
+      "infinite_numeric": {
+        "Flow Duration": 0,
+        "Total Fwd Packets": 0,
+        "Total Backward Packets": 0,
+        "Total Length of Fwd Packets": 0,
+        "Total Length of Bwd Packets": 0,
+        "Flow Bytes/s": 30,
+        "Flow Packets/s": 34
+      },
+      "negative_finite_numeric": {
+        "Flow Duration": 2,
+        "Total Fwd Packets": 0,
+        "Total Backward Packets": 0,
+        "Total Length of Fwd Packets": 0,
+        "Total Length of Bwd Packets": 0,
+        "Flow Bytes/s": 2,
+        "Flow Packets/s": 2
+      }
+    },
+    {
+      "file": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+      "rows": 286467,
+      "label_counts": {
+        "BENIGN": 127537,
+        "PortScan": 158930
+      },
+      "missing_values_by_column": {
+        "Flow Bytes/s": 15
+      },
+      "invalid_nonmissing_numeric": {
+        "Flow Duration": 0,
+        "Total Fwd Packets": 0,
+        "Total Backward Packets": 0,
+        "Total Length of Fwd Packets": 0,
+        "Total Length of Bwd Packets": 0,
+        "Flow Bytes/s": 0,
+        "Flow Packets/s": 0
+      },
+      "infinite_numeric": {
+        "Flow Duration": 0,
+        "Total Fwd Packets": 0,
+        "Total Backward Packets": 0,
+        "Total Length of Fwd Packets": 0,
+        "Total Length of Bwd Packets": 0,
+        "Flow Bytes/s": 356,
+        "Flow Packets/s": 371
+      },
+      "negative_finite_numeric": {
+        "Flow Duration": 36,
+        "Total Fwd Packets": 0,
+        "Total Backward Packets": 0,
+        "Total Length of Fwd Packets": 0,
+        "Total Length of Bwd Packets": 0,
+        "Flow Bytes/s": 36,
+        "Flow Packets/s": 36
+      }
+    },
+    {
+      "file": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+      "rows": 191033,
+      "label_counts": {
+        "BENIGN": 189067,
+        "Bot": 1966
+      },
+      "missing_values_by_column": {
+        "Flow Bytes/s": 28
+      },
+      "invalid_nonmissing_numeric": {
+        "Flow Duration": 0,
+        "Total Fwd Packets": 0,
+        "Total Backward Packets": 0,
+        "Total Length of Fwd Packets": 0,
+        "Total Length of Bwd Packets": 0,
+        "Flow Bytes/s": 0,
+        "Flow Packets/s": 0
+      },
+      "infinite_numeric": {
+        "Flow Duration": 0,
+        "Total Fwd Packets": 0,
+        "Total Backward Packets": 0,
+        "Total Length of Fwd Packets": 0,
+        "Total Length of Bwd Packets": 0,
+        "Flow Bytes/s": 94,
+        "Flow Packets/s": 122
+      },
+      "negative_finite_numeric": {
+        "Flow Duration": 9,
+        "Total Fwd Packets": 0,
+        "Total Backward Packets": 0,
+        "Total Length of Fwd Packets": 0,
+        "Total Length of Bwd Packets": 0,
+        "Flow Bytes/s": 8,
+        "Flow Packets/s": 9
+      }
+    },
+    {
+      "file": "Monday-WorkingHours.pcap_ISCX.csv",
+      "rows": 529918,
+      "label_counts": {
+        "BENIGN": 529918
+      },
+      "missing_values_by_column": {
+        "Flow Bytes/s": 64
+      },
+      "invalid_nonmissing_numeric": {
+        "Flow Duration": 0,
+        "Total Fwd Packets": 0,
+        "Total Backward Packets": 0,
+        "Total Length of Fwd Packets": 0,
+        "Total Length of Bwd Packets": 0,
+        "Flow Bytes/s": 0,
+        "Flow Packets/s": 0
+      },
+      "infinite_numeric": {
+        "Flow Duration": 0,
+        "Total Fwd Packets": 0,
+        "Total Backward Packets": 0,
+        "Total Length of Fwd Packets": 0,
+        "Total Length of Bwd Packets": 0,
+        "Flow Bytes/s": 373,
+        "Flow Packets/s": 437
+      },
+      "negative_finite_numeric": {
+        "Flow Duration": 15,
+        "Total Fwd Packets": 0,
+        "Total Backward Packets": 0,
+        "Total Length of Fwd Packets": 0,
+        "Total Length of Bwd Packets": 0,
+        "Flow Bytes/s": 9,
+        "Flow Packets/s": 15
+      }
+    },
+    {
+      "file": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+      "rows": 288602,
+      "label_counts": {
+        "BENIGN": 288566,
+        "Infiltration": 36
+      },
+      "missing_values_by_column": {
+        "Flow Bytes/s": 18
+      },
+      "invalid_nonmissing_numeric": {
+        "Flow Duration": 0,
+        "Total Fwd Packets": 0,
+        "Total Backward Packets": 0,
+        "Total Length of Fwd Packets": 0,
+        "Total Length of Bwd Packets": 0,
+        "Flow Bytes/s": 0,
+        "Flow Packets/s": 0
+      },
+      "infinite_numeric": {
+        "Flow Duration": 0,
+        "Total Fwd Packets": 0,
+        "Total Backward Packets": 0,
+        "Total Length of Fwd Packets": 0,
+        "Total Length of Bwd Packets": 0,
+        "Flow Bytes/s": 189,
+        "Flow Packets/s": 207
+      },
+      "negative_finite_numeric": {
+        "Flow Duration": 4,
+        "Total Fwd Packets": 0,
+        "Total Backward Packets": 0,
+        "Total Length of Fwd Packets": 0,
+        "Total Length of Bwd Packets": 0,
+        "Flow Bytes/s": 4,
+        "Flow Packets/s": 4
+      }
+    },
+    {
+      "file": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+      "rows": 458968,
+      "label_counts": {
+        "BENIGN": 168186,
+        "Web Attack – Brute Force": 1507,
+        "Web Attack – XSS": 652,
+        "Web Attack – Sql Injection": 21,
+        "<MISSING>": 288602
+      },
+      "missing_values_by_column": {
+        "Flow Bytes/s": 288622,
+        "Flow ID": 288602,
+        "Source IP": 288602,
+        "Source Port": 288602,
+        "Destination IP": 288602,
+        "Destination Port": 288602,
+        "Protocol": 288602,
+        "Timestamp": 288602,
+        "Flow Duration": 288602,
+        "Total Fwd Packets": 288602,
+        "Total Backward Packets": 288602,
+        "Total Length of Fwd Packets": 288602,
+        "Total Length of Bwd Packets": 288602,
+        "Fwd Packet Length Max": 288602,
+        "Fwd Packet Length Min": 288602,
+        "Fwd Packet Length Mean": 288602,
+        "Fwd Packet Length Std": 288602,
+        "Bwd Packet Length Max": 288602,
+        "Bwd Packet Length Min": 288602,
+        "Bwd Packet Length Mean": 288602,
+        "Bwd Packet Length Std": 288602,
+        "Flow Packets/s": 288602,
+        "Flow IAT Mean": 288602,
+        "Flow IAT Std": 288602,
+        "Flow IAT Max": 288602,
+        "Flow IAT Min": 288602,
+        "Fwd IAT Total": 288602,
+        "Fwd IAT Mean": 288602,
+        "Fwd IAT Std": 288602,
+        "Fwd IAT Max": 288602,
+        "Fwd IAT Min": 288602,
+        "Bwd IAT Total": 288602,
+        "Bwd IAT Mean": 288602,
+        "Bwd IAT Std": 288602,
+        "Bwd IAT Max": 288602,
+        "Bwd IAT Min": 288602,
+        "Fwd PSH Flags": 288602,
+        "Bwd PSH Flags": 288602,
+        "Fwd URG Flags": 288602,
+        "Bwd URG Flags": 288602,
+        "Fwd Header Length": 288602,
+        "Bwd Header Length": 288602,
+        "Fwd Packets/s": 288602,
+        "Bwd Packets/s": 288602,
+        "Min Packet Length": 288602,
+        "Max Packet Length": 288602,
+        "Packet Length Mean": 288602,
+        "Packet Length Std": 288602,
+        "Packet Length Variance": 288602,
+        "FIN Flag Count": 288602,
+        "SYN Flag Count": 288602,
+        "RST Flag Count": 288602,
+        "PSH Flag Count": 288602,
+        "ACK Flag Count": 288602,
+        "URG Flag Count": 288602,
+        "CWE Flag Count": 288602,
+        "ECE Flag Count": 288602,
+        "Down/Up Ratio": 288602,
+        "Average Packet Size": 288602,
+        "Avg Fwd Segment Size": 288602,
+        "Avg Bwd Segment Size": 288602,
+        "Fwd Header Length.1": 288602,
+        "Fwd Avg Bytes/Bulk": 288602,
+        "Fwd Avg Packets/Bulk": 288602,
+        "Fwd Avg Bulk Rate": 288602,
+        "Bwd Avg Bytes/Bulk": 288602,
+        "Bwd Avg Packets/Bulk": 288602,
+        "Bwd Avg Bulk Rate": 288602,
+        "Subflow Fwd Packets": 288602,
+        "Subflow Fwd Bytes": 288602,
+        "Subflow Bwd Packets": 288602,
+        "Subflow Bwd Bytes": 288602,
+        "Init_Win_bytes_forward": 288602,
+        "Init_Win_bytes_backward": 288602,
+        "act_data_pkt_fwd": 288602,
+        "min_seg_size_forward": 288602,
+        "Active Mean": 288602,
+        "Active Std": 288602,
+        "Active Max": 288602,
+        "Active Min": 288602,
+        "Idle Mean": 288602,
+        "Idle Std": 288602,
+        "Idle Max": 288602,
+        "Idle Min": 288602,
+        "Label": 288602
+      },
+      "invalid_nonmissing_numeric": {
+        "Flow Duration": 0,
+        "Total Fwd Packets": 0,
+        "Total Backward Packets": 0,
+        "Total Length of Fwd Packets": 0,
+        "Total Length of Bwd Packets": 0,
+        "Flow Bytes/s": 0,
+        "Flow Packets/s": 0
+      },
+      "infinite_numeric": {
+        "Flow Duration": 0,
+        "Total Fwd Packets": 0,
+        "Total Backward Packets": 0,
+        "Total Length of Fwd Packets": 0,
+        "Total Length of Bwd Packets": 0,
+        "Flow Bytes/s": 115,
+        "Flow Packets/s": 135
+      },
+      "negative_finite_numeric": {
+        "Flow Duration": 11,
+        "Total Fwd Packets": 0,
+        "Total Backward Packets": 0,
+        "Total Length of Fwd Packets": 0,
+        "Total Length of Bwd Packets": 0,
+        "Flow Bytes/s": 10,
+        "Flow Packets/s": 11
+      }
+    },
+    {
+      "file": "Tuesday-WorkingHours.pcap_ISCX.csv",
+      "rows": 445909,
+      "label_counts": {
+        "BENIGN": 432074,
+        "FTP-Patator": 7938,
+        "SSH-Patator": 5897
+      },
+      "missing_values_by_column": {
+        "Flow Bytes/s": 201
+      },
+      "invalid_nonmissing_numeric": {
+        "Flow Duration": 0,
+        "Total Fwd Packets": 0,
+        "Total Backward Packets": 0,
+        "Total Length of Fwd Packets": 0,
+        "Total Length of Bwd Packets": 0,
+        "Flow Bytes/s": 0,
+        "Flow Packets/s": 0
+      },
+      "infinite_numeric": {
+        "Flow Duration": 0,
+        "Total Fwd Packets": 0,
+        "Total Backward Packets": 0,
+        "Total Length of Fwd Packets": 0,
+        "Total Length of Bwd Packets": 0,
+        "Flow Bytes/s": 63,
+        "Flow Packets/s": 264
+      },
+      "negative_finite_numeric": {
+        "Flow Duration": 17,
+        "Total Fwd Packets": 0,
+        "Total Backward Packets": 0,
+        "Total Length of Fwd Packets": 0,
+        "Total Length of Bwd Packets": 0,
+        "Flow Bytes/s": 0,
+        "Flow Packets/s": 17
+      }
+    },
+    {
+      "file": "Wednesday-workingHours.pcap_ISCX.csv",
+      "rows": 692703,
+      "label_counts": {
+        "BENIGN": 440031,
+        "DoS slowloris": 5796,
+        "DoS Slowhttptest": 5499,
+        "DoS Hulk": 231073,
+        "DoS GoldenEye": 10293,
+        "Heartbleed": 11
+      },
+      "missing_values_by_column": {
+        "Flow Bytes/s": 1008
+      },
+      "invalid_nonmissing_numeric": {
+        "Flow Duration": 0,
+        "Total Fwd Packets": 0,
+        "Total Backward Packets": 0,
+        "Total Length of Fwd Packets": 0,
+        "Total Length of Bwd Packets": 0,
+        "Flow Bytes/s": 0,
+        "Flow Packets/s": 0
+      },
+      "infinite_numeric": {
+        "Flow Duration": 0,
+        "Total Fwd Packets": 0,
+        "Total Backward Packets": 0,
+        "Total Length of Fwd Packets": 0,
+        "Total Length of Bwd Packets": 0,
+        "Flow Bytes/s": 289,
+        "Flow Packets/s": 1297
+      },
+      "negative_finite_numeric": {
+        "Flow Duration": 21,
+        "Total Fwd Packets": 0,
+        "Total Backward Packets": 0,
+        "Total Length of Fwd Packets": 0,
+        "Total Length of Bwd Packets": 0,
+        "Flow Bytes/s": 16,
+        "Flow Packets/s": 21
+      }
+    }
+  ]
+}

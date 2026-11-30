@@ -1,0 +1,3588 @@
+{
+  "status": "audit_complete",
+  "source_pcap_sha256": "e17f020123d1d1996ae388abf6dbf412cf05c0bb1bc70dc1c5bc9855b4dbc1f0",
+  "original_csv_sha256": "96f26aea87d513073769b48ce204c2921791149e1c6225f7db65a3fed7973820",
+  "selection_counts": {
+    "original_records": 529918,
+    "udp_records": 224178,
+    "eligible_60_to_120_seconds": 6668,
+    "eligible_1_to_under_60_seconds": 7658,
+    "eligible_under_1_second": 209849,
+    "previously_audited_endpoint_excluded": 3
+  },
+  "selection_rule": "Fixed SHA-256 record ranking; eight distinct endpoint pairs per duration group; excludes the previously audited UDP pair; header values not used for selection.",
+  "selection_is_statistically_representative": false,
+  "reference_count": 24,
+  "counts": {
+    "packets_scanned": 11709971,
+    "ipv4_tcp": 10718469,
+    "non_ipv4": 83479,
+    "other_ipv4_protocol": 724,
+    "ipv4_udp": 906779,
+    "fragmented_ipv4_skipped": 520,
+    "selected_endpoint_packets": 1311,
+    "selected_endpoint_segments": 381
+  },
+  "summary": {
+    "hypothesis_match": 24
+  },
+  "matching_rule": "Exact directed endpoints, duration in microseconds, forward/backward packet counts and UDP payload totals. Header values and timestamps are not used for matching; only unique matches assessed.",
+  "segmentation_assumption": "Reviewed candidate rule: split only when next packet exceeds 120 seconds since flow start; preserve original endpoint direction after timeout.",
+  "records": [
+    {
+      "original_record": 307123,
+      "duration_group": "under_1_second",
+      "selection_hash": "0000730577172d6bff7dad834c76b10d1d909eddf4a38c63e230b0229794ba2c",
+      "endpoints": [
+        "192.168.10.14",
+        57398,
+        "192.168.10.3",
+        53
+      ],
+      "original_timestamp_unmodified": "03/07/2017 09:12:38",
+      "core_values": {
+        "Flow Duration": 258553,
+        "Total Fwd Packets": 4,
+        "Total Backward Packets": 2,
+        "Total Length of Fwd Packets": 168,
+        "Total Length of Bwd Packets": 200
+      },
+      "header_values_by_duplicate_position": {
+        "Fwd Header Length": [
+          "80",
+          "80"
+        ],
+        "Bwd Header Length": [
+          "40"
+        ],
+        "min_seg_size_forward": [
+          "20"
+        ]
+      },
+      "matching_segments": 1,
+      "candidate_segments": [
+        {
+          "start_epoch_us": 1499083958410515,
+          "end_epoch_us": 1499083958669068,
+          "first_source_frame": 128971,
+          "last_source_frame": 129011,
+          "actual_udp_header_features": {
+            "Fwd Header Length": 32,
+            "Bwd Header Length": 16,
+            "min_seg_size_forward": 8
+          },
+          "previous_ipv4_tcp_header_hypothesis": {
+            "Fwd Header Length": 80,
+            "Bwd Header Length": 40,
+            "min_seg_size_forward": 20
+          },
+          "packets_without_preceding_tcp_context": 0,
+          "first_16_packet_contexts": [
+            {
+              "source_frame": 128971,
+              "epoch_us": 1499083958410515,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 128963,
+                "epoch_us": 1499083958348600,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 128972,
+              "epoch_us": 1499083958410518,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 128963,
+                "epoch_us": 1499083958348600,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 128997,
+              "epoch_us": 1499083958503153,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 128963,
+                "epoch_us": 1499083958348600,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 128998,
+              "epoch_us": 1499083958503156,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 128963,
+                "epoch_us": 1499083958348600,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 129010,
+              "epoch_us": 1499083958669065,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 129008,
+                "epoch_us": 1499083958586795,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 129011,
+              "epoch_us": 1499083958669068,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 129008,
+                "epoch_us": 1499083958586795,
+                "header_bytes": 20
+              }
+            }
+          ],
+          "packet_contexts_omitted": 0
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "80",
+          "actual_udp_value": 32,
+          "hypothesis_value": 80,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 2,
+          "original_string": "80",
+          "actual_udp_value": 32,
+          "hypothesis_value": 80,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "40",
+          "actual_udp_value": 16,
+          "hypothesis_value": 40,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "duplicate_occurrence": 1,
+          "original_string": "20",
+          "actual_udp_value": 8,
+          "hypothesis_value": 20,
+          "matches_hypothesis": true
+        }
+      ],
+      "status": "hypothesis_match"
+    },
+    {
+      "original_record": 467625,
+      "duration_group": "under_1_second",
+      "selection_hash": "0000bfcf66c6b304978638b82ff4652d0dc34d221f58e8ac02e79c521f57c912",
+      "endpoints": [
+        "192.168.10.15",
+        61971,
+        "192.168.10.3",
+        53
+      ],
+      "original_timestamp_unmodified": "03/07/2017 04:44:43",
+      "core_values": {
+        "Flow Duration": 209,
+        "Total Fwd Packets": 2,
+        "Total Backward Packets": 2,
+        "Total Length of Fwd Packets": 94,
+        "Total Length of Bwd Packets": 222
+      },
+      "header_values_by_duplicate_position": {
+        "Fwd Header Length": [
+          "64",
+          "64"
+        ],
+        "Bwd Header Length": [
+          "64"
+        ],
+        "min_seg_size_forward": [
+          "32"
+        ]
+      },
+      "matching_segments": 1,
+      "candidate_segments": [
+        {
+          "start_epoch_us": 1499111083124774,
+          "end_epoch_us": 1499111083124983,
+          "first_source_frame": 11408133,
+          "last_source_frame": 11408136,
+          "actual_udp_header_features": {
+            "Fwd Header Length": 16,
+            "Bwd Header Length": 16,
+            "min_seg_size_forward": 8
+          },
+          "previous_ipv4_tcp_header_hypothesis": {
+            "Fwd Header Length": 64,
+            "Bwd Header Length": 64,
+            "min_seg_size_forward": 32
+          },
+          "packets_without_preceding_tcp_context": 0,
+          "first_16_packet_contexts": [
+            {
+              "source_frame": 11408133,
+              "epoch_us": 1499111083124774,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 11408132,
+                "epoch_us": 1499111083124586,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 11408134,
+              "epoch_us": 1499111083124823,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 11408132,
+                "epoch_us": 1499111083124586,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 11408135,
+              "epoch_us": 1499111083124934,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 11408132,
+                "epoch_us": 1499111083124586,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 11408136,
+              "epoch_us": 1499111083124983,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 11408132,
+                "epoch_us": 1499111083124586,
+                "header_bytes": 32
+              }
+            }
+          ],
+          "packet_contexts_omitted": 0
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "64",
+          "actual_udp_value": 16,
+          "hypothesis_value": 64,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 2,
+          "original_string": "64",
+          "actual_udp_value": 16,
+          "hypothesis_value": 64,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "64",
+          "actual_udp_value": 16,
+          "hypothesis_value": 64,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "duplicate_occurrence": 1,
+          "original_string": "32",
+          "actual_udp_value": 8,
+          "hypothesis_value": 32,
+          "matches_hypothesis": true
+        }
+      ],
+      "status": "hypothesis_match"
+    },
+    {
+      "original_record": 451650,
+      "duration_group": "under_1_second",
+      "selection_hash": "00012c86156b5354d1e02f333d4950dd7aac00821465062c5c9ac0771bc74765",
+      "endpoints": [
+        "192.168.10.5",
+        55473,
+        "192.168.10.3",
+        53
+      ],
+      "original_timestamp_unmodified": "03/07/2017 10:49:55",
+      "core_values": {
+        "Flow Duration": 48233,
+        "Total Fwd Packets": 2,
+        "Total Backward Packets": 2,
+        "Total Length of Fwd Packets": 86,
+        "Total Length of Bwd Packets": 198
+      },
+      "header_values_by_duplicate_position": {
+        "Fwd Header Length": [
+          "64",
+          "64"
+        ],
+        "Bwd Header Length": [
+          "40"
+        ],
+        "min_seg_size_forward": [
+          "32"
+        ]
+      },
+      "matching_segments": 1,
+      "candidate_segments": [
+        {
+          "start_epoch_us": 1499089795736473,
+          "end_epoch_us": 1499089795784706,
+          "first_source_frame": 6906819,
+          "last_source_frame": 6906884,
+          "actual_udp_header_features": {
+            "Fwd Header Length": 16,
+            "Bwd Header Length": 16,
+            "min_seg_size_forward": 8
+          },
+          "previous_ipv4_tcp_header_hypothesis": {
+            "Fwd Header Length": 64,
+            "Bwd Header Length": 40,
+            "min_seg_size_forward": 32
+          },
+          "packets_without_preceding_tcp_context": 0,
+          "first_16_packet_contexts": [
+            {
+              "source_frame": 6906819,
+              "epoch_us": 1499089795736473,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 6906818,
+                "epoch_us": 1499089795736399,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 6906821,
+              "epoch_us": 1499089795736521,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 6906820,
+                "epoch_us": 1499089795736485,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 6906883,
+              "epoch_us": 1499089795784703,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 6906878,
+                "epoch_us": 1499089795775215,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 6906884,
+              "epoch_us": 1499089795784706,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 6906878,
+                "epoch_us": 1499089795775215,
+                "header_bytes": 20
+              }
+            }
+          ],
+          "packet_contexts_omitted": 0
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "64",
+          "actual_udp_value": 16,
+          "hypothesis_value": 64,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 2,
+          "original_string": "64",
+          "actual_udp_value": 16,
+          "hypothesis_value": 64,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "40",
+          "actual_udp_value": 16,
+          "hypothesis_value": 40,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "duplicate_occurrence": 1,
+          "original_string": "32",
+          "actual_udp_value": 8,
+          "hypothesis_value": 32,
+          "matches_hypothesis": true
+        }
+      ],
+      "status": "hypothesis_match"
+    },
+    {
+      "original_record": 326897,
+      "duration_group": "under_1_second",
+      "selection_hash": "00016b89781197c0db291a961144701bc64b64bd58a595ab1be522bdf4e64b5b",
+      "endpoints": [
+        "192.168.10.5",
+        57807,
+        "192.168.10.3",
+        53
+      ],
+      "original_timestamp_unmodified": "03/07/2017 01:28:02",
+      "core_values": {
+        "Flow Duration": 186,
+        "Total Fwd Packets": 2,
+        "Total Backward Packets": 2,
+        "Total Length of Fwd Packets": 80,
+        "Total Length of Bwd Packets": 336
+      },
+      "header_values_by_duplicate_position": {
+        "Fwd Header Length": [
+          "64",
+          "64"
+        ],
+        "Bwd Header Length": [
+          "64"
+        ],
+        "min_seg_size_forward": [
+          "32"
+        ]
+      },
+      "matching_segments": 1,
+      "candidate_segments": [
+        {
+          "start_epoch_us": 1499099282747936,
+          "end_epoch_us": 1499099282748122,
+          "first_source_frame": 9018875,
+          "last_source_frame": 9018878,
+          "actual_udp_header_features": {
+            "Fwd Header Length": 16,
+            "Bwd Header Length": 16,
+            "min_seg_size_forward": 8
+          },
+          "previous_ipv4_tcp_header_hypothesis": {
+            "Fwd Header Length": 64,
+            "Bwd Header Length": 64,
+            "min_seg_size_forward": 32
+          },
+          "packets_without_preceding_tcp_context": 0,
+          "first_16_packet_contexts": [
+            {
+              "source_frame": 9018875,
+              "epoch_us": 1499099282747936,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 9018866,
+                "epoch_us": 1499099282689833,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 9018876,
+              "epoch_us": 1499099282747939,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 9018866,
+                "epoch_us": 1499099282689833,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 9018877,
+              "epoch_us": 1499099282748118,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 9018866,
+                "epoch_us": 1499099282689833,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 9018878,
+              "epoch_us": 1499099282748122,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 9018866,
+                "epoch_us": 1499099282689833,
+                "header_bytes": 32
+              }
+            }
+          ],
+          "packet_contexts_omitted": 0
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "64",
+          "actual_udp_value": 16,
+          "hypothesis_value": 64,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 2,
+          "original_string": "64",
+          "actual_udp_value": 16,
+          "hypothesis_value": 64,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "64",
+          "actual_udp_value": 16,
+          "hypothesis_value": 64,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "duplicate_occurrence": 1,
+          "original_string": "32",
+          "actual_udp_value": 8,
+          "hypothesis_value": 32,
+          "matches_hypothesis": true
+        }
+      ],
+      "status": "hypothesis_match"
+    },
+    {
+      "original_record": 382426,
+      "duration_group": "under_1_second",
+      "selection_hash": "000193415cbf64e1bfce093695a9abd5f242fffc55764f819cbef1955057fef0",
+      "endpoints": [
+        "192.168.10.14",
+        63331,
+        "192.168.10.3",
+        53
+      ],
+      "original_timestamp_unmodified": "03/07/2017 04:05:53",
+      "core_values": {
+        "Flow Duration": 77384,
+        "Total Fwd Packets": 2,
+        "Total Backward Packets": 2,
+        "Total Length of Fwd Packets": 86,
+        "Total Length of Bwd Packets": 198
+      },
+      "header_values_by_duplicate_position": {
+        "Fwd Header Length": [
+          "64",
+          "64"
+        ],
+        "Bwd Header Length": [
+          "40"
+        ],
+        "min_seg_size_forward": [
+          "32"
+        ]
+      },
+      "matching_segments": 1,
+      "candidate_segments": [
+        {
+          "start_epoch_us": 1499108753828521,
+          "end_epoch_us": 1499108753905905,
+          "first_source_frame": 10895773,
+          "last_source_frame": 10895800,
+          "actual_udp_header_features": {
+            "Fwd Header Length": 16,
+            "Bwd Header Length": 16,
+            "min_seg_size_forward": 8
+          },
+          "previous_ipv4_tcp_header_hypothesis": {
+            "Fwd Header Length": 64,
+            "Bwd Header Length": 40,
+            "min_seg_size_forward": 32
+          },
+          "packets_without_preceding_tcp_context": 0,
+          "first_16_packet_contexts": [
+            {
+              "source_frame": 10895773,
+              "epoch_us": 1499108753828521,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 10895768,
+                "epoch_us": 1499108753827879,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 10895774,
+              "epoch_us": 1499108753828525,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 10895768,
+                "epoch_us": 1499108753827879,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 10895799,
+              "epoch_us": 1499108753905902,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 10895797,
+                "epoch_us": 1499108753900636,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 10895800,
+              "epoch_us": 1499108753905905,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 10895797,
+                "epoch_us": 1499108753900636,
+                "header_bytes": 20
+              }
+            }
+          ],
+          "packet_contexts_omitted": 0
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "64",
+          "actual_udp_value": 16,
+          "hypothesis_value": 64,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 2,
+          "original_string": "64",
+          "actual_udp_value": 16,
+          "hypothesis_value": 64,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "40",
+          "actual_udp_value": 16,
+          "hypothesis_value": 40,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "duplicate_occurrence": 1,
+          "original_string": "32",
+          "actual_udp_value": 8,
+          "hypothesis_value": 32,
+          "matches_hypothesis": true
+        }
+      ],
+      "status": "hypothesis_match"
+    },
+    {
+      "original_record": 400623,
+      "duration_group": "under_1_second",
+      "selection_hash": "00021695a2cc22dc8607340799a87f4c4de174815e6f220b2aff4557300eb6af",
+      "endpoints": [
+        "192.168.10.17",
+        45013,
+        "192.168.10.3",
+        53
+      ],
+      "original_timestamp_unmodified": "03/07/2017 01:35:14",
+      "core_values": {
+        "Flow Duration": 228,
+        "Total Fwd Packets": 2,
+        "Total Backward Packets": 2,
+        "Total Length of Fwd Packets": 96,
+        "Total Length of Bwd Packets": 262
+      },
+      "header_values_by_duplicate_position": {
+        "Fwd Header Length": [
+          "80",
+          "80"
+        ],
+        "Bwd Header Length": [
+          "64"
+        ],
+        "min_seg_size_forward": [
+          "40"
+        ]
+      },
+      "matching_segments": 1,
+      "candidate_segments": [
+        {
+          "start_epoch_us": 1499099714438602,
+          "end_epoch_us": 1499099714438830,
+          "first_source_frame": 9097884,
+          "last_source_frame": 9097893,
+          "actual_udp_header_features": {
+            "Fwd Header Length": 16,
+            "Bwd Header Length": 16,
+            "min_seg_size_forward": 8
+          },
+          "previous_ipv4_tcp_header_hypothesis": {
+            "Fwd Header Length": 80,
+            "Bwd Header Length": 64,
+            "min_seg_size_forward": 40
+          },
+          "packets_without_preceding_tcp_context": 0,
+          "first_16_packet_contexts": [
+            {
+              "source_frame": 9097884,
+              "epoch_us": 1499099714438602,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 9097879,
+                "epoch_us": 1499099714438144,
+                "header_bytes": 40
+              }
+            },
+            {
+              "source_frame": 9097885,
+              "epoch_us": 1499099714438603,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 9097879,
+                "epoch_us": 1499099714438144,
+                "header_bytes": 40
+              }
+            },
+            {
+              "source_frame": 9097892,
+              "epoch_us": 1499099714438829,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 9097887,
+                "epoch_us": 1499099714438677,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 9097893,
+              "epoch_us": 1499099714438830,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 9097887,
+                "epoch_us": 1499099714438677,
+                "header_bytes": 32
+              }
+            }
+          ],
+          "packet_contexts_omitted": 0
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "80",
+          "actual_udp_value": 16,
+          "hypothesis_value": 80,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 2,
+          "original_string": "80",
+          "actual_udp_value": 16,
+          "hypothesis_value": 80,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "64",
+          "actual_udp_value": 16,
+          "hypothesis_value": 64,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "duplicate_occurrence": 1,
+          "original_string": "40",
+          "actual_udp_value": 8,
+          "hypothesis_value": 40,
+          "matches_hypothesis": true
+        }
+      ],
+      "status": "hypothesis_match"
+    },
+    {
+      "original_record": 311818,
+      "duration_group": "under_1_second",
+      "selection_hash": "0002c36e752fb9654e9689a26d737c8df8341376798f913f82170e746f45a8b1",
+      "endpoints": [
+        "192.168.10.3",
+        61428,
+        "192.168.10.1",
+        53
+      ],
+      "original_timestamp_unmodified": "03/07/2017 03:28:03",
+      "core_values": {
+        "Flow Duration": 70690,
+        "Total Fwd Packets": 1,
+        "Total Backward Packets": 1,
+        "Total Length of Fwd Packets": 57,
+        "Total Length of Bwd Packets": 217
+      },
+      "header_values_by_duplicate_position": {
+        "Fwd Header Length": [
+          "32",
+          "32"
+        ],
+        "Bwd Header Length": [
+          "32"
+        ],
+        "min_seg_size_forward": [
+          "32"
+        ]
+      },
+      "matching_segments": 1,
+      "candidate_segments": [
+        {
+          "start_epoch_us": 1499106483030640,
+          "end_epoch_us": 1499106483101330,
+          "first_source_frame": 10442829,
+          "last_source_frame": 10443040,
+          "actual_udp_header_features": {
+            "Fwd Header Length": 8,
+            "Bwd Header Length": 8,
+            "min_seg_size_forward": 8
+          },
+          "previous_ipv4_tcp_header_hypothesis": {
+            "Fwd Header Length": 32,
+            "Bwd Header Length": 32,
+            "min_seg_size_forward": 32
+          },
+          "packets_without_preceding_tcp_context": 0,
+          "first_16_packet_contexts": [
+            {
+              "source_frame": 10442829,
+              "epoch_us": 1499106483030640,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 10442826,
+                "epoch_us": 1499106483029926,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 10443040,
+              "epoch_us": 1499106483101330,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 10443036,
+                "epoch_us": 1499106483099029,
+                "header_bytes": 32
+              }
+            }
+          ],
+          "packet_contexts_omitted": 0
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "32",
+          "actual_udp_value": 8,
+          "hypothesis_value": 32,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 2,
+          "original_string": "32",
+          "actual_udp_value": 8,
+          "hypothesis_value": 32,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "32",
+          "actual_udp_value": 8,
+          "hypothesis_value": 32,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "duplicate_occurrence": 1,
+          "original_string": "32",
+          "actual_udp_value": 8,
+          "hypothesis_value": 32,
+          "matches_hypothesis": true
+        }
+      ],
+      "status": "hypothesis_match"
+    },
+    {
+      "original_record": 131752,
+      "duration_group": "under_1_second",
+      "selection_hash": "0003363209379c4192c113ae64ba806742a3266fdd447d7380807be51a620603",
+      "endpoints": [
+        "192.168.10.3",
+        60190,
+        "192.168.10.1",
+        53
+      ],
+      "original_timestamp_unmodified": "03/07/2017 11:32:53",
+      "core_values": {
+        "Flow Duration": 90279,
+        "Total Fwd Packets": 1,
+        "Total Backward Packets": 1,
+        "Total Length of Fwd Packets": 47,
+        "Total Length of Bwd Packets": 218
+      },
+      "header_values_by_duplicate_position": {
+        "Fwd Header Length": [
+          "32",
+          "32"
+        ],
+        "Bwd Header Length": [
+          "32"
+        ],
+        "min_seg_size_forward": [
+          "32"
+        ]
+      },
+      "matching_segments": 1,
+      "candidate_segments": [
+        {
+          "start_epoch_us": 1499092373912735,
+          "end_epoch_us": 1499092374003014,
+          "first_source_frame": 7671889,
+          "last_source_frame": 7671897,
+          "actual_udp_header_features": {
+            "Fwd Header Length": 8,
+            "Bwd Header Length": 8,
+            "min_seg_size_forward": 8
+          },
+          "previous_ipv4_tcp_header_hypothesis": {
+            "Fwd Header Length": 32,
+            "Bwd Header Length": 32,
+            "min_seg_size_forward": 32
+          },
+          "packets_without_preceding_tcp_context": 0,
+          "first_16_packet_contexts": [
+            {
+              "source_frame": 7671889,
+              "epoch_us": 1499092373912735,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 7671886,
+                "epoch_us": 1499092373899722,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 7671897,
+              "epoch_us": 1499092374003014,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 7671896,
+                "epoch_us": 1499092373981038,
+                "header_bytes": 32
+              }
+            }
+          ],
+          "packet_contexts_omitted": 0
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "32",
+          "actual_udp_value": 8,
+          "hypothesis_value": 32,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 2,
+          "original_string": "32",
+          "actual_udp_value": 8,
+          "hypothesis_value": 32,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "32",
+          "actual_udp_value": 8,
+          "hypothesis_value": 32,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "duplicate_occurrence": 1,
+          "original_string": "32",
+          "actual_udp_value": 8,
+          "hypothesis_value": 32,
+          "matches_hypothesis": true
+        }
+      ],
+      "status": "hypothesis_match"
+    },
+    {
+      "original_record": 353090,
+      "duration_group": "1_to_under_60_seconds",
+      "selection_hash": "0003f748bd5a66509df5fcfcc2a8ca7f87f95a050b0f7723ba01928da11b2044",
+      "endpoints": [
+        "192.168.10.5",
+        60584,
+        "239.255.255.250",
+        1900
+      ],
+      "original_timestamp_unmodified": "03/07/2017 09:10:59",
+      "core_values": {
+        "Flow Duration": 3001582,
+        "Total Fwd Packets": 52,
+        "Total Backward Packets": 0,
+        "Total Length of Fwd Packets": 9048,
+        "Total Length of Bwd Packets": 0
+      },
+      "header_values_by_duplicate_position": {
+        "Fwd Header Length": [
+          "1040",
+          "1040"
+        ],
+        "Bwd Header Length": [
+          "0"
+        ],
+        "min_seg_size_forward": [
+          "20"
+        ]
+      },
+      "matching_segments": 1,
+      "candidate_segments": [
+        {
+          "start_epoch_us": 1499083859311409,
+          "end_epoch_us": 1499083862312991,
+          "first_source_frame": 99202,
+          "last_source_frame": 102673,
+          "actual_udp_header_features": {
+            "Fwd Header Length": 416,
+            "Bwd Header Length": 0,
+            "min_seg_size_forward": 8
+          },
+          "previous_ipv4_tcp_header_hypothesis": {
+            "Fwd Header Length": 1040,
+            "Bwd Header Length": 0,
+            "min_seg_size_forward": 20
+          },
+          "packets_without_preceding_tcp_context": 0,
+          "first_16_packet_contexts": [
+            {
+              "source_frame": 99202,
+              "epoch_us": 1499083859311409,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 99201,
+                "epoch_us": 1499083859311338,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 99204,
+              "epoch_us": 1499083859311599,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 99203,
+                "epoch_us": 1499083859311466,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 99205,
+              "epoch_us": 1499083859311601,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 99203,
+                "epoch_us": 1499083859311466,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 99206,
+              "epoch_us": 1499083859311602,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 99203,
+                "epoch_us": 1499083859311466,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 99207,
+              "epoch_us": 1499083859311603,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 99203,
+                "epoch_us": 1499083859311466,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 99208,
+              "epoch_us": 1499083859311604,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 99203,
+                "epoch_us": 1499083859311466,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 99209,
+              "epoch_us": 1499083859311605,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 99203,
+                "epoch_us": 1499083859311466,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 99210,
+              "epoch_us": 1499083859311606,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 99203,
+                "epoch_us": 1499083859311466,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 99211,
+              "epoch_us": 1499083859311608,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 99203,
+                "epoch_us": 1499083859311466,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 99212,
+              "epoch_us": 1499083859311609,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 99203,
+                "epoch_us": 1499083859311466,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 99213,
+              "epoch_us": 1499083859311610,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 99203,
+                "epoch_us": 1499083859311466,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 99214,
+              "epoch_us": 1499083859311611,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 99203,
+                "epoch_us": 1499083859311466,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 99215,
+              "epoch_us": 1499083859311612,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 99203,
+                "epoch_us": 1499083859311466,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 100462,
+              "epoch_us": 1499083860311831,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 100461,
+                "epoch_us": 1499083860310392,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 100463,
+              "epoch_us": 1499083860311835,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 100461,
+                "epoch_us": 1499083860310392,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 100464,
+              "epoch_us": 1499083860311836,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 100461,
+                "epoch_us": 1499083860310392,
+                "header_bytes": 20
+              }
+            }
+          ],
+          "packet_contexts_omitted": 36
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "1040",
+          "actual_udp_value": 416,
+          "hypothesis_value": 1040,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 2,
+          "original_string": "1040",
+          "actual_udp_value": 416,
+          "hypothesis_value": 1040,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "0",
+          "actual_udp_value": 0,
+          "hypothesis_value": 0,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "duplicate_occurrence": 1,
+          "original_string": "20",
+          "actual_udp_value": 8,
+          "hypothesis_value": 20,
+          "matches_hypothesis": true
+        }
+      ],
+      "status": "hypothesis_match"
+    },
+    {
+      "original_record": 378929,
+      "duration_group": "1_to_under_60_seconds",
+      "selection_hash": "00093e92bbe6cde9e522aa0ff73d25baa4ccc7da73323e305a9580feae1ed289",
+      "endpoints": [
+        "192.168.10.3",
+        61692,
+        "192.168.10.1",
+        53
+      ],
+      "original_timestamp_unmodified": "03/07/2017 04:31:26",
+      "core_values": {
+        "Flow Duration": 1964746,
+        "Total Fwd Packets": 2,
+        "Total Backward Packets": 2,
+        "Total Length of Fwd Packets": 97,
+        "Total Length of Bwd Packets": 356
+      },
+      "header_values_by_duplicate_position": {
+        "Fwd Header Length": [
+          "52",
+          "52"
+        ],
+        "Bwd Header Length": [
+          "52"
+        ],
+        "min_seg_size_forward": [
+          "20"
+        ]
+      },
+      "matching_segments": 1,
+      "candidate_segments": [
+        {
+          "start_epoch_us": 1499110286056256,
+          "end_epoch_us": 1499110288021002,
+          "first_source_frame": 11177425,
+          "last_source_frame": 11179608,
+          "actual_udp_header_features": {
+            "Fwd Header Length": 16,
+            "Bwd Header Length": 16,
+            "min_seg_size_forward": 8
+          },
+          "previous_ipv4_tcp_header_hypothesis": {
+            "Fwd Header Length": 52,
+            "Bwd Header Length": 52,
+            "min_seg_size_forward": 20
+          },
+          "packets_without_preceding_tcp_context": 0,
+          "first_16_packet_contexts": [
+            {
+              "source_frame": 11177425,
+              "epoch_us": 1499110286056256,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 11177422,
+                "epoch_us": 1499110286055663,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 11177557,
+              "epoch_us": 1499110286147106,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 11177548,
+                "epoch_us": 1499110286146271,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 11179414,
+              "epoch_us": 1499110287959799,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 11179411,
+                "epoch_us": 1499110287959682,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 11179608,
+              "epoch_us": 1499110288021002,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 11179607,
+                "epoch_us": 1499110288019238,
+                "header_bytes": 20
+              }
+            }
+          ],
+          "packet_contexts_omitted": 0
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "52",
+          "actual_udp_value": 16,
+          "hypothesis_value": 52,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 2,
+          "original_string": "52",
+          "actual_udp_value": 16,
+          "hypothesis_value": 52,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "52",
+          "actual_udp_value": 16,
+          "hypothesis_value": 52,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "duplicate_occurrence": 1,
+          "original_string": "20",
+          "actual_udp_value": 8,
+          "hypothesis_value": 20,
+          "matches_hypothesis": true
+        }
+      ],
+      "status": "hypothesis_match"
+    },
+    {
+      "original_record": 74929,
+      "duration_group": "1_to_under_60_seconds",
+      "selection_hash": "0010141c93aa70fec6b5734237b5c17024deb9f18be46f0f81444c92a7d390f2",
+      "endpoints": [
+        "192.168.10.3",
+        60764,
+        "192.168.10.1",
+        53
+      ],
+      "original_timestamp_unmodified": "03/07/2017 10:28:41",
+      "core_values": {
+        "Flow Duration": 14832492,
+        "Total Fwd Packets": 2,
+        "Total Backward Packets": 2,
+        "Total Length of Fwd Packets": 104,
+        "Total Length of Bwd Packets": 159
+      },
+      "header_values_by_duplicate_position": {
+        "Fwd Header Length": [
+          "52",
+          "52"
+        ],
+        "Bwd Header Length": [
+          "64"
+        ],
+        "min_seg_size_forward": [
+          "20"
+        ]
+      },
+      "matching_segments": 1,
+      "candidate_segments": [
+        {
+          "start_epoch_us": 1499088521969168,
+          "end_epoch_us": 1499088536801660,
+          "first_source_frame": 6594227,
+          "last_source_frame": 6601801,
+          "actual_udp_header_features": {
+            "Fwd Header Length": 16,
+            "Bwd Header Length": 16,
+            "min_seg_size_forward": 8
+          },
+          "previous_ipv4_tcp_header_hypothesis": {
+            "Fwd Header Length": 52,
+            "Bwd Header Length": 64,
+            "min_seg_size_forward": 20
+          },
+          "packets_without_preceding_tcp_context": 0,
+          "first_16_packet_contexts": [
+            {
+              "source_frame": 6594227,
+              "epoch_us": 1499088521969168,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 6594221,
+                "epoch_us": 1499088521959431,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 6594296,
+              "epoch_us": 1499088522000230,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 6594292,
+                "epoch_us": 1499088521997757,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 6601723,
+              "epoch_us": 1499088536771167,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 6601720,
+                "epoch_us": 1499088536767618,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 6601801,
+              "epoch_us": 1499088536801660,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 6601800,
+                "epoch_us": 1499088536800175,
+                "header_bytes": 32
+              }
+            }
+          ],
+          "packet_contexts_omitted": 0
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "52",
+          "actual_udp_value": 16,
+          "hypothesis_value": 52,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 2,
+          "original_string": "52",
+          "actual_udp_value": 16,
+          "hypothesis_value": 52,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "64",
+          "actual_udp_value": 16,
+          "hypothesis_value": 64,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "duplicate_occurrence": 1,
+          "original_string": "20",
+          "actual_udp_value": 8,
+          "hypothesis_value": 20,
+          "matches_hypothesis": true
+        }
+      ],
+      "status": "hypothesis_match"
+    },
+    {
+      "original_record": 364868,
+      "duration_group": "1_to_under_60_seconds",
+      "selection_hash": "0029688bd21724ba10ac75162abfb859d14dea9b3b369699c7de9864c3297f09",
+      "endpoints": [
+        "192.168.10.15",
+        51338,
+        "192.168.10.3",
+        53
+      ],
+      "original_timestamp_unmodified": "03/07/2017 04:49:01",
+      "core_values": {
+        "Flow Duration": 20585826,
+        "Total Fwd Packets": 4,
+        "Total Backward Packets": 4,
+        "Total Length of Fwd Packets": 154,
+        "Total Length of Bwd Packets": 524
+      },
+      "header_values_by_duplicate_position": {
+        "Fwd Header Length": [
+          "80",
+          "80"
+        ],
+        "Bwd Header Length": [
+          "80"
+        ],
+        "min_seg_size_forward": [
+          "20"
+        ]
+      },
+      "matching_segments": 1,
+      "candidate_segments": [
+        {
+          "start_epoch_us": 1499111341496715,
+          "end_epoch_us": 1499111362082541,
+          "first_source_frame": 11506329,
+          "last_source_frame": 11536361,
+          "actual_udp_header_features": {
+            "Fwd Header Length": 32,
+            "Bwd Header Length": 32,
+            "min_seg_size_forward": 8
+          },
+          "previous_ipv4_tcp_header_hypothesis": {
+            "Fwd Header Length": 80,
+            "Bwd Header Length": 80,
+            "min_seg_size_forward": 20
+          },
+          "packets_without_preceding_tcp_context": 0,
+          "first_16_packet_contexts": [
+            {
+              "source_frame": 11506329,
+              "epoch_us": 1499111341496715,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 11506324,
+                "epoch_us": 1499111341495502,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 11506330,
+              "epoch_us": 1499111341496718,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 11506324,
+                "epoch_us": 1499111341495502,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 11506331,
+              "epoch_us": 1499111341496830,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 11506324,
+                "epoch_us": 1499111341495502,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 11506332,
+              "epoch_us": 1499111341496878,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 11506324,
+                "epoch_us": 1499111341495502,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 11536358,
+              "epoch_us": 1499111362082348,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 11536357,
+                "epoch_us": 1499111362077218,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 11536359,
+              "epoch_us": 1499111362082351,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 11536357,
+                "epoch_us": 1499111362077218,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 11536360,
+              "epoch_us": 1499111362082493,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 11536357,
+                "epoch_us": 1499111362077218,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 11536361,
+              "epoch_us": 1499111362082541,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 11536357,
+                "epoch_us": 1499111362077218,
+                "header_bytes": 20
+              }
+            }
+          ],
+          "packet_contexts_omitted": 0
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "80",
+          "actual_udp_value": 32,
+          "hypothesis_value": 80,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 2,
+          "original_string": "80",
+          "actual_udp_value": 32,
+          "hypothesis_value": 80,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "80",
+          "actual_udp_value": 32,
+          "hypothesis_value": 80,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "duplicate_occurrence": 1,
+          "original_string": "20",
+          "actual_udp_value": 8,
+          "hypothesis_value": 20,
+          "matches_hypothesis": true
+        }
+      ],
+      "status": "hypothesis_match"
+    },
+    {
+      "original_record": 430543,
+      "duration_group": "1_to_under_60_seconds",
+      "selection_hash": "0037c1071182104dcb5fa5d764e48279766cf538b05e469c39c5a95e68865f18",
+      "endpoints": [
+        "192.168.10.5",
+        59607,
+        "172.217.10.33",
+        443
+      ],
+      "original_timestamp_unmodified": "03/07/2017 09:39:04",
+      "core_values": {
+        "Flow Duration": 17885556,
+        "Total Fwd Packets": 96,
+        "Total Backward Packets": 175,
+        "Total Length of Fwd Packets": 5609,
+        "Total Length of Bwd Packets": 223215
+      },
+      "header_values_by_duplicate_position": {
+        "Fwd Header Length": [
+          "2280",
+          "2280"
+        ],
+        "Bwd Header Length": [
+          "4208"
+        ],
+        "min_seg_size_forward": [
+          "20"
+        ]
+      },
+      "matching_segments": 1,
+      "candidate_segments": [
+        {
+          "start_epoch_us": 1499085544242790,
+          "end_epoch_us": 1499085562128346,
+          "first_source_frame": 4301508,
+          "last_source_frame": 4376334,
+          "actual_udp_header_features": {
+            "Fwd Header Length": 768,
+            "Bwd Header Length": 1400,
+            "min_seg_size_forward": 8
+          },
+          "previous_ipv4_tcp_header_hypothesis": {
+            "Fwd Header Length": 2280,
+            "Bwd Header Length": 4208,
+            "min_seg_size_forward": 20
+          },
+          "packets_without_preceding_tcp_context": 0,
+          "first_16_packet_contexts": [
+            {
+              "source_frame": 4301508,
+              "epoch_us": 1499085544242790,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 4301507,
+                "epoch_us": 1499085544240896,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 4301509,
+              "epoch_us": 1499085544242964,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 4301507,
+                "epoch_us": 1499085544240896,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 4301666,
+              "epoch_us": 1499085544281007,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 4301665,
+                "epoch_us": 1499085544281006,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 4301667,
+              "epoch_us": 1499085544281011,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 4301665,
+                "epoch_us": 1499085544281006,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 4301668,
+              "epoch_us": 1499085544281183,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 4301665,
+                "epoch_us": 1499085544281006,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 4301670,
+              "epoch_us": 1499085544281538,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 4301669,
+                "epoch_us": 1499085544281397,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 4301671,
+              "epoch_us": 1499085544281542,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 4301669,
+                "epoch_us": 1499085544281397,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 4301672,
+              "epoch_us": 1499085544281579,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 4301669,
+                "epoch_us": 1499085544281397,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 4301673,
+              "epoch_us": 1499085544281641,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 4301669,
+                "epoch_us": 1499085544281397,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 4301674,
+              "epoch_us": 1499085544281743,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 4301669,
+                "epoch_us": 1499085544281397,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 4301675,
+              "epoch_us": 1499085544281795,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 4301669,
+                "epoch_us": 1499085544281397,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 4301676,
+              "epoch_us": 1499085544281919,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 4301669,
+                "epoch_us": 1499085544281397,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 4301677,
+              "epoch_us": 1499085544282024,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 4301669,
+                "epoch_us": 1499085544281397,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 4301678,
+              "epoch_us": 1499085544282096,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 4301669,
+                "epoch_us": 1499085544281397,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 4301679,
+              "epoch_us": 1499085544282097,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 4301669,
+                "epoch_us": 1499085544281397,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 4301680,
+              "epoch_us": 1499085544282136,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 4301669,
+                "epoch_us": 1499085544281397,
+                "header_bytes": 20
+              }
+            }
+          ],
+          "packet_contexts_omitted": 255
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "2280",
+          "actual_udp_value": 768,
+          "hypothesis_value": 2280,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 2,
+          "original_string": "2280",
+          "actual_udp_value": 768,
+          "hypothesis_value": 2280,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "4208",
+          "actual_udp_value": 1400,
+          "hypothesis_value": 4208,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "duplicate_occurrence": 1,
+          "original_string": "20",
+          "actual_udp_value": 8,
+          "hypothesis_value": 20,
+          "matches_hypothesis": true
+        }
+      ],
+      "status": "hypothesis_match"
+    },
+    {
+      "original_record": 323248,
+      "duration_group": "1_to_under_60_seconds",
+      "selection_hash": "00413d48d90d91aa7c9c2527e83dae90447902c123a593dcf51f3d6199a90a33",
+      "endpoints": [
+        "192.168.10.3",
+        61812,
+        "192.168.10.1",
+        53
+      ],
+      "original_timestamp_unmodified": "03/07/2017 04:30:07",
+      "core_values": {
+        "Flow Duration": 37003707,
+        "Total Fwd Packets": 2,
+        "Total Backward Packets": 2,
+        "Total Length of Fwd Packets": 85,
+        "Total Length of Bwd Packets": 174
+      },
+      "header_values_by_duplicate_position": {
+        "Fwd Header Length": [
+          "72",
+          "72"
+        ],
+        "Bwd Header Length": [
+          "64"
+        ],
+        "min_seg_size_forward": [
+          "32"
+        ]
+      },
+      "matching_segments": 1,
+      "candidate_segments": [
+        {
+          "start_epoch_us": 1499110207880010,
+          "end_epoch_us": 1499110244883717,
+          "first_source_frame": 11149002,
+          "last_source_frame": 11162636,
+          "actual_udp_header_features": {
+            "Fwd Header Length": 16,
+            "Bwd Header Length": 16,
+            "min_seg_size_forward": 8
+          },
+          "previous_ipv4_tcp_header_hypothesis": {
+            "Fwd Header Length": 72,
+            "Bwd Header Length": 64,
+            "min_seg_size_forward": 32
+          },
+          "packets_without_preceding_tcp_context": 0,
+          "first_16_packet_contexts": [
+            {
+              "source_frame": 11149002,
+              "epoch_us": 1499110207880010,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 11148997,
+                "epoch_us": 1499110207879429,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 11149099,
+              "epoch_us": 1499110207940776,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 11149098,
+                "epoch_us": 1499110207939119,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 11162633,
+              "epoch_us": 1499110244853235,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 11162628,
+                "epoch_us": 1499110244839383,
+                "header_bytes": 40
+              }
+            },
+            {
+              "source_frame": 11162636,
+              "epoch_us": 1499110244883717,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 11162635,
+                "epoch_us": 1499110244857657,
+                "header_bytes": 32
+              }
+            }
+          ],
+          "packet_contexts_omitted": 0
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "72",
+          "actual_udp_value": 16,
+          "hypothesis_value": 72,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 2,
+          "original_string": "72",
+          "actual_udp_value": 16,
+          "hypothesis_value": 72,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "64",
+          "actual_udp_value": 16,
+          "hypothesis_value": 64,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "duplicate_occurrence": 1,
+          "original_string": "32",
+          "actual_udp_value": 8,
+          "hypothesis_value": 32,
+          "matches_hypothesis": true
+        }
+      ],
+      "status": "hypothesis_match"
+    },
+    {
+      "original_record": 246523,
+      "duration_group": "1_to_under_60_seconds",
+      "selection_hash": "0049a01d25c9f7b05006a1fe2995f0bd8fe0c751b4087ebe8b8957b7c4111ce0",
+      "endpoints": [
+        "192.168.10.3",
+        60993,
+        "192.168.10.1",
+        53
+      ],
+      "original_timestamp_unmodified": "03/07/2017 01:37:02",
+      "core_values": {
+        "Flow Duration": 1054513,
+        "Total Fwd Packets": 1,
+        "Total Backward Packets": 1,
+        "Total Length of Fwd Packets": 48,
+        "Total Length of Bwd Packets": 112
+      },
+      "header_values_by_duplicate_position": {
+        "Fwd Header Length": [
+          "32",
+          "32"
+        ],
+        "Bwd Header Length": [
+          "20"
+        ],
+        "min_seg_size_forward": [
+          "32"
+        ]
+      },
+      "matching_segments": 1,
+      "candidate_segments": [
+        {
+          "start_epoch_us": 1499099822683739,
+          "end_epoch_us": 1499099823738252,
+          "first_source_frame": 9123242,
+          "last_source_frame": 9123455,
+          "actual_udp_header_features": {
+            "Fwd Header Length": 8,
+            "Bwd Header Length": 8,
+            "min_seg_size_forward": 8
+          },
+          "previous_ipv4_tcp_header_hypothesis": {
+            "Fwd Header Length": 32,
+            "Bwd Header Length": 20,
+            "min_seg_size_forward": 32
+          },
+          "packets_without_preceding_tcp_context": 0,
+          "first_16_packet_contexts": [
+            {
+              "source_frame": 9123242,
+              "epoch_us": 1499099822683739,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 9123239,
+                "epoch_us": 1499099822657910,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 9123455,
+              "epoch_us": 1499099823738252,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 9123454,
+                "epoch_us": 1499099823720280,
+                "header_bytes": 20
+              }
+            }
+          ],
+          "packet_contexts_omitted": 0
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "32",
+          "actual_udp_value": 8,
+          "hypothesis_value": 32,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 2,
+          "original_string": "32",
+          "actual_udp_value": 8,
+          "hypothesis_value": 32,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "20",
+          "actual_udp_value": 8,
+          "hypothesis_value": 20,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "duplicate_occurrence": 1,
+          "original_string": "32",
+          "actual_udp_value": 8,
+          "hypothesis_value": 32,
+          "matches_hypothesis": true
+        }
+      ],
+      "status": "hypothesis_match"
+    },
+    {
+      "original_record": 39248,
+      "duration_group": "1_to_under_60_seconds",
+      "selection_hash": "0051e1e599c4a2f1b74df0a6f3614f601f30e87718b84809c5b74260e52a00a0",
+      "endpoints": [
+        "192.168.10.3",
+        61444,
+        "192.168.10.1",
+        53
+      ],
+      "original_timestamp_unmodified": "03/07/2017 09:58:33",
+      "core_values": {
+        "Flow Duration": 22680705,
+        "Total Fwd Packets": 2,
+        "Total Backward Packets": 2,
+        "Total Length of Fwd Packets": 100,
+        "Total Length of Bwd Packets": 132
+      },
+      "header_values_by_duplicate_position": {
+        "Fwd Header Length": [
+          "52",
+          "52"
+        ],
+        "Bwd Header Length": [
+          "52"
+        ],
+        "min_seg_size_forward": [
+          "20"
+        ]
+      },
+      "matching_segments": 1,
+      "candidate_segments": [
+        {
+          "start_epoch_us": 1499086713666530,
+          "end_epoch_us": 1499086736347235,
+          "first_source_frame": 6037015,
+          "last_source_frame": 6042104,
+          "actual_udp_header_features": {
+            "Fwd Header Length": 16,
+            "Bwd Header Length": 16,
+            "min_seg_size_forward": 8
+          },
+          "previous_ipv4_tcp_header_hypothesis": {
+            "Fwd Header Length": 52,
+            "Bwd Header Length": 52,
+            "min_seg_size_forward": 20
+          },
+          "packets_without_preceding_tcp_context": 0,
+          "first_16_packet_contexts": [
+            {
+              "source_frame": 6037015,
+              "epoch_us": 1499086713666530,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 6037012,
+                "epoch_us": 1499086713665049,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 6037022,
+              "epoch_us": 1499086713689932,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 6037021,
+                "epoch_us": 1499086713673825,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 6042097,
+              "epoch_us": 1499086736316283,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 6042084,
+                "epoch_us": 1499086736309299,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 6042104,
+              "epoch_us": 1499086736347235,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 6042084,
+                "epoch_us": 1499086736309299,
+                "header_bytes": 20
+              }
+            }
+          ],
+          "packet_contexts_omitted": 0
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "52",
+          "actual_udp_value": 16,
+          "hypothesis_value": 52,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 2,
+          "original_string": "52",
+          "actual_udp_value": 16,
+          "hypothesis_value": 52,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "52",
+          "actual_udp_value": 16,
+          "hypothesis_value": 52,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "duplicate_occurrence": 1,
+          "original_string": "20",
+          "actual_udp_value": 8,
+          "hypothesis_value": 20,
+          "matches_hypothesis": true
+        }
+      ],
+      "status": "hypothesis_match"
+    },
+    {
+      "original_record": 8833,
+      "duration_group": "60_to_120_seconds",
+      "selection_hash": "000982f88c9f50f76d7ab045da620c302110dc1714980fd06cf6f0f2292ca828",
+      "endpoints": [
+        "192.168.10.3",
+        60755,
+        "192.168.10.1",
+        53
+      ],
+      "original_timestamp_unmodified": "03/07/2017 09:19:42",
+      "core_values": {
+        "Flow Duration": 108642264,
+        "Total Fwd Packets": 2,
+        "Total Backward Packets": 2,
+        "Total Length of Fwd Packets": 112,
+        "Total Length of Bwd Packets": 182
+      },
+      "header_values_by_duplicate_position": {
+        "Fwd Header Length": [
+          "52",
+          "52"
+        ],
+        "Bwd Header Length": [
+          "52"
+        ],
+        "min_seg_size_forward": [
+          "20"
+        ]
+      },
+      "matching_segments": 1,
+      "candidate_segments": [
+        {
+          "start_epoch_us": 1499084382317921,
+          "end_epoch_us": 1499084490960185,
+          "first_source_frame": 1595657,
+          "last_source_frame": 2050851,
+          "actual_udp_header_features": {
+            "Fwd Header Length": 16,
+            "Bwd Header Length": 16,
+            "min_seg_size_forward": 8
+          },
+          "previous_ipv4_tcp_header_hypothesis": {
+            "Fwd Header Length": 52,
+            "Bwd Header Length": 52,
+            "min_seg_size_forward": 20
+          },
+          "packets_without_preceding_tcp_context": 0,
+          "first_16_packet_contexts": [
+            {
+              "source_frame": 1595657,
+              "epoch_us": 1499084382317921,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 1595654,
+                "epoch_us": 1499084382313161,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 1595814,
+              "epoch_us": 1499084382341255,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 1595813,
+                "epoch_us": 1499084382339872,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 2050753,
+              "epoch_us": 1499084490928166,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 2050726,
+                "epoch_us": 1499084490918534,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 2050851,
+              "epoch_us": 1499084490960185,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 2050841,
+                "epoch_us": 1499084490958426,
+                "header_bytes": 20
+              }
+            }
+          ],
+          "packet_contexts_omitted": 0
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "52",
+          "actual_udp_value": 16,
+          "hypothesis_value": 52,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 2,
+          "original_string": "52",
+          "actual_udp_value": 16,
+          "hypothesis_value": 52,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "52",
+          "actual_udp_value": 16,
+          "hypothesis_value": 52,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "duplicate_occurrence": 1,
+          "original_string": "20",
+          "actual_udp_value": 8,
+          "hypothesis_value": 20,
+          "matches_hypothesis": true
+        }
+      ],
+      "status": "hypothesis_match"
+    },
+    {
+      "original_record": 327983,
+      "duration_group": "60_to_120_seconds",
+      "selection_hash": "003636763e8e241d94406520eda7c816e51cb4e9a56f2e8bbac31dfb18fc384d",
+      "endpoints": [
+        "192.168.10.5",
+        49189,
+        "192.168.10.3",
+        53
+      ],
+      "original_timestamp_unmodified": "03/07/2017 04:08:43",
+      "core_values": {
+        "Flow Duration": 86171280,
+        "Total Fwd Packets": 4,
+        "Total Backward Packets": 4,
+        "Total Length of Fwd Packets": 186,
+        "Total Length of Bwd Packets": 410
+      },
+      "header_values_by_duplicate_position": {
+        "Fwd Header Length": [
+          "104",
+          "104"
+        ],
+        "Bwd Header Length": [
+          "104"
+        ],
+        "min_seg_size_forward": [
+          "20"
+        ]
+      },
+      "matching_segments": 1,
+      "candidate_segments": [
+        {
+          "start_epoch_us": 1499108923657462,
+          "end_epoch_us": 1499109009828742,
+          "first_source_frame": 10931686,
+          "last_source_frame": 10949620,
+          "actual_udp_header_features": {
+            "Fwd Header Length": 32,
+            "Bwd Header Length": 32,
+            "min_seg_size_forward": 8
+          },
+          "previous_ipv4_tcp_header_hypothesis": {
+            "Fwd Header Length": 104,
+            "Bwd Header Length": 104,
+            "min_seg_size_forward": 20
+          },
+          "packets_without_preceding_tcp_context": 0,
+          "first_16_packet_contexts": [
+            {
+              "source_frame": 10931686,
+              "epoch_us": 1499108923657462,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 10931685,
+                "epoch_us": 1499108923657019,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 10931687,
+              "epoch_us": 1499108923657465,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 10931685,
+                "epoch_us": 1499108923657019,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 10931689,
+              "epoch_us": 1499108923657592,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 10931685,
+                "epoch_us": 1499108923657019,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 10931690,
+              "epoch_us": 1499108923657595,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 10931685,
+                "epoch_us": 1499108923657019,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 10949617,
+              "epoch_us": 1499109009828574,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 10949616,
+                "epoch_us": 1499109009827579,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 10949618,
+              "epoch_us": 1499109009828578,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 10949616,
+                "epoch_us": 1499109009827579,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 10949619,
+              "epoch_us": 1499109009828739,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 10949616,
+                "epoch_us": 1499109009827579,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 10949620,
+              "epoch_us": 1499109009828742,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 10949616,
+                "epoch_us": 1499109009827579,
+                "header_bytes": 20
+              }
+            }
+          ],
+          "packet_contexts_omitted": 0
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "104",
+          "actual_udp_value": 32,
+          "hypothesis_value": 104,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 2,
+          "original_string": "104",
+          "actual_udp_value": 32,
+          "hypothesis_value": 104,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "104",
+          "actual_udp_value": 32,
+          "hypothesis_value": 104,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "duplicate_occurrence": 1,
+          "original_string": "20",
+          "actual_udp_value": 8,
+          "hypothesis_value": 20,
+          "matches_hypothesis": true
+        }
+      ],
+      "status": "hypothesis_match"
+    },
+    {
+      "original_record": 289,
+      "duration_group": "60_to_120_seconds",
+      "selection_hash": "004e0447fd226d559ac0d81bd783b7b3adf55c20525c12eb0718ca832b612202",
+      "endpoints": [
+        "192.168.10.17",
+        123,
+        "199.199.208.25",
+        123
+      ],
+      "original_timestamp_unmodified": "03/07/2017 09:00:22",
+      "core_values": {
+        "Flow Duration": 69050211,
+        "Total Fwd Packets": 2,
+        "Total Backward Packets": 2,
+        "Total Length of Fwd Packets": 96,
+        "Total Length of Bwd Packets": 96
+      },
+      "header_values_by_duplicate_position": {
+        "Fwd Header Length": [
+          "40",
+          "40"
+        ],
+        "Bwd Header Length": [
+          "40"
+        ],
+        "min_seg_size_forward": [
+          "20"
+        ]
+      },
+      "matching_segments": 1,
+      "candidate_segments": [
+        {
+          "start_epoch_us": 1499083222332617,
+          "end_epoch_us": 1499083291382828,
+          "first_source_frame": 12064,
+          "last_source_frame": 14879,
+          "actual_udp_header_features": {
+            "Fwd Header Length": 16,
+            "Bwd Header Length": 16,
+            "min_seg_size_forward": 8
+          },
+          "previous_ipv4_tcp_header_hypothesis": {
+            "Fwd Header Length": 40,
+            "Bwd Header Length": 40,
+            "min_seg_size_forward": 20
+          },
+          "packets_without_preceding_tcp_context": 0,
+          "first_16_packet_contexts": [
+            {
+              "source_frame": 12064,
+              "epoch_us": 1499083222332617,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 12052,
+                "epoch_us": 1499083217797942,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 12066,
+              "epoch_us": 1499083222382791,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 12052,
+                "epoch_us": 1499083217797942,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 14878,
+              "epoch_us": 1499083291332647,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 14870,
+                "epoch_us": 1499083290209208,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 14879,
+              "epoch_us": 1499083291382828,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 14870,
+                "epoch_us": 1499083290209208,
+                "header_bytes": 20
+              }
+            }
+          ],
+          "packet_contexts_omitted": 0
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "40",
+          "actual_udp_value": 16,
+          "hypothesis_value": 40,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 2,
+          "original_string": "40",
+          "actual_udp_value": 16,
+          "hypothesis_value": 40,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "40",
+          "actual_udp_value": 16,
+          "hypothesis_value": 40,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "duplicate_occurrence": 1,
+          "original_string": "20",
+          "actual_udp_value": 8,
+          "hypothesis_value": 20,
+          "matches_hypothesis": true
+        }
+      ],
+      "status": "hypothesis_match"
+    },
+    {
+      "original_record": 18151,
+      "duration_group": "60_to_120_seconds",
+      "selection_hash": "0052313047722a206122dd617b9e18dfbd957b7569db6b259f0b9815e83227fc",
+      "endpoints": [
+        "192.168.10.3",
+        61357,
+        "192.168.10.1",
+        53
+      ],
+      "original_timestamp_unmodified": "03/07/2017 09:23:52",
+      "core_values": {
+        "Flow Duration": 74944449,
+        "Total Fwd Packets": 4,
+        "Total Backward Packets": 4,
+        "Total Length of Fwd Packets": 210,
+        "Total Length of Bwd Packets": 428
+      },
+      "header_values_by_duplicate_position": {
+        "Fwd Header Length": [
+          "104",
+          "104"
+        ],
+        "Bwd Header Length": [
+          "112"
+        ],
+        "min_seg_size_forward": [
+          "20"
+        ]
+      },
+      "matching_segments": 1,
+      "candidate_segments": [
+        {
+          "start_epoch_us": 1499084632075346,
+          "end_epoch_us": 1499084707019795,
+          "first_source_frame": 2170329,
+          "last_source_frame": 2214952,
+          "actual_udp_header_features": {
+            "Fwd Header Length": 32,
+            "Bwd Header Length": 32,
+            "min_seg_size_forward": 8
+          },
+          "previous_ipv4_tcp_header_hypothesis": {
+            "Fwd Header Length": 104,
+            "Bwd Header Length": 112,
+            "min_seg_size_forward": 20
+          },
+          "packets_without_preceding_tcp_context": 0,
+          "first_16_packet_contexts": [
+            {
+              "source_frame": 2170329,
+              "epoch_us": 1499084632075346,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 2170308,
+                "epoch_us": 1499084631602173,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 2170345,
+              "epoch_us": 1499084632105867,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 2170342,
+                "epoch_us": 1499084632104904,
+                "header_bytes": 40
+              }
+            },
+            {
+              "source_frame": 2178526,
+              "epoch_us": 1499084652484066,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 2178524,
+                "epoch_us": 1499084652467234,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 2178527,
+              "epoch_us": 1499084652484582,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 2178524,
+                "epoch_us": 1499084652467234,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 2208194,
+              "epoch_us": 1499084687838137,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 2208191,
+                "epoch_us": 1499084687822950,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 2208326,
+              "epoch_us": 1499084687886062,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 2208325,
+                "epoch_us": 1499084687885910,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 2214896,
+              "epoch_us": 1499084706971798,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 2214891,
+                "epoch_us": 1499084706970716,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 2214952,
+              "epoch_us": 1499084707019795,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 2214951,
+                "epoch_us": 1499084707003848,
+                "header_bytes": 20
+              }
+            }
+          ],
+          "packet_contexts_omitted": 0
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "104",
+          "actual_udp_value": 32,
+          "hypothesis_value": 104,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 2,
+          "original_string": "104",
+          "actual_udp_value": 32,
+          "hypothesis_value": 104,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "112",
+          "actual_udp_value": 32,
+          "hypothesis_value": 112,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "duplicate_occurrence": 1,
+          "original_string": "20",
+          "actual_udp_value": 8,
+          "hypothesis_value": 20,
+          "matches_hypothesis": true
+        }
+      ],
+      "status": "hypothesis_match"
+    },
+    {
+      "original_record": 149451,
+      "duration_group": "60_to_120_seconds",
+      "selection_hash": "005f534a41d0c08f2e61af712da67a701f68fd72e2f87251586c902e472a91ec",
+      "endpoints": [
+        "192.168.10.3",
+        62536,
+        "192.168.10.1",
+        53
+      ],
+      "original_timestamp_unmodified": "03/07/2017 11:37:23",
+      "core_values": {
+        "Flow Duration": 111058155,
+        "Total Fwd Packets": 2,
+        "Total Backward Packets": 2,
+        "Total Length of Fwd Packets": 98,
+        "Total Length of Bwd Packets": 178
+      },
+      "header_values_by_duplicate_position": {
+        "Fwd Header Length": [
+          "64",
+          "64"
+        ],
+        "Bwd Header Length": [
+          "52"
+        ],
+        "min_seg_size_forward": [
+          "20"
+        ]
+      },
+      "matching_segments": 1,
+      "candidate_segments": [
+        {
+          "start_epoch_us": 1499092643437726,
+          "end_epoch_us": 1499092754495881,
+          "first_source_frame": 7743713,
+          "last_source_frame": 7756713,
+          "actual_udp_header_features": {
+            "Fwd Header Length": 16,
+            "Bwd Header Length": 16,
+            "min_seg_size_forward": 8
+          },
+          "previous_ipv4_tcp_header_hypothesis": {
+            "Fwd Header Length": 64,
+            "Bwd Header Length": 52,
+            "min_seg_size_forward": 20
+          },
+          "packets_without_preceding_tcp_context": 0,
+          "first_16_packet_contexts": [
+            {
+              "source_frame": 7743713,
+              "epoch_us": 1499092643437726,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 7743708,
+                "epoch_us": 1499092643429870,
+                "header_bytes": 44
+              }
+            },
+            {
+              "source_frame": 7743734,
+              "epoch_us": 1499092643545364,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 7743733,
+                "epoch_us": 1499092643516448,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 7756698,
+              "epoch_us": 1499092754434567,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 7756695,
+                "epoch_us": 1499092754434378,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 7756713,
+              "epoch_us": 1499092754495881,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 7756712,
+                "epoch_us": 1499092754485726,
+                "header_bytes": 20
+              }
+            }
+          ],
+          "packet_contexts_omitted": 0
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "64",
+          "actual_udp_value": 16,
+          "hypothesis_value": 64,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 2,
+          "original_string": "64",
+          "actual_udp_value": 16,
+          "hypothesis_value": 64,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "52",
+          "actual_udp_value": 16,
+          "hypothesis_value": 52,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "duplicate_occurrence": 1,
+          "original_string": "20",
+          "actual_udp_value": 8,
+          "hypothesis_value": 20,
+          "matches_hypothesis": true
+        }
+      ],
+      "status": "hypothesis_match"
+    },
+    {
+      "original_record": 430088,
+      "duration_group": "60_to_120_seconds",
+      "selection_hash": "0068a264726e3d0829d192fb2d7a93a190372d2781044c6df694b17a29495828",
+      "endpoints": [
+        "192.168.10.3",
+        60442,
+        "192.168.10.1",
+        53
+      ],
+      "original_timestamp_unmodified": "03/07/2017 04:44:50",
+      "core_values": {
+        "Flow Duration": 97106756,
+        "Total Fwd Packets": 2,
+        "Total Backward Packets": 2,
+        "Total Length of Fwd Packets": 101,
+        "Total Length of Bwd Packets": 269
+      },
+      "header_values_by_duplicate_position": {
+        "Fwd Header Length": [
+          "64",
+          "64"
+        ],
+        "Bwd Header Length": [
+          "40"
+        ],
+        "min_seg_size_forward": [
+          "32"
+        ]
+      },
+      "matching_segments": 1,
+      "candidate_segments": [
+        {
+          "start_epoch_us": 1499111090481566,
+          "end_epoch_us": 1499111187588322,
+          "first_source_frame": 11419452,
+          "last_source_frame": 11452117,
+          "actual_udp_header_features": {
+            "Fwd Header Length": 16,
+            "Bwd Header Length": 16,
+            "min_seg_size_forward": 8
+          },
+          "previous_ipv4_tcp_header_hypothesis": {
+            "Fwd Header Length": 64,
+            "Bwd Header Length": 40,
+            "min_seg_size_forward": 32
+          },
+          "packets_without_preceding_tcp_context": 0,
+          "first_16_packet_contexts": [
+            {
+              "source_frame": 11419452,
+              "epoch_us": 1499111090481566,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 11419438,
+                "epoch_us": 1499111090474142,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 11419470,
+              "epoch_us": 1499111090511904,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 11419458,
+                "epoch_us": 1499111090507873,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 11452034,
+              "epoch_us": 1499111187528147,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 11452031,
+                "epoch_us": 1499111187527082,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 11452117,
+              "epoch_us": 1499111187588322,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 11452116,
+                "epoch_us": 1499111187587300,
+                "header_bytes": 20
+              }
+            }
+          ],
+          "packet_contexts_omitted": 0
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "64",
+          "actual_udp_value": 16,
+          "hypothesis_value": 64,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 2,
+          "original_string": "64",
+          "actual_udp_value": 16,
+          "hypothesis_value": 64,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "40",
+          "actual_udp_value": 16,
+          "hypothesis_value": 40,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "duplicate_occurrence": 1,
+          "original_string": "32",
+          "actual_udp_value": 8,
+          "hypothesis_value": 32,
+          "matches_hypothesis": true
+        }
+      ],
+      "status": "hypothesis_match"
+    },
+    {
+      "original_record": 217209,
+      "duration_group": "60_to_120_seconds",
+      "selection_hash": "00867797a320d27527e26639ff75a7a1196d037b71f39417808e0937d5314b8d",
+      "endpoints": [
+        "192.168.10.3",
+        60653,
+        "192.168.10.1",
+        53
+      ],
+      "original_timestamp_unmodified": "03/07/2017 01:43:23",
+      "core_values": {
+        "Flow Duration": 62561209,
+        "Total Fwd Packets": 2,
+        "Total Backward Packets": 2,
+        "Total Length of Fwd Packets": 92,
+        "Total Length of Bwd Packets": 300
+      },
+      "header_values_by_duplicate_position": {
+        "Fwd Header Length": [
+          "64",
+          "64"
+        ],
+        "Bwd Header Length": [
+          "64"
+        ],
+        "min_seg_size_forward": [
+          "32"
+        ]
+      },
+      "matching_segments": 1,
+      "candidate_segments": [
+        {
+          "start_epoch_us": 1499100203855990,
+          "end_epoch_us": 1499100266417199,
+          "first_source_frame": 9203914,
+          "last_source_frame": 9211396,
+          "actual_udp_header_features": {
+            "Fwd Header Length": 16,
+            "Bwd Header Length": 16,
+            "min_seg_size_forward": 8
+          },
+          "previous_ipv4_tcp_header_hypothesis": {
+            "Fwd Header Length": 64,
+            "Bwd Header Length": 64,
+            "min_seg_size_forward": 32
+          },
+          "packets_without_preceding_tcp_context": 0,
+          "first_16_packet_contexts": [
+            {
+              "source_frame": 9203914,
+              "epoch_us": 1499100203855990,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 9203909,
+                "epoch_us": 1499100203854765,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 9203982,
+              "epoch_us": 1499100203886552,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 9203981,
+                "epoch_us": 1499100203884838,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 9211253,
+              "epoch_us": 1499100266325351,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 9211242,
+                "epoch_us": 1499100266321927,
+                "header_bytes": 32
+              }
+            },
+            {
+              "source_frame": 9211396,
+              "epoch_us": 1499100266417199,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 9211390,
+                "epoch_us": 1499100266415406,
+                "header_bytes": 32
+              }
+            }
+          ],
+          "packet_contexts_omitted": 0
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "64",
+          "actual_udp_value": 16,
+          "hypothesis_value": 64,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 2,
+          "original_string": "64",
+          "actual_udp_value": 16,
+          "hypothesis_value": 64,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "64",
+          "actual_udp_value": 16,
+          "hypothesis_value": 64,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "duplicate_occurrence": 1,
+          "original_string": "32",
+          "actual_udp_value": 8,
+          "hypothesis_value": 32,
+          "matches_hypothesis": true
+        }
+      ],
+      "status": "hypothesis_match"
+    },
+    {
+      "original_record": 51174,
+      "duration_group": "60_to_120_seconds",
+      "selection_hash": "00894aa305b6953f6ae70423fd17be758040847c5ba00f4092fda50aac6657b9",
+      "endpoints": [
+        "192.168.10.3",
+        61571,
+        "192.168.10.1",
+        53
+      ],
+      "original_timestamp_unmodified": "03/07/2017 09:58:00",
+      "core_values": {
+        "Flow Duration": 92023749,
+        "Total Fwd Packets": 2,
+        "Total Backward Packets": 2,
+        "Total Length of Fwd Packets": 104,
+        "Total Length of Bwd Packets": 286
+      },
+      "header_values_by_duplicate_position": {
+        "Fwd Header Length": [
+          "40",
+          "40"
+        ],
+        "Bwd Header Length": [
+          "40"
+        ],
+        "min_seg_size_forward": [
+          "20"
+        ]
+      },
+      "matching_segments": 1,
+      "candidate_segments": [
+        {
+          "start_epoch_us": 1499086680802951,
+          "end_epoch_us": 1499086772826700,
+          "first_source_frame": 6022199,
+          "last_source_frame": 6054987,
+          "actual_udp_header_features": {
+            "Fwd Header Length": 16,
+            "Bwd Header Length": 16,
+            "min_seg_size_forward": 8
+          },
+          "previous_ipv4_tcp_header_hypothesis": {
+            "Fwd Header Length": 40,
+            "Bwd Header Length": 40,
+            "min_seg_size_forward": 20
+          },
+          "packets_without_preceding_tcp_context": 0,
+          "first_16_packet_contexts": [
+            {
+              "source_frame": 6022199,
+              "epoch_us": 1499086680802951,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 6022196,
+                "epoch_us": 1499086680801066,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 6022203,
+              "epoch_us": 1499086680863690,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 6022202,
+                "epoch_us": 1499086680847905,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 6054935,
+              "epoch_us": 1499086772796181,
+              "direction": "forward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 6054921,
+                "epoch_us": 1499086772772179,
+                "header_bytes": 20
+              }
+            },
+            {
+              "source_frame": 6054987,
+              "epoch_us": 1499086772826700,
+              "direction": "backward",
+              "udp_header_bytes": 8,
+              "previous_ipv4_tcp": {
+                "source_frame": 6054984,
+                "epoch_us": 1499086772825140,
+                "header_bytes": 20
+              }
+            }
+          ],
+          "packet_contexts_omitted": 0
+        }
+      ],
+      "header_checks": [
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "40",
+          "actual_udp_value": 16,
+          "hypothesis_value": 40,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "duplicate_occurrence": 2,
+          "original_string": "40",
+          "actual_udp_value": 16,
+          "hypothesis_value": 40,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "duplicate_occurrence": 1,
+          "original_string": "40",
+          "actual_udp_value": 16,
+          "hypothesis_value": 40,
+          "matches_hypothesis": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "duplicate_occurrence": 1,
+          "original_string": "20",
+          "actual_udp_value": 8,
+          "hypothesis_value": 20,
+          "matches_hypothesis": true
+        }
+      ],
+      "status": "hypothesis_match"
+    }
+  ],
+  "limitations": [
+    "Selected Monday development references only; not a full compatibility approval.",
+    "Uses a Python hypothesis simulator, not historical native-parser state.",
+    "Only valid unfragmented IPv4 TCP packets supply preceding context; IPv6/tunnels are not reconstructed.",
+    "Unmatched/ambiguous references require separate review and are not counted as successful matches.",
+    "Three header features only; no other features, graphs, or predictions validated."
+  ],
+  "exporter_modified": false,
+  "preprocessing_refitted": false,
+  "model_inference_performed": false,
+  "full_exporter_compatibility_established": false
+}

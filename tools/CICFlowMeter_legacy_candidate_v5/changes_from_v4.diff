@@ -1,0 +1,32 @@
+--- v4/PacketReader.java
++++ v5/PacketReader.java
+@@ -23,6 +23,8 @@
+ 	private IdGenerator  generator = new IdGenerator();
+ 	private Pcap pcapReader;
+ 	
++	// Experimental explicit capture-context state; not a recovery of native memory behaviour.
++    private int legacyPreviousIpv4TcpHeaderBytes = -1;
+ 	private long firstPacket;
+ 	private long lastPacket;
+ 	
+@@ -141,11 +143,19 @@
+ 					// EXPERIMENTAL legacy length: includes captured Ethernet padding.
+ 					packetInfo.setPayloadBytes(packet.size() - tcp.getOffset() - tcp.getHeaderLength());
+ 					packetInfo.setHeaderBytes(tcp.getHeaderLength());
++                    legacyPreviousIpv4TcpHeaderBytes = tcp.getHeaderLength();
+ 				}else if(packet.hasHeader(this.udp)){
+ 					packetInfo.setSrcPort(udp.source());
+ 					packetInfo.setDstPort(udp.destination());
+ 					packetInfo.setPayloadBytes(udp.getPayloadLength());
+-					packetInfo.setHeaderBytes(udp.getHeaderLength());
++					// Experimental legacy CSV emulation, scoped to contextual IPv4 fixtures.
++                    // Keep an explicit value rather than reading stale native memory.
++                    if (legacyPreviousIpv4TcpHeaderBytes < 0) {
++                        System.err.println("LEGACY_CONTEXT_MISSING: UDP before any IPv4 TCP packet");
++                        packetInfo.setHeaderBytes(udp.getHeaderLength());
++                    } else {
++                        packetInfo.setHeaderBytes(legacyPreviousIpv4TcpHeaderBytes);
++                    }
+ 					packetInfo.setProtocol(17);			
+ 				}else {
+ 					/*logger.debug("other packet Ethernet -> {}"+  packet.hasHeader(new Ethernet()));

@@ -1,0 +1,70 @@
+{
+  "status": "comparison_complete",
+  "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+  "records": [
+    {
+      "original_record": 9,
+      "fixture": "endpoint_1031",
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 426718,
+      "fixture": "endpoint_1031",
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 170343,
+      "fixture": "tcp_60537",
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 254659,
+      "fixture": "tcp_39778",
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 327607,
+      "fixture": "udp_55421",
+      "feature_count": 75,
+      "exactly_equal_float32_features": 72,
+      "differences_beyond_tolerance": [
+        {
+          "feature": "Fwd Header Length",
+          "original_transformed": 0.25136837363243103,
+          "candidate_transformed": -0.8989747762680054,
+          "absolute_difference": 1.1503431499004364
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original_transformed": 0.2753423750400543,
+          "candidate_transformed": -0.43225526809692383,
+          "absolute_difference": 0.7075976431369781
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original_transformed": -0.960679829120636,
+          "candidate_transformed": -4.377725601196289,
+          "absolute_difference": 3.417045772075653
+        }
+      ],
+      "maximum_absolute_difference": 3.417045772075653
+    }
+  ],
+  "rtol": 1e-06,
+  "atol": 1e-06,
+  "preprocessing_refitted": false,
+  "model_inference_performed": false,
+  "scope": "Five selected development flows only; edge features only, no node aggregation or graph completeness validation."
+}

@@ -1,0 +1,52 @@
+{
+  "status": "local_java_core_checks_passed",
+  "reference_flows": 77,
+  "exact_75_feature_matches": 77,
+  "tasks": [
+    {
+      "task": "v5_failed_audit_regression",
+      "summary": {
+        "model_features_match": 48
+      },
+      "reference_flows": 48
+    },
+    {
+      "task": "previous_udp_development",
+      "summary": {
+        "model_features_match": 25
+      },
+      "reference_flows": 25
+    },
+    {
+      "task": "previous_short_tcp",
+      "summary": {
+        "model_features_match": 2
+      },
+      "reference_flows": 2
+    },
+    {
+      "task": "tcp_60537",
+      "summary": {
+        "model_features_match": 1
+      },
+      "reference_flows": 1
+    },
+    {
+      "task": "tcp_39778",
+      "summary": {
+        "model_features_match": 1
+      },
+      "reference_flows": 1
+    }
+  ],
+  "boundary_checks": [
+    "Observed TCP backward-window zero remains zero",
+    "Non-FIN gap of 6000100 us retains Idle Max and Active Max",
+    "Closing TCP FIN gap does not add Active/Idle values"
+  ],
+  "v5_independent_report_recomputed_exactly": true,
+  "native_windows_exporter_run_locally": false,
+  "independent_validation": false,
+  "full_exporter_compatibility_established": false,
+  "method": "Python PCAP-to-packet-field harness feeding actual compiled Java FlowGenerator and BasicFlow; comparison to frozen training preprocessing."
+}

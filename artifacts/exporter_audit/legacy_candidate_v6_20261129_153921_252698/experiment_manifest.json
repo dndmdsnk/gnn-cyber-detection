@@ -1,0 +1,67 @@
+{
+  "profile": "legacy_candidate_v6",
+  "parent_v5_sha256": "c557ab4794f34c893a5f2ba8b020f0b151a46b47cdfd0b0a0a6ae065998f1068",
+  "candidate_jar_sha256": "b14ee797f304bd8cbdcb72a846efe8dec7349cdff9f52cf740e10203d2c7cc79",
+  "javac": "javac 1.8.0_504",
+  "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+  "runtime_jar_hashes": {
+    "CICFlowMeter-legacy-candidate.jar": "b14ee797f304bd8cbdcb72a846efe8dec7349cdff9f52cf740e10203d2c7cc79",
+    "animal-sniffer-annotations-1.14.jar": "2068320bd6bad744c3673ab048f67e30bef8f518996fa380033556600669905d",
+    "checker-compat-qual-2.0.0.jar": "a40b2ce6d8551e5b90b1bf637064303f32944d61b52ab2014e38699df573941b",
+    "commons-io-2.5.jar": "a10418348d234968600ccb1d988efcbbd08716e1d96936ccc1880e7d22513474",
+    "commons-lang3-3.6.jar": "89c27f03fff18d0b06e7afd7ef25e209766df95b6c1269d6c3ebbdea48d5f284",
+    "commons-math3-3.5.jar": "dcf9768726b82e8d7b8a928447b08bca7cfe2773d5120a63a41ec224207c1a29",
+    "error_prone_annotations-2.1.3.jar": "03d0329547c13da9e17c634d1049ea2ead093925e290567e1a364fd6b1fc7ff8",
+    "guava-23.6-jre.jar": "7d48e30849cb452629c53c41776f96db201145147bb71ac2c94e7345675faff7",
+    "hamcrest-core-1.3.jar": "66fdef91e9739348df7a096aa384a5685f4e875584cce89386a7a47251c4d8e9",
+    "j2objc-annotations-1.1.jar": "2994a7eb78f2710bd3d3bfb639b2c94e219cedac0d4d084d516e78c16dddecf6",
+    "java-cup-0.11a.jar": "9afcfd0996dcc9a933e66749988428ad964d8c1b678107fe688a6fa55325e17e",
+    "jfreechart-1.5.0.jar": "ae3788e0977723ed6769d3569c6f2003df8735eca6fc108c67ad10a62a15bc5e",
+    "jnetpcap-1.4.1.jar": "eb01353d0d2b01fc531789eb7310b03392ec1eda119940d82de82302d8f5f9aa",
+    "jsr305-1.3.9.jar": "905721a0eea90a81534abb7ee6ef4ea2e5e645fa1def0a5cd88402df1b46c9ed",
+    "junit-4.12.jar": "59721f0805e223d84b90677887d9ff567dc534d7c502ca903c0c2b17f05c116a",
+    "log4j-1.2.17.jar": "1d31696445697720527091754369082a6651bd49781b6005deb94e56753406f9",
+    "log4j-api-2.11.0.jar": "fa5828950269b0ae425c96d889f18f40b336e9fa886841ae06bb9225511f1217",
+    "log4j-core-2.11.0.jar": "c32029b32da3d8cf2feca0790a4bc2331ea7eb62ab368a8980b90c7d8c8101e0",
+    "slf4j-api-1.7.25.jar": "18c4a0095d5c1da6b817592e767bb23d29dd2f560ad74df75ff3961dbde25b79",
+    "slf4j-log4j12-1.7.25.jar": "ddb343954deb6f046f862606c534178730c02ed23d0b7f6ca1012c1e3fa74273",
+    "tika-core-1.17.jar": "77c0a63d7693dc968553f92ef061469979b04d458bb11996d7738c45c5f66b5c",
+    "weka-stable-3.6.14.jar": "3d5655755da257ab93f6254f887129da23d8068ec1efda7d6b9da9ee84af4e2a"
+  },
+  "native_jnetpcap_sha256": "4288ee5676042e0cf7183af37b843fc3323c8a02d3b46bc9ce62a9ceceaf294a",
+  "fixture_sha256": {
+    "tcp_39778_reference.json": "19da9566214a63ed6aad648bb181867131fd17dec784eb8162fe2f1147e877be",
+    "udp_with_tcp_context.pcap": "42873a9b5e2e92d1f8068c9e493d140405832b76816bf0ebd3a20ced71198502",
+    "endpoint_1031.pcap": "6fddf293f1ed4b6665fc392c65780b04f545485101ff9269350484a7e6a9ce33",
+    "tcp_60537.pcap": "4608bd40f5259c200a17e521b021a4bb48eec41fdae92824588bf686edb5ed4a",
+    "tcp_60537_reference.json": "31327b96f3eaded9969cf813179b022965f79ca1c36de9237d409d67f55866b6",
+    "tcp_39778.pcap": "7c7ecfc6c772c44467d32d8fe73c7b6a81e5f5002105a7722b1c3e6392ae3759",
+    "udp_references.json": "b09cc92899a256455a04a2961418050dd6fb2515fd9cd471222c0e04684b527f",
+    "independent_context.pcap": "93c91e72859808a1be3b9b44cae4891e22b614efbcb5db2d67f2fe99aabc3713",
+    "short_tcp_references.json": "ea70052bd3d76ed940ca170f6c11635ba216e36262bdfdf78ee2acb81ae918da",
+    "independent_references.json": "a8cd71aa2760632729712724626d54384d8dfe9fd838eb5aa99af4e1df55501a"
+  },
+  "patched_files": {
+    "src/main/java/cic/cs/unb/ca/jnetpcap/PacketReader.java": {
+      "source_normalized_sha256": "af2c08f298fef4fde099b8f2d833cf63ddc9ff88e46a82a4dee27481b6f6e2f3",
+      "patched_normalized_sha256": "51ea79293db60542b2ef4db6b1a6a052f44d9e61ccb5e0aef5df98de314ada3f",
+      "patch_file": "patched/PacketReader.java"
+    },
+    "src/main/java/cic/cs/unb/ca/jnetpcap/FlowGenerator.java": {
+      "source_normalized_sha256": "c66cb2d4fd97b8f3d0dac74e116e0cf12fe7de99508350222b474d876237e05e",
+      "patched_normalized_sha256": "4dc091dc2525c5c519dabb4e9155a43d42f49bdb2ba4fa1c847ebed0568433c4",
+      "patch_file": "patched/FlowGenerator.java"
+    },
+    "src/main/java/cic/cs/unb/ca/jnetpcap/BasicFlow.java": {
+      "source_normalized_sha256": "4426eec437dcec592df48a095c89a76ba4d1f3cfa94fe53cc8db2a8d772583db",
+      "patched_normalized_sha256": "29d78ce6a63a968ed7b7399737b459a644e72e8eb729851d0b5b7e2a4f2bb94d",
+      "patch_file": "patched/BasicFlow.java"
+    }
+  },
+  "validation_type": "development_regression",
+  "independent_validation": false,
+  "reason": "The V5 48-flow independent audit exposed six failures and informed V6.",
+  "existing_v5_modified": false,
+  "preprocessing_refitted": false,
+  "model_inference_performed": false
+}

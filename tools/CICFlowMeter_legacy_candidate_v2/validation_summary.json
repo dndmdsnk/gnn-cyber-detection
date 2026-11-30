@@ -1,0 +1,24 @@
+{
+  "profile": "legacy_candidate_v2",
+  "parent_profile": "legacy_candidate_v1",
+  "windows_v1_report_rechecked": true,
+  "windows_v1_csv_sha256": "f285cb2c7f8e9836300776d4c3da317060f5f77cb594cf9f51f0101c76595fbd",
+  "java_compile": "passed against actual project-version dependencies; Linux JDK21 compiler -source8 -target8",
+  "java_core_fixture": "two flows, required values passed",
+  "required_unique_numerical_fields_per_record": 50,
+  "candidate_flag_columns_per_record": 8,
+  "remaining_numeric_mismatches": 6,
+  "remaining_fields": [
+    "Bwd Avg Bytes/Bulk",
+    "Bwd Avg Packets/Bulk",
+    "Bwd Avg Bulk Rate"
+  ],
+  "synthetic_subflow_checks": [
+    "first nonempty subflow counted",
+    "gap exactly 1s does not add subflow",
+    "gap greater than 1s adds subflow; integer division retained"
+  ],
+  "v1_to_v2_regression": "Every fixture CSV value unchanged except four subflow values per flow and the metadata version.",
+  "windows_v2_native_end_to_end": "pending user run",
+  "full_compatibility_established": false
+}

@@ -1,0 +1,121 @@
+{
+  "status": "v6_development_regression_complete",
+  "candidate_jar_sha256": "b14ee797f304bd8cbdcb72a846efe8dec7349cdff9f52cf740e10203d2c7cc79",
+  "reference_flows": 2,
+  "summary": {
+    "model_features_match": 2
+  },
+  "by_protocol_and_duration": {
+    "6_short_tcp_development": {
+      "model_features_match": 2
+    }
+  },
+  "counts": {
+    "native_csv_rows": 2
+  },
+  "records": [
+    {
+      "original_record": 9,
+      "protocol": 6,
+      "duration_group": "short_tcp_development",
+      "endpoints": [
+        "192.168.10.9",
+        1031,
+        "192.168.10.3",
+        88
+      ],
+      "matching_segments": 1,
+      "status": "model_features_match",
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0,
+      "numeric_mismatches": [
+        {
+          "field": "Bwd Avg Bytes/Bulk",
+          "original_column_position": 66,
+          "original": "0",
+          "candidate": "898",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Packets/Bulk",
+          "original_column_position": 67,
+          "original": "0",
+          "candidate": "7",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Bulk Rate",
+          "original_column_position": 68,
+          "original": "0",
+          "candidate": "1753906",
+          "matches": false
+        }
+      ],
+      "candidate_start_epoch_us": "1499082998033562",
+      "candidate_end_epoch_us": "1499082998034171"
+    },
+    {
+      "original_record": 426718,
+      "protocol": 6,
+      "duration_group": "short_tcp_development",
+      "endpoints": [
+        "192.168.10.9",
+        1031,
+        "192.168.10.3",
+        88
+      ],
+      "matching_segments": 1,
+      "status": "model_features_match",
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0,
+      "numeric_mismatches": [
+        {
+          "field": "Bwd Avg Bytes/Bulk",
+          "original_column_position": 66,
+          "original": "0",
+          "candidate": "30",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Packets/Bulk",
+          "original_column_position": 67,
+          "original": "0",
+          "candidate": "5",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Bulk Rate",
+          "original_column_position": 68,
+          "original": "0",
+          "candidate": "576923",
+          "matches": false
+        }
+      ],
+      "candidate_start_epoch_us": "1499082998034219",
+      "candidate_end_epoch_us": "1499082998034271"
+    }
+  ],
+  "rtol": 1e-06,
+  "atol": 1e-06,
+  "matching_rule": "Unique exact directed endpoints, protocol, duration, forward/backward packet counts and payload-byte totals. Headers and remaining features are excluded from matching. Unmatched and ambiguous cases are not successes.",
+  "limitations": [
+    "The 48-reference V5 audit informed V6; all references here are now development regressions, not independent V6 validation.",
+    "Deterministic stratified engineering sample, not a statistically representative sample or ML holdout.",
+    "Only uniquely aligned flows can be compared; do not ignore unmatched or ambiguous cases.",
+    "No full capture/window parity, node aggregation, prediction, IPv6 or fragmentation validation."
+  ],
+  "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+  "preprocessing_refitted": false,
+  "separate_candidate_built": true,
+  "existing_exporter_modified": false,
+  "independent_validation": false,
+  "model_inference_performed": false,
+  "full_exporter_compatibility_established": false,
+  "profile": "legacy_candidate_v6",
+  "native_csv_sha256": "0725b366df0ab6c6ad5d0fbbefe3283f5d9897576bc91c9f75e2022622df1d68",
+  "fixture_sha256": "6fddf293f1ed4b6665fc392c65780b04f545485101ff9269350484a7e6a9ce33"
+}

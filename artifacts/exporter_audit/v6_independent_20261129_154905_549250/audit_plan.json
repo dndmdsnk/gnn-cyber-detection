@@ -1,0 +1,44 @@
+{
+  "profile": "legacy_candidate_v6",
+  "frozen_candidate_sha256": "b14ee797f304bd8cbdcb72a846efe8dec7349cdff9f52cf740e10203d2c7cc79",
+  "selection_seed": "monday-frozen-v6-validation-v1",
+  "reference_count": 48,
+  "protocols": {
+    "TCP": 24,
+    "UDP": 24
+  },
+  "duration_groups_us": [
+    [
+      0,
+      1000000
+    ],
+    [
+      1000000,
+      60000000
+    ],
+    [
+      60000000,
+      120000000
+    ]
+  ],
+  "duration_interval_note": "First two groups upper-exclusive; final group includes 120000000.",
+  "references_per_protocol_duration_group": 8,
+  "excluded_previous_reference_endpoint_pairs": 76,
+  "selection": "Fixed SHA-256 ranking of original parsed record positions, excluding previously used bidirectional protocol/endpoints. Endpoint/core eligibility only, no candidate output or header agreement used.",
+  "matching": "Unique directed endpoints, protocol, exact duration, packet counts and payload-byte totals. Unmatched/ambiguous are reported and never counted as successful comparisons.",
+  "model_features": 75,
+  "comparison_rtol": 1e-06,
+  "comparison_atol": 1e-06,
+  "report_exact_float32_matches": true,
+  "fragment_policy": "Revalidate complete reviewed fragment byte ranges against the new endpoints; stop if selected endpoint affected, unknown/changed fragment encountered, or evidence incomplete. Do not reselect after stopping.",
+  "preserve_all_outcomes": true,
+  "rebuild_or_tune_candidate": false,
+  "retrain_or_refit": false,
+  "limitations": [
+    "Monday training capture only",
+    "Deterministic stratified engineering sample, not statistically representative",
+    "No graph/window/inference parity",
+    "No IPv6 or fragmented-flow compatibility claim",
+    "Prior UDP context hypothesis remains explicit emulation"
+  ]
+}

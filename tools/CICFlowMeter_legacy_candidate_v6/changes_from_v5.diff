@@ -1,0 +1,33 @@
+--- V5/BasicFlow.java
++++ V6/BasicFlow.java
+@@ -363,7 +363,11 @@
+ 		if(((packet.getTimeStamp() - sfLastPacketTS)/(double)1000000)  > 1.0){
+ 			sfCount ++ ;
+ 			long lastSFduration = packet.getTimeStamp() - sfAcHelper;
++// Closing TCP FIN is included in counts/duration, but not Active/Idle.
++			// FlowGenerator already skips its explicit Active/Idle update on FIN.
++			if (!(packet.getProtocol() == 6 && packet.hasFlagFIN())) {
+ 			updateActiveIdleTime(packet.getTimeStamp(), this.activityTimeout);
++			}
+ 			sfAcHelper = packet.getTimeStamp();
+ 		}
+ 
+@@ -1046,7 +1050,8 @@
+ 	
+ 	public int getInit_Win_bytes_backward() {
+ 		// UDP has no TCP receive window; preserve the training missing sentinel.
+-		return this.protocol == 17 ? -1 : Init_Win_bytes_backward;
++		// No backward observation means missing, not a zero receive window.
++		return this.protocol == 17 || this.backward.isEmpty() ? -1 : Init_Win_bytes_backward;
+ 	}
+ 	
+ 	public long getAct_data_pkt_forward() {
+@@ -1276,7 +1281,7 @@
+         dump.append(separator).append(exportFirstPacketFlags.toCsv());
+         dump.append(separator).append(flowStartTime);
+         dump.append(separator).append(flowLastSeen);
+-        dump.append(separator).append("legacy_candidate_v5");
++        dump.append(separator).append("legacy_candidate_v6");
+ 
+     	
+     	return dump.toString();

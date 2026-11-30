@@ -1,0 +1,51 @@
+{
+  "status": "development_regression_complete",
+  "reference_flows": 77,
+  "exact_75_feature_matches": 77,
+  "tasks": [
+    {
+      "task": "v5_failed_audit_regression",
+      "reference_flows": 48,
+      "summary": {
+        "model_features_match": 48
+      },
+      "exact_75_feature_matches": 48
+    },
+    {
+      "task": "previous_udp_development",
+      "reference_flows": 25,
+      "summary": {
+        "model_features_match": 25
+      },
+      "exact_75_feature_matches": 25
+    },
+    {
+      "task": "previous_short_tcp",
+      "reference_flows": 2,
+      "summary": {
+        "model_features_match": 2
+      },
+      "exact_75_feature_matches": 2
+    },
+    {
+      "task": "tcp_60537",
+      "reference_flows": 1,
+      "summary": {
+        "model_features_match": 1
+      },
+      "exact_75_feature_matches": 1
+    },
+    {
+      "task": "tcp_39778",
+      "reference_flows": 1,
+      "summary": {
+        "model_features_match": 1
+      },
+      "exact_75_feature_matches": 1
+    }
+  ],
+  "candidate_jar_sha256": "b14ee797f304bd8cbdcb72a846efe8dec7349cdff9f52cf740e10203d2c7cc79",
+  "independent_validation": false,
+  "full_exporter_compatibility_established": false,
+  "model_inference_performed": false
+}

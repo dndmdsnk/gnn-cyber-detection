@@ -1,0 +1,114 @@
+[
+  {
+    "epoch": 1,
+    "epoch_seed": 43,
+    "training_weighted_cross_entropy": 0.8006700306223489,
+    "validation": {
+      "unweighted_cross_entropy": 0.13159206284647235,
+      "threshold": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_positive_rate": 0.0007378425658529964,
+      "roc_auc": 0.9262714121973472,
+      "average_precision": 0.03793405906123034,
+      "confusion_matrix": [
+        [
+          456400,
+          337
+        ],
+        [
+          2216,
+          0
+        ]
+      ],
+      "confusion_matrix_layout": "[[TN, FP], [FN, TP]]",
+      "rows": 458953,
+      "attack_rows": 2216
+    }
+  },
+  {
+    "epoch": 2,
+    "epoch_seed": 44,
+    "training_weighted_cross_entropy": 0.47714096765783254,
+    "validation": {
+      "unweighted_cross_entropy": 0.05783232239078761,
+      "threshold": 0.5,
+      "precision": 0.0012315270935960591,
+      "recall": 0.0004512635379061372,
+      "f1": 0.0006605019815059445,
+      "false_positive_rate": 0.0017756389344414838,
+      "roc_auc": 0.8127585682757386,
+      "average_precision": 0.013085271918523973,
+      "confusion_matrix": [
+        [
+          455926,
+          811
+        ],
+        [
+          2215,
+          1
+        ]
+      ],
+      "confusion_matrix_layout": "[[TN, FP], [FN, TP]]",
+      "rows": 458953,
+      "attack_rows": 2216
+    }
+  },
+  {
+    "epoch": 3,
+    "epoch_seed": 45,
+    "training_weighted_cross_entropy": 0.3184596231051899,
+    "validation": {
+      "unweighted_cross_entropy": 0.05878520771231105,
+      "threshold": 0.5,
+      "precision": 0.02761061946902655,
+      "recall": 0.0351985559566787,
+      "f1": 0.03094624082523309,
+      "false_positive_rate": 0.006014402161418935,
+      "roc_auc": 0.8400583578859961,
+      "average_precision": 0.015214361781047563,
+      "confusion_matrix": [
+        [
+          453990,
+          2747
+        ],
+        [
+          2138,
+          78
+        ]
+      ],
+      "confusion_matrix_layout": "[[TN, FP], [FN, TP]]",
+      "rows": 458953,
+      "attack_rows": 2216
+    }
+  },
+  {
+    "epoch": 4,
+    "epoch_seed": 46,
+    "training_weighted_cross_entropy": 0.28804087682562995,
+    "validation": {
+      "unweighted_cross_entropy": 0.07000719000079861,
+      "threshold": 0.5,
+      "precision": 0.012648918958670393,
+      "recall": 0.0388086642599278,
+      "f1": 0.019079312257348862,
+      "false_positive_rate": 0.014697736334039063,
+      "roc_auc": 0.8421670407664716,
+      "average_precision": 0.015284288356987422,
+      "confusion_matrix": [
+        [
+          450024,
+          6713
+        ],
+        [
+          2130,
+          86
+        ]
+      ],
+      "confusion_matrix_layout": "[[TN, FP], [FN, TP]]",
+      "rows": 458953,
+      "attack_rows": 2216
+    }
+  }
+]

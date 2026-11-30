@@ -1,0 +1,30 @@
+{
+  "status": "installed_in_separate_copy",
+  "patch_version": "first_packet_metadata_v1",
+  "original_source": "D:\\gnn-cyber-detection\\tools\\CICFlowMeter-master",
+  "patched_source": "D:\\gnn-cyber-detection\\tools\\CICFlowMeter-first-packet",
+  "original_three_sources_unchanged": true,
+  "flow_generator_unchanged": true,
+  "snapshot_checks": "FIRST-PACKET SNAPSHOT CHECKS PASSED (256 flag combinations)",
+  "model_or_preprocessor_modified": false,
+  "full_exporter_build_performed": false,
+  "full_dataset_compatibility_verified": false,
+  "manifest": {
+    "patch_version": "first_packet_metadata_v1",
+    "original_sources": {
+      "BasicFlow.java": "408feaefe77ef323c4279e68fbec30763cd9fc630aa75310ed1cf63e0cac0752",
+      "FlowFeature.java": "fadddf4ff18de8507b7dbf8f1c9a51df8d249cc3dd92b041d12d0d9115d59f8c",
+      "FlowGenerator.java": "c66cb2d4fd97b8f3d0dac74e116e0cf12fe7de99508350222b474d876237e05e"
+    },
+    "patched_sources": {
+      "BasicFlow.java": "4426eec437dcec592df48a095c89a76ba4d1f3cfa94fe53cc8db2a8d772583db",
+      "ExportFirstPacketFlags.java": "712b59cd701dc820039a0563826143dad07048c232795ced8d02974cd7f1c57c",
+      "FlowFeature.java": "2fff42a6b7898fca5164e291298b7932f5db4f2dcc2cc36ffebbc4ea56288701"
+    },
+    "limitations": [
+      "Instrumentation only: flow segmentation, packet accounting, direction and other retained-feature semantics are not certified compatible with CICIDS2017.",
+      "Use command-line cfm.bat; GUI behavior with appended metadata is not validated."
+    ],
+    "checks_sha256": "f49a177e04c0c1785dfa0ac1ca86cd2748a67549bddd85d308272d9b5b8f900c"
+  }
+}

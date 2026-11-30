@@ -1,0 +1,66 @@
+{
+  "evaluation_split": "test",
+  "checkpoint_epoch": 4,
+  "checkpoint_sha256": "7b89605ee514ed1911c6dcd42df7e2340a3e3c167253e839bf817b4d3692cecd",
+  "graph_manifest_sha256": "7c63e5b8852d7e47685c71ef816cd05207922d0950042753632f039583944748",
+  "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+  "threshold_selected_on": "validation",
+  "graph_count": 97,
+  "rows": 703198,
+  "attack_rows": 288923,
+  "original_label_counts": {
+    "BENIGN": 414275,
+    "Bot": 1966,
+    "DDoS": 128027,
+    "PortScan": 158930
+  },
+  "average_precision": 0.9301748391293281,
+  "roc_auc": 0.9601795784807317,
+  "accuracy": 0.9517433212267384,
+  "balanced_accuracy": 0.9578277041670127,
+  "metrics_at_frozen_threshold": {
+    "threshold": 0.861933171749115,
+    "precision": 0.900660253731015,
+    "recall": 0.9919597955164525,
+    "f1": 0.9441078905151088,
+    "false_positive_rate": 0.07630438718242713,
+    "predicted_attack_flows": 318211,
+    "confusion_matrix": [
+      [
+        382664,
+        31611
+      ],
+      [
+        2323,
+        286600
+      ]
+    ],
+    "confusion_matrix_layout": "[[TN, FP], [FN, TP]]",
+    "per_original_label": {
+      "BENIGN": {
+        "rows": 414275,
+        "flagged_as_attack": 31611,
+        "not_flagged": 382664,
+        "false_positive_rate": 0.07630438718242713
+      },
+      "Bot": {
+        "rows": 1966,
+        "flagged_as_attack": 9,
+        "not_flagged": 1957,
+        "recall": 0.004577822990844354
+      },
+      "DDoS": {
+        "rows": 128027,
+        "flagged_as_attack": 128027,
+        "not_flagged": 0,
+        "recall": 1.0
+      },
+      "PortScan": {
+        "rows": 158930,
+        "flagged_as_attack": 158564,
+        "not_flagged": 366,
+        "recall": 0.997697099351916
+      }
+    }
+  }
+}

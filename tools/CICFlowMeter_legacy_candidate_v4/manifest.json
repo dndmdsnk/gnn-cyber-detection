@@ -1,0 +1,40 @@
+{
+  "profile": "legacy_candidate_v4",
+  "files": {
+    "src/main/java/cic/cs/unb/ca/jnetpcap/PacketReader.java": {
+      "source_normalized_sha256": "af2c08f298fef4fde099b8f2d833cf63ddc9ff88e46a82a4dee27481b6f6e2f3",
+      "patched_normalized_sha256": "4a586bf1e62f5b75940896340c175dd33a0e6f52958cd6f0fea7cc7f68d019cc",
+      "patch_file": "patched/PacketReader.java"
+    },
+    "src/main/java/cic/cs/unb/ca/jnetpcap/FlowGenerator.java": {
+      "source_normalized_sha256": "c66cb2d4fd97b8f3d0dac74e116e0cf12fe7de99508350222b474d876237e05e",
+      "patched_normalized_sha256": "4dc091dc2525c5c519dabb4e9155a43d42f49bdb2ba4fa1c847ebed0568433c4",
+      "patch_file": "patched/FlowGenerator.java"
+    },
+    "src/main/java/cic/cs/unb/ca/jnetpcap/BasicFlow.java": {
+      "source_normalized_sha256": "4426eec437dcec592df48a095c89a76ba4d1f3cfa94fe53cc8db2a8d772583db",
+      "patched_normalized_sha256": "b443771c8eaef171269a00c607df4a85f0ceaa867ecb55bbaa8c1ee9666cab6d",
+      "patch_file": "patched/BasicFlow.java"
+    }
+  },
+  "source_zip_sha256": "4090ed6161750810aa4e21dd7cf4d619e2df58d9718bb9fd38282d4968421f87",
+  "scope": "Experimental CSV compatibility candidate; UDP sentinel supported by 626913 original training UDP rows. UDP header features unresolved; no full compatibility approval.",
+  "unchanged_calculations": [
+    "bulk",
+    "active",
+    "idle",
+    "timestamp formatting"
+  ],
+  "fixture_sha256": {
+    "endpoint_1031.pcap": "6fddf293f1ed4b6665fc392c65780b04f545485101ff9269350484a7e6a9ce33",
+    "endpoint_1031.pcap_Flow.csv": "559ffec2f75b9dfabb9604a4b6d8d84063681e1453fc157c75c1c3d55534a788",
+    "extraction_report.json": "29dee07d824502b26b9ea8a589ad75e69d30f6a1ec74230bc10841aee3999cd7",
+    "original_1031_reference.json": "bf519893c8566a98c460fcab9efbd7581f8b9626b9b3b755a0b42330c88d6bb7",
+    "original_long_references.json": "ea3c4d26ac17ee0bdf7ddf4d51d217633cd0aff0357d520f3778cd4d978a5b1a",
+    "tcp_39778.pcap": "7c7ecfc6c772c44467d32d8fe73c7b6a81e5f5002105a7722b1c3e6392ae3759",
+    "tcp_60537.pcap": "4608bd40f5259c200a17e521b021a4bb48eec41fdae92824588bf686edb5ed4a",
+    "udp_55421.pcap": "ec694b8fe81ccc489c6e98b0c42e2cdf153b7b613b98141cf4dc05c98630b320"
+  },
+  "parent_profile": "legacy_candidate_v3",
+  "change_from_v3": "Protocol 17 only: window getters/CSV serialization return -1. Internal counters, TCP behavior, header features and all other calculations unchanged."
+}

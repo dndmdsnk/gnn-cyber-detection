@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "mode": "clean_csv_window_replay",
+  "window_start": "2017-07-06 09:20:00",
+  "window_end": "2017-07-06 09:25:00",
+  "input_rows": 5357,
+  "nodes": 434,
+  "flagged_flows": 93,
+  "unflagged_flows": 5264,
+  "threshold": 0.861933171749115,
+  "model_type": "hybrid_gnn",
+  "checkpoint_epoch": 4,
+  "checkpoint_sha256": "7b89605ee514ed1911c6dcd42df7e2340a3e3c167253e839bf817b4d3692cecd",
+  "decision_policy_sha256": "5dd3db5618b58f63d6171eaa049bec63a11e11f4b7d89db317088cc66449dfda",
+  "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+  "input_csv_sha256": "4d67c45c4fc8bf99d9f2f7c79a7917fdf53b38bf449aaba73346eb834e7ef179",
+  "ground_truth_required": false,
+  "preprocessing_refitted": false,
+  "optimizer_updates": 0,
+  "input_csv": "D:\\gnn-cyber-detection\\artifacts\\csv_inference\\hybrid_gnn_20261029_074625_665700\\input_flows.csv",
+  "alert_file": "D:\\gnn-cyber-detection\\artifacts\\csv_inference\\hybrid_gnn_20261029_074625_665700\\alerts.jsonl"
+}

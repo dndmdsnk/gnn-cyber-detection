@@ -1,0 +1,124 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+data/intermediate/
+data/graphs/
+
+# Large dataset files
+*.pcap
+*.pcapng
+*.parquet
+*.feather
+*.npy
+*.npz
+*.pkl
+
+# Trained models and checkpoints
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+checkpoints/
+
+# Compressed files
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# Credentials and sensitive information
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+~$*
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Jupyter cache
+.ipynb_checkpoints/
+
+# Training caches
+wandb/
+tensorboard/
+.cache/
+# Additional CICIDS2017 datasets
+data/interim/
+data/live/
+
+# Large audit databases
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+
+# Generated network flows
+artifacts/exporter_audit/**/flows/
+artifacts/exporter_audit/**/chunks/
+artifacts/exporter_audit/**/graph_snapshots/
+*.pcap_Flow.csv
+*.pcap_ISCX.csv
+
+# Runtime environments
+tools/first_packet_runtime_*/
+artifacts/exporter_audit/**/runtime/
+
+# Java and Gradle generated files
+.gradle/
+**/build/
+*.class
+*.jar
+
+# Dashboard dependencies and builds
+node_modules/
+.next/
+dist/
+coverage/
+
+# Runtime logs
+*.log
+logs/
+
+# Embedded third-party source copies
+artifacts/exporter_audit/**/source/
+# External software distributions
+tools/apache-maven-*/
+tools/CICFlowMeter-runtime/
+
+# Native binaries
+*.dll
+*.so
+*.exe

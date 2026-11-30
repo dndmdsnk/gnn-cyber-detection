@@ -1,0 +1,154 @@
+{
+  "status": "structure_inspection_complete",
+  "input_csv": "D:\\gnn-cyber-detection\\artifacts\\exporter_audit\\v7_full_tuesday_20261130_025550_615280\\flows\\Tuesday-WorkingHours_compat.pcap_Flow.csv",
+  "input_csv_sha256": "1f494a4853e881ecaf7022cb5bdaadc756342bff8faabdba8231d46ddd94d392",
+  "column_count": 95,
+  "counts": {
+    "nonempty_data_rows": 445908,
+    "end_before_start_rows": 17,
+    "negative_duration_rows": 17,
+    "empty_records": 0,
+    "malformed_records": 0,
+    "unexpected_metadata_version_rows": 0,
+    "invalid_epoch_metadata_rows": 0,
+    "invalid_duration_rows": 0,
+    "duration_vs_metadata_difference_rows": 0
+  },
+  "protocol_counts": {
+    "6": 245781,
+    "0": 315,
+    "17": 199812
+  },
+  "metadata_versions": {
+    "legacy_candidate_v7": 445908
+  },
+  "minimum_flow_start_unix_us": 1499169224398274,
+  "maximum_flow_last_seen_unix_us": 1499198431076755,
+  "first_20_issue_examples": [
+    {
+      "record": 24738,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 27022,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 74739,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 90839,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 103704,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 112258,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 119674,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 124890,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 142332,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 203776,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 205546,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 270575,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 317093,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 366656,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 380463,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 403645,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    },
+    {
+      "record": 416779,
+      "issues": [
+        "end_before_start",
+        "negative_duration"
+      ]
+    }
+  ],
+  "rows_removed": 0,
+  "input_modified": false,
+  "model_inference_performed": false,
+  "reference_feature_comparison_performed": false,
+  "full_exporter_compatibility_established": false,
+  "missing_context_log_lines": 0
+}

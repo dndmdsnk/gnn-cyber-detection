@@ -1,0 +1,9 @@
+{
+  "native_reference_pairs": 48,
+  "native_sample_modal_offset_seconds": 10800,
+  "note": "Sample-only timing check, not the full Monday timing result.",
+  "completion_boundary_scenario": "passed",
+  "tied_modal_offsets": "skipped as designed",
+  "afternoon_rule": "passed",
+  "full_monday_timing_executed_locally": false
+}

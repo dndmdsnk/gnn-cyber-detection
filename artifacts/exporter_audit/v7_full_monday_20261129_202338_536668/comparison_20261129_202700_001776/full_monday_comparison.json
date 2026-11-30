@@ -1,0 +1,1199 @@
+{
+  "status": "full_monday_comparison_complete",
+  "profile": "legacy_candidate_v7",
+  "inputs": {
+    "original": {
+      "counts": {
+        "rows": 529918,
+        "valid_duration_rows": 529903,
+        "invalid_duration_rows": 15,
+        "empty_records": 0,
+        "invalid_signature_rows": 0,
+        "duplicate_header_value_disagreement_rows": 0
+      },
+      "protocol_counts": {
+        "6": 305423,
+        "0": 317,
+        "17": 224178
+      },
+      "column_count": 85
+    },
+    "export": {
+      "counts": {
+        "rows": 529918,
+        "valid_duration_rows": 529903,
+        "invalid_duration_rows": 15,
+        "empty_records": 0,
+        "invalid_signature_rows": 0,
+        "duplicate_header_value_disagreement_rows": 0
+      },
+      "protocol_counts": {
+        "6": 305424,
+        "0": 316,
+        "17": 224178
+      },
+      "column_count": 95
+    }
+  },
+  "coverage": {
+    "original": {
+      "all_rows": {
+        "unique": 527953,
+        "ambiguous": 1963,
+        "unmatched": 2
+      },
+      "valid_duration_rows": {
+        "unique": 527938,
+        "ambiguous": 1963,
+        "unmatched": 2
+      }
+    },
+    "export": {
+      "all_rows": {
+        "unique": 527953,
+        "ambiguous": 1963,
+        "unmatched": 2
+      },
+      "valid_duration_rows": {
+        "unique": 527938,
+        "ambiguous": 1963,
+        "unmatched": 2
+      }
+    }
+  },
+  "comparison_counts": {
+    "unique_pairs": 527953,
+    "model_features_match": 527531,
+    "exact_75_float32_matches": 527531,
+    "model_feature_mismatches": 407,
+    "unique_pairs_excluded_invalid_duration": 15
+  },
+  "model_feature_mismatch_counts": {
+    "Init_Win_bytes_forward": 310,
+    "Init_Win_bytes_forward__missing": 310,
+    "Fwd Header Length": 95,
+    "min_seg_size_forward": 79,
+    "Bwd Header Length": 68,
+    "Fwd Header Length__missing": 23,
+    "min_seg_size_forward__missing": 23,
+    "Bwd Header Length__missing": 17,
+    "Init_Win_bytes_backward": 3,
+    "Init_Win_bytes_backward__missing": 3
+  },
+  "model_feature_maximum_absolute_differences": {
+    "Init_Win_bytes_forward": 2.872805595397949,
+    "Init_Win_bytes_forward__missing": 1.0,
+    "Fwd Header Length": 4.663160800933838,
+    "min_seg_size_forward": 14.100974678993225,
+    "Bwd Header Length": 2.2023889124393463,
+    "Fwd Header Length__missing": 1.0,
+    "min_seg_size_forward__missing": 1.0,
+    "Bwd Header Length__missing": 1.0,
+    "Init_Win_bytes_backward": 3.556619644165039,
+    "Init_Win_bytes_backward__missing": 1.0
+  },
+  "raw_numeric_mismatch_counts": {
+    "Bwd Avg Bytes/Bulk": 270633,
+    "Bwd Avg Packets/Bulk": 270633,
+    "Bwd Avg Bulk Rate": 270633,
+    "Init_Win_bytes_forward": 310,
+    "Fwd Header Length": 95,
+    "Fwd Header Length.1": 95,
+    "min_seg_size_forward": 79,
+    "Bwd Header Length": 68,
+    "Init_Win_bytes_backward": 3
+  },
+  "by_protocol": {
+    "6": {
+      "model_features_match": 305107
+    },
+    "0": {
+      "model_feature_mismatches": 310
+    },
+    "17": {
+      "model_features_match": 222424,
+      "model_feature_mismatches": 97
+    }
+  },
+  "first_30_model_mismatch_examples": [
+    {
+      "original_record": 74,
+      "export_record": 74,
+      "protocol": "0",
+      "differences": [
+        {
+          "feature": "Init_Win_bytes_forward",
+          "original": 0.0,
+          "export": -2.872805595397949
+        },
+        {
+          "feature": "Init_Win_bytes_forward__missing",
+          "original": 1.0,
+          "export": 0.0
+        }
+      ]
+    },
+    {
+      "original_record": 128,
+      "export_record": 128,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 4.106451511383057,
+          "export": 4.339470863342285
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": -13.238855361938477,
+          "export": -0.960679829120636
+        }
+      ]
+    },
+    {
+      "original_record": 134,
+      "export_record": 134,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.6761868000030518,
+          "export": 0.876746654510498
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 0.7538807392120361,
+          "export": 0.8603492379188538
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": -4.377725601196289,
+          "export": -0.960679829120636
+        }
+      ]
+    },
+    {
+      "original_record": 135,
+      "export_record": 135,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.6761868000030518,
+          "export": 0.876746654510498
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 0.7538807392120361,
+          "export": 0.8603492379188538
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": -4.377725601196289,
+          "export": -0.960679829120636
+        }
+      ]
+    },
+    {
+      "original_record": 137,
+      "export_record": 137,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.8563591241836548,
+          "export": 1.026340365409851
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 0.8495263457298279,
+          "export": 0.9397619962692261
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": -4.377725601196289,
+          "export": -0.960679829120636
+        }
+      ]
+    },
+    {
+      "original_record": 138,
+      "export_record": 138,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.8563591241836548,
+          "export": 1.026340365409851
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 0.8495263457298279,
+          "export": 0.9397619962692261
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": -4.377725601196289,
+          "export": -0.960679829120636
+        }
+      ]
+    },
+    {
+      "original_record": 140,
+      "export_record": 140,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.6761868000030518,
+          "export": 0.876746654510498
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 0.7538807392120361,
+          "export": 0.8603492379188538
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": -4.377725601196289,
+          "export": -0.960679829120636
+        }
+      ]
+    },
+    {
+      "original_record": 141,
+      "export_record": 141,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.8563591241836548,
+          "export": 1.026340365409851
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 0.8495263457298279,
+          "export": 0.9397619962692261
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": -4.377725601196289,
+          "export": -0.960679829120636
+        }
+      ]
+    },
+    {
+      "original_record": 142,
+      "export_record": 142,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.6761868000030518,
+          "export": 0.876746654510498
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 0.7538807392120361,
+          "export": 0.8603492379188538
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": -4.377725601196289,
+          "export": -0.960679829120636
+        }
+      ]
+    },
+    {
+      "original_record": 143,
+      "export_record": 143,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.6761868000030518,
+          "export": 0.876746654510498
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 0.7538807392120361,
+          "export": 0.8603492379188538
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": -4.377725601196289,
+          "export": -0.960679829120636
+        }
+      ]
+    },
+    {
+      "original_record": 145,
+      "export_record": 145,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.7476325035095215,
+          "export": 0.935513973236084
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 0.7918081283569336,
+          "export": 0.8915462493896484
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": -4.377725601196289,
+          "export": -0.960679829120636
+        }
+      ]
+    },
+    {
+      "original_record": 146,
+      "export_record": 146,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.7476325035095215,
+          "export": 0.935513973236084
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 0.7918081283569336,
+          "export": 0.8915462493896484
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": -4.377725601196289,
+          "export": -0.960679829120636
+        }
+      ]
+    },
+    {
+      "original_record": 147,
+      "export_record": 147,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.7476325035095215,
+          "export": 0.935513973236084
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 0.7918081283569336,
+          "export": 0.8915462493896484
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": -4.377725601196289,
+          "export": -0.960679829120636
+        }
+      ]
+    },
+    {
+      "original_record": 148,
+      "export_record": 148,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.0,
+          "export": 4.663160800933838
+        },
+        {
+          "feature": "Fwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": 0.0,
+          "export": -0.960679829120636
+        },
+        {
+          "feature": "min_seg_size_forward__missing",
+          "original": 1.0,
+          "export": 0.0
+        }
+      ]
+    },
+    {
+      "original_record": 152,
+      "export_record": 152,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 4.050507068634033,
+          "export": 4.276205539703369
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": -4.377725601196289,
+          "export": -0.960679829120636
+        }
+      ]
+    },
+    {
+      "original_record": 153,
+      "export_record": 153,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.9728463292121887,
+          "export": 1.4564282894134521
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 0.9113643765449524,
+          "export": 1.168076992034912
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": -13.238855361938477,
+          "export": -0.960679829120636
+        }
+      ]
+    },
+    {
+      "original_record": 155,
+      "export_record": 155,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.0,
+          "export": 1.125395655632019
+        },
+        {
+          "feature": "Fwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 0.0,
+          "export": 0.9923461675643921
+        },
+        {
+          "feature": "Bwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": 0.0,
+          "export": -0.960679829120636
+        },
+        {
+          "feature": "min_seg_size_forward__missing",
+          "original": 1.0,
+          "export": 0.0
+        }
+      ]
+    },
+    {
+      "original_record": 157,
+      "export_record": 157,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.0,
+          "export": 3.978397846221924
+        },
+        {
+          "feature": "Fwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": 0.0,
+          "export": -0.960679829120636
+        },
+        {
+          "feature": "min_seg_size_forward__missing",
+          "original": 1.0,
+          "export": 0.0
+        }
+      ]
+    },
+    {
+      "original_record": 158,
+      "export_record": 158,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 2.0798609256744385,
+          "export": 2.2608120441436768
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": -4.377725601196289,
+          "export": -0.960679829120636
+        }
+      ]
+    },
+    {
+      "original_record": 159,
+      "export_record": 159,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 1.1486902236938477,
+          "export": 0.9543554186820984
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 1.0047122240066528,
+          "export": 0.9015483260154724
+        }
+      ]
+    },
+    {
+      "original_record": 162,
+      "export_record": 162,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.0,
+          "export": 0.9909994602203369
+        },
+        {
+          "feature": "Fwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 0.0,
+          "export": 0.9210010766983032
+        },
+        {
+          "feature": "Bwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": 0.0,
+          "export": -0.960679829120636
+        },
+        {
+          "feature": "min_seg_size_forward__missing",
+          "original": 1.0,
+          "export": 0.0
+        }
+      ]
+    },
+    {
+      "original_record": 163,
+      "export_record": 163,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.0,
+          "export": 0.9909994602203369
+        },
+        {
+          "feature": "Fwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 0.0,
+          "export": 0.9210010766983032
+        },
+        {
+          "feature": "Bwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": 0.0,
+          "export": -0.960679829120636
+        },
+        {
+          "feature": "min_seg_size_forward__missing",
+          "original": 1.0,
+          "export": 0.0
+        }
+      ]
+    },
+    {
+      "original_record": 164,
+      "export_record": 164,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.0,
+          "export": 1.0435504913330078
+        },
+        {
+          "feature": "Fwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 0.0,
+          "export": 0.9488980770111084
+        },
+        {
+          "feature": "Bwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": 0.0,
+          "export": -0.960679829120636
+        },
+        {
+          "feature": "min_seg_size_forward__missing",
+          "original": 1.0,
+          "export": 0.0
+        }
+      ]
+    },
+    {
+      "original_record": 165,
+      "export_record": 165,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.0,
+          "export": 1.1714513301849365
+        },
+        {
+          "feature": "Fwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 0.0,
+          "export": 1.0167951583862305
+        },
+        {
+          "feature": "Bwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": 0.0,
+          "export": -0.960679829120636
+        },
+        {
+          "feature": "min_seg_size_forward__missing",
+          "original": 1.0,
+          "export": 0.0
+        }
+      ]
+    },
+    {
+      "original_record": 167,
+      "export_record": 167,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.0,
+          "export": 0.9909994602203369
+        },
+        {
+          "feature": "Fwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 0.0,
+          "export": 0.9210010766983032
+        },
+        {
+          "feature": "Bwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": 0.0,
+          "export": -0.960679829120636
+        },
+        {
+          "feature": "min_seg_size_forward__missing",
+          "original": 1.0,
+          "export": 0.0
+        }
+      ]
+    },
+    {
+      "original_record": 168,
+      "export_record": 168,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.0,
+          "export": 1.0435504913330078
+        },
+        {
+          "feature": "Fwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 0.0,
+          "export": 0.8709545135498047
+        },
+        {
+          "feature": "Bwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": 0.0,
+          "export": -0.960679829120636
+        },
+        {
+          "feature": "min_seg_size_forward__missing",
+          "original": 1.0,
+          "export": 0.0
+        }
+      ]
+    },
+    {
+      "original_record": 169,
+      "export_record": 169,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.0,
+          "export": 0.935513973236084
+        },
+        {
+          "feature": "Fwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 0.0,
+          "export": 0.8915462493896484
+        },
+        {
+          "feature": "Bwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": 0.0,
+          "export": -0.960679829120636
+        },
+        {
+          "feature": "min_seg_size_forward__missing",
+          "original": 1.0,
+          "export": 0.0
+        }
+      ]
+    },
+    {
+      "original_record": 170,
+      "export_record": 170,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.0,
+          "export": 0.8967243432998657
+        },
+        {
+          "feature": "Fwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 0.0,
+          "export": 0.8709545135498047
+        },
+        {
+          "feature": "Bwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": 0.0,
+          "export": -0.960679829120636
+        },
+        {
+          "feature": "min_seg_size_forward__missing",
+          "original": 1.0,
+          "export": 0.0
+        }
+      ]
+    },
+    {
+      "original_record": 171,
+      "export_record": 171,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.0,
+          "export": 0.9543554186820984
+        },
+        {
+          "feature": "Fwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 0.0,
+          "export": 0.9015483260154724
+        },
+        {
+          "feature": "Bwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": 0.0,
+          "export": -0.960679829120636
+        },
+        {
+          "feature": "min_seg_size_forward__missing",
+          "original": 1.0,
+          "export": 0.0
+        }
+      ]
+    },
+    {
+      "original_record": 172,
+      "export_record": 172,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.0,
+          "export": 0.8967243432998657
+        },
+        {
+          "feature": "Fwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 0.0,
+          "export": 0.8709545135498047
+        },
+        {
+          "feature": "Bwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": 0.0,
+          "export": -0.960679829120636
+        },
+        {
+          "feature": "min_seg_size_forward__missing",
+          "original": 1.0,
+          "export": 0.0
+        }
+      ]
+    }
+  ],
+  "first_30_raw_mismatch_examples": [
+    {
+      "original_record": 9,
+      "export_record": 9,
+      "field": "Bwd Avg Bytes/Bulk",
+      "original": "0",
+      "export": "898"
+    },
+    {
+      "original_record": 9,
+      "export_record": 9,
+      "field": "Bwd Avg Packets/Bulk",
+      "original": "0",
+      "export": "7"
+    },
+    {
+      "original_record": 9,
+      "export_record": 9,
+      "field": "Bwd Avg Bulk Rate",
+      "original": "0",
+      "export": "1753906"
+    },
+    {
+      "original_record": 10,
+      "export_record": 10,
+      "field": "Bwd Avg Bytes/Bulk",
+      "original": "0",
+      "export": "3720"
+    },
+    {
+      "original_record": 10,
+      "export_record": 10,
+      "field": "Bwd Avg Packets/Bulk",
+      "original": "0",
+      "export": "9"
+    },
+    {
+      "original_record": 10,
+      "export_record": 10,
+      "field": "Bwd Avg Bulk Rate",
+      "original": "0",
+      "export": "4558823"
+    },
+    {
+      "original_record": 11,
+      "export_record": 11,
+      "field": "Bwd Avg Bytes/Bulk",
+      "original": "0",
+      "export": "6182"
+    },
+    {
+      "original_record": 11,
+      "export_record": 11,
+      "field": "Bwd Avg Packets/Bulk",
+      "original": "0",
+      "export": "11"
+    },
+    {
+      "original_record": 11,
+      "export_record": 11,
+      "field": "Bwd Avg Bulk Rate",
+      "original": "0",
+      "export": "5650822"
+    },
+    {
+      "original_record": 12,
+      "export_record": 12,
+      "field": "Bwd Avg Bytes/Bulk",
+      "original": "0",
+      "export": "5632"
+    },
+    {
+      "original_record": 12,
+      "export_record": 12,
+      "field": "Bwd Avg Packets/Bulk",
+      "original": "0",
+      "export": "7"
+    },
+    {
+      "original_record": 12,
+      "export_record": 12,
+      "field": "Bwd Avg Bulk Rate",
+      "original": "0",
+      "export": "13220657"
+    },
+    {
+      "original_record": 14,
+      "export_record": 14,
+      "field": "Bwd Avg Bytes/Bulk",
+      "original": "0",
+      "export": "6220"
+    },
+    {
+      "original_record": 14,
+      "export_record": 14,
+      "field": "Bwd Avg Packets/Bulk",
+      "original": "0",
+      "export": "11"
+    },
+    {
+      "original_record": 14,
+      "export_record": 14,
+      "field": "Bwd Avg Bulk Rate",
+      "original": "0",
+      "export": "5906932"
+    },
+    {
+      "original_record": 15,
+      "export_record": 15,
+      "field": "Bwd Avg Bytes/Bulk",
+      "original": "0",
+      "export": "9884"
+    },
+    {
+      "original_record": 15,
+      "export_record": 15,
+      "field": "Bwd Avg Packets/Bulk",
+      "original": "0",
+      "export": "22"
+    },
+    {
+      "original_record": 15,
+      "export_record": 15,
+      "field": "Bwd Avg Bulk Rate",
+      "original": "0",
+      "export": "539932"
+    },
+    {
+      "original_record": 16,
+      "export_record": 16,
+      "field": "Bwd Avg Bytes/Bulk",
+      "original": "0",
+      "export": "814"
+    },
+    {
+      "original_record": 16,
+      "export_record": 16,
+      "field": "Bwd Avg Packets/Bulk",
+      "original": "0",
+      "export": "7"
+    },
+    {
+      "original_record": 16,
+      "export_record": 16,
+      "field": "Bwd Avg Bulk Rate",
+      "original": "0",
+      "export": "1110504"
+    },
+    {
+      "original_record": 17,
+      "export_record": 17,
+      "field": "Bwd Avg Bytes/Bulk",
+      "original": "0",
+      "export": "3572"
+    },
+    {
+      "original_record": 17,
+      "export_record": 17,
+      "field": "Bwd Avg Packets/Bulk",
+      "original": "0",
+      "export": "9"
+    },
+    {
+      "original_record": 17,
+      "export_record": 17,
+      "field": "Bwd Avg Bulk Rate",
+      "original": "0",
+      "export": "4393603"
+    },
+    {
+      "original_record": 18,
+      "export_record": 18,
+      "field": "Bwd Avg Bytes/Bulk",
+      "original": "0",
+      "export": "5528"
+    },
+    {
+      "original_record": 18,
+      "export_record": 18,
+      "field": "Bwd Avg Packets/Bulk",
+      "original": "0",
+      "export": "7"
+    },
+    {
+      "original_record": 18,
+      "export_record": 18,
+      "field": "Bwd Avg Bulk Rate",
+      "original": "0",
+      "export": "6061403"
+    },
+    {
+      "original_record": 19,
+      "export_record": 19,
+      "field": "Bwd Avg Bytes/Bulk",
+      "original": "0",
+      "export": "898"
+    },
+    {
+      "original_record": 19,
+      "export_record": 19,
+      "field": "Bwd Avg Packets/Bulk",
+      "original": "0",
+      "export": "7"
+    },
+    {
+      "original_record": 19,
+      "export_record": 19,
+      "field": "Bwd Avg Bulk Rate",
+      "original": "0",
+      "export": "1730250"
+    }
+  ],
+  "candidate_jar_sha256": "5fdd58df87bee51f7140b5f2cde668a488eaf2dd7536ecf5b27f70b983d04cfb",
+  "original_csv_sha256": "96f26aea87d513073769b48ce204c2921791149e1c6225f7db65a3fed7973820",
+  "export_csv_sha256": "c7ee00927ad135da8f7c8af31f6610d5bae86e0357c02e364351e341361e3462",
+  "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+  "export_directory": "D:\\gnn-cyber-detection\\artifacts\\exporter_audit\\v7_full_monday_20261129_202338_536668",
+  "matching_rule": "Unique exact directed IPs/ports, protocol, duration, directional packet counts and directional byte totals. No row-order or timestamp matching. Ambiguous groups are not paired.",
+  "raw_numeric_rtol": 1e-08,
+  "raw_numeric_atol": 1e-08,
+  "model_feature_rtol": 1e-06,
+  "model_feature_atol": 1e-06,
+  "original_duplicate_header_rule": "Preserve first Fwd Header Length for model input; separately compare the second occurrence as Fwd Header Length.1.",
+  "invalid_duration_rule": "Retained in raw alignment audit; negative/nonfinite duration rows excluded from model-feature transformation, without deleting source data.",
+  "v6_baseline_counts": {
+    "unique_pairs": 527862,
+    "model_features_match": 527441,
+    "exact_75_float32_matches": 527441,
+    "model_feature_mismatches": 406,
+    "unique_pairs_excluded_invalid_duration": 15
+  },
+  "v6_baseline_coverage": {
+    "original": {
+      "all_rows": {
+        "unique": 527862,
+        "ambiguous": 1954,
+        "unmatched": 102
+      },
+      "valid_duration_rows": {
+        "unique": 527847,
+        "ambiguous": 1954,
+        "unmatched": 102
+      }
+    },
+    "export": {
+      "all_rows": {
+        "unique": 527862,
+        "ambiguous": 1954,
+        "unmatched": 102
+      },
+      "valid_duration_rows": {
+        "unique": 527847,
+        "ambiguous": 1954,
+        "unmatched": 102
+      }
+    }
+  },
+  "limitations": [
+    "Exact core matching can leave rows unmatched when original formatting rounded a core quantity; unmatched is not proof of a missing packet.",
+    "Repeated core signatures remain ambiguous even if multiplicities agree. No forced or feature-based matching.",
+    "Uniqueness under these fields is an alignment rule, not proof of packet-level identity.",
+    "Timestamps, timezone, complete graph windows, node features, predictions, and other days are not validated here.",
+    "V6 and V7 aggregate counts do not prove individual flows improved; inspect record-level coverage.",
+    "Full Monday was used during exporter development; this is not an independent validation set."
+  ],
+  "model_inference_performed": false,
+  "preprocessing_refitted": false,
+  "input_files_modified": false,
+  "full_exporter_compatibility_established": false
+}

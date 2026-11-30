@@ -1,0 +1,67 @@
+--- original/BasicFlow.java
++++ patched/BasicFlow.java
+@@ -8,6 +8,9 @@
+ import org.jnetpcap.packet.format.FormatUtils;
+ 
+ public class BasicFlow {
++
++    // Separate metadata: original counters and flow construction stay intact.
++    private ExportFirstPacketFlags exportFirstPacketFlags;
+ 
+ 	private final static String separator = ",";
+ 	private     SummaryStatistics 		fwdPktStats = null;
+@@ -88,6 +91,7 @@
+ 	}
+ 	
+ 	public void initParameters(){
++        this.exportFirstPacketFlags = new ExportFirstPacketFlags();
+ 		this.forward = new ArrayList<BasicPacketInfo>();
+ 		this.backward = new ArrayList<BasicPacketInfo>();
+ 		this.flowIAT = new SummaryStatistics();
+@@ -119,6 +123,10 @@
+ 	
+ 	
+ 	public void firstPacket(BasicPacketInfo packet){
++        this.exportFirstPacketFlags.capture(
++            packet.hasFlagFIN(), packet.hasFlagSYN(), packet.hasFlagRST(),
++            packet.hasFlagPSH(), packet.hasFlagACK(), packet.hasFlagURG(),
++            packet.hasFlagCWR(), packet.hasFlagECE());
+ 		updateFlowBulk(packet);
+ 		detectUpdateSubflows(packet);
+ 		checkFlags(packet);
+@@ -1256,6 +1264,11 @@
+     	}
+ 
+         dump.append(getLabel());
++        // Metadata appended after all original columns, including Label.
++        dump.append(separator).append(exportFirstPacketFlags.toCsv());
++        dump.append(separator).append(flowStartTime);
++        dump.append(separator).append(flowLastSeen);
++        dump.append(separator).append("first_packet_metadata_v1");
+ 
+     	
+     	return dump.toString();
+--- original/FlowFeature.java
++++ patched/FlowFeature.java
+@@ -94,7 +94,20 @@
+     idl_max("Idle Max","IlMA"),					//83
+     idl_min("Idle Min","IlMI"),					//84
+ 	
+-	Label("Label","LBL",new String[]{"NeedManualLabel"});	//85
++	Label("Label","LBL",new String[]{"NeedManualLabel"}),
++
++    // Instrumentation metadata appended after the original Label column.
++    export_first_fin("Export First Packet FIN", "EFFIN"),
++    export_first_syn("Export First Packet SYN", "EFSYN"),
++    export_first_rst("Export First Packet RST", "EFRST"),
++    export_first_psh("Export First Packet PSH", "EFPSH"),
++    export_first_ack("Export First Packet ACK", "EFACK"),
++    export_first_urg("Export First Packet URG", "EFURG"),
++    export_first_cwr("Export First Packet CWR", "EFCWR"),
++    export_first_ece("Export First Packet ECE", "EFECE"),
++    export_start_us("Export Flow Start Unix Us", "EFSTARTUS"),
++    export_last_us("Export Flow Last Seen Unix Us", "EFLASTUS"),
++    export_schema("Export Metadata Version", "EFSCHEMA", false);	//85
+ 
+ 
+ 	protected static final Logger logger = LoggerFactory.getLogger(FlowFeature.class);

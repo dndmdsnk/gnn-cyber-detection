@@ -1,0 +1,121 @@
+{
+  "status": "v7_development_regression_complete",
+  "candidate_jar_sha256": "5fdd58df87bee51f7140b5f2cde668a488eaf2dd7536ecf5b27f70b983d04cfb",
+  "reference_flows": 2,
+  "summary": {
+    "model_features_match": 2
+  },
+  "by_protocol_and_duration": {
+    "6_short_tcp_development": {
+      "model_features_match": 2
+    }
+  },
+  "counts": {
+    "native_csv_rows": 2
+  },
+  "records": [
+    {
+      "original_record": 9,
+      "protocol": 6,
+      "duration_group": "short_tcp_development",
+      "endpoints": [
+        "192.168.10.9",
+        1031,
+        "192.168.10.3",
+        88
+      ],
+      "matching_segments": 1,
+      "status": "model_features_match",
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0,
+      "numeric_mismatches": [
+        {
+          "field": "Bwd Avg Bytes/Bulk",
+          "original_column_position": 66,
+          "original": "0",
+          "candidate": "898",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Packets/Bulk",
+          "original_column_position": 67,
+          "original": "0",
+          "candidate": "7",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Bulk Rate",
+          "original_column_position": 68,
+          "original": "0",
+          "candidate": "1753906",
+          "matches": false
+        }
+      ],
+      "candidate_start_epoch_us": "1499082998033562",
+      "candidate_end_epoch_us": "1499082998034171"
+    },
+    {
+      "original_record": 426718,
+      "protocol": 6,
+      "duration_group": "short_tcp_development",
+      "endpoints": [
+        "192.168.10.9",
+        1031,
+        "192.168.10.3",
+        88
+      ],
+      "matching_segments": 1,
+      "status": "model_features_match",
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0,
+      "numeric_mismatches": [
+        {
+          "field": "Bwd Avg Bytes/Bulk",
+          "original_column_position": 66,
+          "original": "0",
+          "candidate": "30",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Packets/Bulk",
+          "original_column_position": 67,
+          "original": "0",
+          "candidate": "5",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Bulk Rate",
+          "original_column_position": 68,
+          "original": "0",
+          "candidate": "576923",
+          "matches": false
+        }
+      ],
+      "candidate_start_epoch_us": "1499082998034219",
+      "candidate_end_epoch_us": "1499082998034271"
+    }
+  ],
+  "rtol": 1e-06,
+  "atol": 1e-06,
+  "matching_rule": "Unique exact directed endpoints, protocol, duration, forward/backward packet counts and payload-byte totals. Headers and remaining features are excluded from matching. Unmatched and ambiguous cases are not successes.",
+  "limitations": [
+    "All 127 references are development regressions for V7, including the former V6 independent sample; they are not an independent V7 holdout.",
+    "Deterministic stratified engineering sample, not a statistically representative sample or ML holdout.",
+    "Only uniquely aligned flows can be compared; do not ignore unmatched or ambiguous cases.",
+    "No full capture/window parity, node aggregation, prediction, IPv6 or fragmentation validation."
+  ],
+  "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+  "preprocessing_refitted": false,
+  "separate_candidate_built": true,
+  "existing_exporter_modified": false,
+  "independent_validation": false,
+  "model_inference_performed": false,
+  "full_exporter_compatibility_established": false,
+  "profile": "legacy_candidate_v7",
+  "native_csv_sha256": "05eb6a4301e1382954ef5547e832711d5b5f3709f63357380f68e929a13d53ca",
+  "fixture_sha256": "6fddf293f1ed4b6665fc392c65780b04f545485101ff9269350484a7e6a9ce33"
+}

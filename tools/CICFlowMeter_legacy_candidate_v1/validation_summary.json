@@ -1,0 +1,19 @@
+{
+  "profile": "legacy_candidate_v1",
+  "java_compile": "passed against actual project-version dependency jars; Linux JDK21 -source8 -target8",
+  "java_core_fixture": "passed required fields; two flows",
+  "required_unique_numerical_fields_per_record": 46,
+  "candidate_flag_columns_per_record": 8,
+  "remaining_numeric_mismatches": 14,
+  "windows_native_end_to_end": "not run; run_experiment.py performs this on user machine",
+  "checks_passed": [
+    "Python syntax",
+    "reviewed-source and patch checksums",
+    "refuse existing destination",
+    "reject unexpected source before clone",
+    "core fixture verifier accepts required matches and retains other differences",
+    "old single-flow export rejected",
+    "corrupted forward byte total rejected"
+  ],
+  "full_compatibility_established": false
+}

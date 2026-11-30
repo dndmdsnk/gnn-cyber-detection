@@ -1,0 +1,290 @@
+{
+  "strict_pair_counts": {
+    "valid_unique_pairs": 308017,
+    "pairs_with_model_feature_mismatches": 35111
+  },
+  "relaxed_matching": {
+    "original_unmatched_in_ambiguous_relaxed_groups": 13,
+    "original_unmatched_without_relaxed_counterpart": 135872,
+    "original_unmatched_with_nonunmatched_counterpart": 0,
+    "export_unmatched_in_ambiguous_relaxed_groups": 0,
+    "export_unmatched_without_relaxed_counterpart": 135884,
+    "export_unmatched_with_nonunmatched_counterpart": 0
+  },
+  "by_reference_label": {
+    "BENIGN": {
+      "strict_pairs_with_feature_mismatches": 32031
+    },
+    "FTP-Patator": {
+      "strict_pairs_with_feature_mismatches": 153
+    },
+    "SSH-Patator": {
+      "strict_pairs_with_feature_mismatches": 2927
+    }
+  },
+  "duration_delta_buckets_us": {},
+  "feature_delta_counts": {
+    "Flow IAT Max": {
+      "mismatch_pairs": 26735,
+      "raw_delta_>1000": 26470,
+      "export_above": 18486,
+      "export_below": 8249,
+      "raw_delta_<=1000": 255,
+      "raw_delta_<=100": 10
+    },
+    "Fwd IAT Total": {
+      "mismatch_pairs": 28529,
+      "raw_delta_>1000": 28376,
+      "export_above": 14105,
+      "export_below": 14424,
+      "raw_delta_<=1000": 153
+    },
+    "Fwd IAT Max": {
+      "mismatch_pairs": 25563,
+      "raw_delta_>1000": 25407,
+      "export_above": 15352,
+      "export_below": 10211,
+      "raw_delta_<=1000": 154,
+      "raw_delta_<=100": 2
+    },
+    "Init_Win_bytes_forward": {
+      "mismatch_pairs": 308,
+      "raw_delta_<=1": 308,
+      "export_above": 308
+    },
+    "Init_Win_bytes_forward__missing": {
+      "mismatch_pairs": 308,
+      "raw_delta_<=1": 308,
+      "export_above": 308
+    },
+    "Idle Mean": {
+      "mismatch_pairs": 21513,
+      "raw_delta_>1000": 21212,
+      "export_above": 13190,
+      "export_below": 8323,
+      "raw_delta_<=1000": 301
+    },
+    "Idle Max": {
+      "mismatch_pairs": 25324,
+      "raw_delta_>1000": 25143,
+      "export_above": 17985,
+      "export_below": 7339,
+      "raw_delta_<=1000": 181
+    },
+    "Flow IAT Std": {
+      "mismatch_pairs": 9873,
+      "raw_delta_>1000": 9729,
+      "export_below": 5059,
+      "export_above": 4814,
+      "raw_delta_<=1000": 143,
+      "raw_delta_<=100": 1
+    },
+    "Fwd IAT Mean": {
+      "mismatch_pairs": 9032,
+      "raw_delta_>1000": 8966,
+      "export_above": 4308,
+      "export_below": 4724,
+      "raw_delta_<=1000": 66
+    },
+    "Fwd IAT Std": {
+      "mismatch_pairs": 3805,
+      "raw_delta_>1000": 3735,
+      "export_below": 2027,
+      "export_above": 1778,
+      "raw_delta_<=1000": 70
+    },
+    "Bwd IAT Total": {
+      "mismatch_pairs": 28396,
+      "raw_delta_>1000": 28159,
+      "export_above": 13371,
+      "export_below": 15025,
+      "raw_delta_<=1000": 237
+    },
+    "Bwd IAT Mean": {
+      "mismatch_pairs": 8409,
+      "raw_delta_>1000": 8354,
+      "export_above": 4414,
+      "export_below": 3995,
+      "raw_delta_<=1000": 55
+    },
+    "Bwd IAT Std": {
+      "mismatch_pairs": 3052,
+      "raw_delta_>1000": 3015,
+      "export_below": 1532,
+      "export_above": 1520,
+      "raw_delta_<=1000": 37
+    },
+    "Bwd IAT Max": {
+      "mismatch_pairs": 24148,
+      "raw_delta_>1000": 23921,
+      "export_above": 14299,
+      "export_below": 9849,
+      "raw_delta_<=1000": 227
+    },
+    "Idle Min": {
+      "mismatch_pairs": 16109,
+      "raw_delta_>1000": 15566,
+      "export_above": 9635,
+      "export_below": 6474,
+      "raw_delta_<=1000": 543
+    },
+    "Flow IAT Mean": {
+      "mismatch_pairs": 7941,
+      "raw_delta_>1000": 7836,
+      "export_above": 3933,
+      "export_below": 4008,
+      "raw_delta_<=1000": 104,
+      "raw_delta_<=100": 1
+    },
+    "Flow IAT Min": {
+      "mismatch_pairs": 1041,
+      "raw_delta_>1000": 1041,
+      "export_above": 295,
+      "export_below": 746
+    },
+    "Fwd IAT Min": {
+      "mismatch_pairs": 7503,
+      "raw_delta_>1000": 7470,
+      "export_above": 3477,
+      "export_below": 4026,
+      "raw_delta_<=1000": 33
+    },
+    "Flow Bytes/s": {
+      "mismatch_pairs": 3208,
+      "raw_delta_>1000": 3208,
+      "export_below": 510,
+      "export_above": 2698
+    },
+    "Active Mean": {
+      "mismatch_pairs": 92,
+      "raw_delta_>1000": 92,
+      "export_above": 54,
+      "export_below": 38
+    },
+    "Active Std": {
+      "mismatch_pairs": 34,
+      "raw_delta_>1000": 33,
+      "export_above": 13,
+      "export_below": 21,
+      "raw_delta_<=1000": 1
+    },
+    "Active Max": {
+      "mismatch_pairs": 404,
+      "raw_delta_>1000": 400,
+      "export_above": 219,
+      "export_below": 185,
+      "raw_delta_<=1000": 4
+    },
+    "Idle Std": {
+      "mismatch_pairs": 854,
+      "raw_delta_>1000": 845,
+      "export_below": 398,
+      "export_above": 456,
+      "raw_delta_<=1000": 9
+    },
+    "Fwd Header Length": {
+      "mismatch_pairs": 94,
+      "raw_delta_>1000": 15,
+      "export_above": 84,
+      "raw_delta_<=100": 55,
+      "raw_delta_<=10": 5,
+      "raw_delta_<=1000": 19,
+      "export_below": 10
+    },
+    "Fwd Header Length__missing": {
+      "mismatch_pairs": 11,
+      "raw_delta_>1000": 11,
+      "export_above": 11
+    },
+    "Bwd Header Length": {
+      "mismatch_pairs": 60,
+      "raw_delta_>1000": 5,
+      "export_above": 57,
+      "raw_delta_<=100": 49,
+      "raw_delta_<=10": 4,
+      "export_below": 3,
+      "raw_delta_<=1000": 2
+    },
+    "Bwd Header Length__missing": {
+      "mismatch_pairs": 5,
+      "raw_delta_>1000": 5,
+      "export_above": 5
+    },
+    "min_seg_size_forward": {
+      "mismatch_pairs": 88,
+      "raw_delta_>1000": 11,
+      "export_above": 84,
+      "raw_delta_<=100": 65,
+      "raw_delta_<=10": 10,
+      "export_below": 4,
+      "raw_delta_<=1000": 2
+    },
+    "min_seg_size_forward__missing": {
+      "mismatch_pairs": 11,
+      "raw_delta_>1000": 11,
+      "export_above": 11
+    },
+    "Active Min": {
+      "mismatch_pairs": 75,
+      "raw_delta_>1000": 75,
+      "export_above": 47,
+      "export_below": 28
+    },
+    "Bwd IAT Min": {
+      "mismatch_pairs": 7173,
+      "raw_delta_>1000": 7142,
+      "export_below": 3381,
+      "export_above": 3792,
+      "raw_delta_<=1000": 31
+    }
+  },
+  "maximum_absolute_raw_delta": {
+    "Flow IAT Max": 498842.0,
+    "Fwd IAT Total": 499910.0,
+    "Fwd IAT Max": 499032.0,
+    "Init_Win_bytes_forward": 1.0,
+    "Init_Win_bytes_forward__missing": 1.0,
+    "Idle Mean": 498842.0,
+    "Idle Max": 498842.0,
+    "Flow IAT Std": 49998.371785387,
+    "Fwd IAT Mean": 499032.0,
+    "Fwd IAT Std": 49976.149012677,
+    "Bwd IAT Total": 499972.0,
+    "Bwd IAT Mean": 499590.0,
+    "Bwd IAT Std": 49989.269181501,
+    "Bwd IAT Max": 499590.0,
+    "Idle Min": 498842.0,
+    "Flow IAT Mean": 192748.0,
+    "Flow IAT Min": 192748.0,
+    "Fwd IAT Min": 499032.0,
+    "Flow Bytes/s": 500000.0,
+    "Active Mean": 48852.0,
+    "Active Std": 49420.807531143,
+    "Active Max": 49755.0,
+    "Idle Std": 49905.80500227,
+    "Fwd Header Length": 32212240392.0,
+    "Fwd Header Length__missing": 32212240392.0,
+    "Bwd Header Length": 1073741362.0,
+    "Bwd Header Length__missing": 1073741362.0,
+    "min_seg_size_forward": 536870681.0,
+    "min_seg_size_forward__missing": 536870681.0,
+    "Active Min": 48218.0,
+    "Bwd IAT Min": 499590.0
+  },
+  "status": "diagnostic_complete",
+  "source_comparison_directory": "D:\\gnn-cyber-detection\\artifacts\\exporter_audit\\v7_full_tuesday_20261130_025550_615280\\comparison_20261130_031329_787806",
+  "source_database_sha256": "2e09de70126cee03ae7fc0e1c4d599d353740aea9e151c5d55e557dd3e0dab38",
+  "source_report_sha256": "1b4bed710a614b931f2271cf29b3d8439f765123117e33d65d47a2c515e75f3b",
+  "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+  "relaxed_matching_rule": "Remove duration only; require 1 original and 1 export across ALL rows sharing the reduced key, and both unmatched under strict matching.",
+  "limitations": [
+    "Relaxed candidates are hypotheses, not verified flow identities.",
+    "Raw difference buckets do not prove rounding or an exporter bug.",
+    "Representative records are the first 8 per label and cohort, not random samples.",
+    "This audit does not inspect packets, reconcile timestamps, or establish full compatibility."
+  ],
+  "source_modified": false,
+  "exporter_modified": false,
+  "model_inference_performed": false,
+  "preprocessing_refitted": false
+}

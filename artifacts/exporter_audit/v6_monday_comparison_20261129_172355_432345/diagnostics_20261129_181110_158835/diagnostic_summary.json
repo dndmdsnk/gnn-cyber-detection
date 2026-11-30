@@ -1,0 +1,19 @@
+{
+  "status": "diagnostic_extraction_complete",
+  "source_audit": "D:\\gnn-cyber-detection\\artifacts\\exporter_audit\\v6_monday_comparison_20261129_172355_432345",
+  "records_exported": 4954,
+  "selected_unique_pairs": 421,
+  "counts_by_side_and_reason": {
+    "export:ambiguous": 1954,
+    "export:model_feature_mismatches": 406,
+    "export:unmatched": 102,
+    "export:invalid_duration_not_transformed": 15,
+    "original:ambiguous": 1954,
+    "original:model_feature_mismatches": 406,
+    "original:unmatched": 102,
+    "original:invalid_duration_not_transformed": 15
+  },
+  "database_opened_read_only": true,
+  "existing_files_modified": false,
+  "model_inference_performed": false
+}

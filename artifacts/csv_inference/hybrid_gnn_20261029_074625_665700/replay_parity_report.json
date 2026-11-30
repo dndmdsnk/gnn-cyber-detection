@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "window_start": "2017-07-06 09:20:00",
+  "window_end": "2017-07-06 09:25:00",
+  "csv_flagged_flows": 93,
+  "replay_flagged_flows": 93,
+  "same_flagged_flow_records": true,
+  "endpoint_and_policy_fields_match": true,
+  "maximum_alert_score_difference": 1.1920928955078125e-07,
+  "score_absolute_tolerance": 1e-05,
+  "comparison_scope": "Flagged flows in one window; unflagged scores are not compared",
+  "ground_truth_used": false,
+  "original_files_modified": false
+}

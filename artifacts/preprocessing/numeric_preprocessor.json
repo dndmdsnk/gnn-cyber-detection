@@ -1,0 +1,794 @@
+{
+  "fitted_split": "train",
+  "training_rows": 1668477,
+  "input_features": [
+    "Flow Duration",
+    "Total Fwd Packets",
+    "Total Backward Packets",
+    "Total Length of Fwd Packets",
+    "Total Length of Bwd Packets",
+    "Fwd Packet Length Max",
+    "Fwd Packet Length Min",
+    "Fwd Packet Length Mean",
+    "Fwd Packet Length Std",
+    "Bwd Packet Length Max",
+    "Bwd Packet Length Min",
+    "Bwd Packet Length Mean",
+    "Bwd Packet Length Std",
+    "Flow Bytes/s",
+    "Flow Packets/s",
+    "Flow IAT Mean",
+    "Flow IAT Std",
+    "Flow IAT Max",
+    "Flow IAT Min",
+    "Fwd IAT Total",
+    "Fwd IAT Mean",
+    "Fwd IAT Std",
+    "Fwd IAT Max",
+    "Fwd IAT Min",
+    "Bwd IAT Total",
+    "Bwd IAT Mean",
+    "Bwd IAT Std",
+    "Bwd IAT Max",
+    "Bwd IAT Min",
+    "Fwd PSH Flags",
+    "Bwd PSH Flags",
+    "Fwd URG Flags",
+    "Bwd URG Flags",
+    "Fwd Header Length",
+    "Bwd Header Length",
+    "Fwd Packets/s",
+    "Bwd Packets/s",
+    "Min Packet Length",
+    "Max Packet Length",
+    "Packet Length Mean",
+    "Packet Length Std",
+    "Packet Length Variance",
+    "FIN Flag Count",
+    "SYN Flag Count",
+    "RST Flag Count",
+    "PSH Flag Count",
+    "ACK Flag Count",
+    "URG Flag Count",
+    "CWE Flag Count",
+    "ECE Flag Count",
+    "Down/Up Ratio",
+    "Average Packet Size",
+    "Avg Fwd Segment Size",
+    "Avg Bwd Segment Size",
+    "Fwd Avg Bytes/Bulk",
+    "Fwd Avg Packets/Bulk",
+    "Fwd Avg Bulk Rate",
+    "Bwd Avg Bytes/Bulk",
+    "Bwd Avg Packets/Bulk",
+    "Bwd Avg Bulk Rate",
+    "Subflow Fwd Packets",
+    "Subflow Fwd Bytes",
+    "Subflow Bwd Packets",
+    "Subflow Bwd Bytes",
+    "Init_Win_bytes_forward",
+    "Init_Win_bytes_backward",
+    "act_data_pkt_fwd",
+    "min_seg_size_forward",
+    "Active Mean",
+    "Active Std",
+    "Active Max",
+    "Active Min",
+    "Idle Mean",
+    "Idle Std",
+    "Idle Max",
+    "Idle Min"
+  ],
+  "output_features": [
+    "Flow Duration",
+    "Total Fwd Packets",
+    "Total Backward Packets",
+    "Total Length of Fwd Packets",
+    "Total Length of Bwd Packets",
+    "Fwd Packet Length Max",
+    "Fwd Packet Length Min",
+    "Fwd Packet Length Mean",
+    "Fwd Packet Length Std",
+    "Bwd Packet Length Max",
+    "Bwd Packet Length Min",
+    "Bwd Packet Length Mean",
+    "Bwd Packet Length Std",
+    "Flow Bytes/s",
+    "Flow Bytes/s__missing",
+    "Flow Packets/s",
+    "Flow Packets/s__missing",
+    "Flow IAT Mean",
+    "Flow IAT Std",
+    "Flow IAT Max",
+    "Flow IAT Min",
+    "Flow IAT Min__missing",
+    "Fwd IAT Total",
+    "Fwd IAT Mean",
+    "Fwd IAT Std",
+    "Fwd IAT Max",
+    "Fwd IAT Min",
+    "Fwd IAT Min__missing",
+    "Bwd IAT Total",
+    "Bwd IAT Mean",
+    "Bwd IAT Std",
+    "Bwd IAT Max",
+    "Bwd IAT Min",
+    "Fwd PSH Flags",
+    "Fwd Header Length",
+    "Fwd Header Length__missing",
+    "Bwd Header Length",
+    "Bwd Header Length__missing",
+    "Fwd Packets/s",
+    "Bwd Packets/s",
+    "Min Packet Length",
+    "Max Packet Length",
+    "Packet Length Mean",
+    "Packet Length Std",
+    "Packet Length Variance",
+    "FIN Flag Count",
+    "SYN Flag Count",
+    "RST Flag Count",
+    "PSH Flag Count",
+    "ACK Flag Count",
+    "URG Flag Count",
+    "ECE Flag Count",
+    "Down/Up Ratio",
+    "Average Packet Size",
+    "Avg Fwd Segment Size",
+    "Avg Bwd Segment Size",
+    "Subflow Fwd Packets",
+    "Subflow Fwd Bytes",
+    "Subflow Bwd Packets",
+    "Subflow Bwd Bytes",
+    "Init_Win_bytes_forward",
+    "Init_Win_bytes_forward__missing",
+    "Init_Win_bytes_backward",
+    "Init_Win_bytes_backward__missing",
+    "act_data_pkt_fwd",
+    "min_seg_size_forward",
+    "min_seg_size_forward__missing",
+    "Active Mean",
+    "Active Std",
+    "Active Max",
+    "Active Min",
+    "Idle Mean",
+    "Idle Std",
+    "Idle Max",
+    "Idle Min"
+  ],
+  "output_feature_count": 75,
+  "dropped_value_features": [
+    "Bwd PSH Flags",
+    "Fwd URG Flags",
+    "Bwd URG Flags",
+    "CWE Flag Count",
+    "Fwd Avg Bytes/Bulk",
+    "Fwd Avg Packets/Bulk",
+    "Fwd Avg Bulk Rate",
+    "Bwd Avg Bytes/Bulk",
+    "Bwd Avg Packets/Bulk",
+    "Bwd Avg Bulk Rate"
+  ],
+  "separate_encoding_columns": [
+    "Destination Port",
+    "Protocol",
+    "Source Port"
+  ],
+  "transformation_order": [
+    "Record missingness before imputation",
+    "Apply log1p to numerical measurements",
+    "Impute with observed training log1p mean",
+    "Subtract training mean and divide by stored scale",
+    "Append retained missingness indicators as unscaled 0/1"
+  ],
+  "parameters": {
+    "Flow Duration": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 10.335554114301544,
+      "scale_after_mean_imputation": 5.527198696714034,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Total Fwd Packets": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 1.463473669220474,
+      "scale_after_mean_imputation": 0.7826952912120326,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Total Backward Packets": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 1.20058815062959,
+      "scale_after_mean_imputation": 0.9355356106910434,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Total Length of Fwd Packets": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 4.065231377752198,
+      "scale_after_mean_imputation": 2.3495826929490002,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Total Length of Bwd Packets": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 4.561005401044517,
+      "scale_after_mean_imputation": 3.4188044362839975,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Fwd Packet Length Max": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 3.642455718929258,
+      "scale_after_mean_imputation": 2.1396658406742475,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Fwd Packet Length Min": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 1.6285796511954926,
+      "scale_after_mean_imputation": 1.7781538496076426,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Fwd Packet Length Mean": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 3.0664302430846115,
+      "scale_after_mean_imputation": 1.6328890638279343,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Fwd Packet Length Std": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 1.743685511412208,
+      "scale_after_mean_imputation": 2.3357047847452432,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Bwd Packet Length Max": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 4.070797113457802,
+      "scale_after_mean_imputation": 2.995555905146136,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Bwd Packet Length Min": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 1.8613078022472085,
+      "scale_after_mean_imputation": 2.2191639265026937,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Bwd Packet Length Mean": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 3.7044544614774315,
+      "scale_after_mean_imputation": 2.6196958116323046,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Bwd Packet Length Std": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 1.9953108603793699,
+      "scale_after_mean_imputation": 3.066009752415713,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Flow Bytes/s": {
+      "observed_training_rows": 1666479,
+      "missing_training_rows": 1998,
+      "log1p_imputation_mean": 7.376024676254167,
+      "scale_after_mean_imputation": 4.9006971887585244,
+      "keep_value": true,
+      "keep_missing_indicator": true
+    },
+    "Flow Packets/s": {
+      "observed_training_rows": 1666479,
+      "missing_training_rows": 1998,
+      "log1p_imputation_mean": 5.558016390051991,
+      "scale_after_mean_imputation": 4.3829145561062814,
+      "keep_value": true,
+      "keep_missing_indicator": true
+    },
+    "Flow IAT Mean": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 9.038994749005969,
+      "scale_after_mean_imputation": 4.712728624481733,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Flow IAT Std": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 7.376783010453137,
+      "scale_after_mean_imputation": 6.438124025084497,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Flow IAT Max": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 10.066452303096746,
+      "scale_after_mean_imputation": 5.340665819632107,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Flow IAT Min": {
+      "observed_training_rows": 1666764,
+      "missing_training_rows": 1713,
+      "log1p_imputation_mean": 3.472907092118204,
+      "scale_after_mean_imputation": 3.594533739380343,
+      "keep_value": true,
+      "keep_missing_indicator": true
+    },
+    "Fwd IAT Total": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 7.262238051519343,
+      "scale_after_mean_imputation": 7.26100498142919,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Fwd IAT Mean": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 6.511101480355286,
+      "scale_after_mean_imputation": 6.4153390562486,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Fwd IAT Std": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 5.26367536395949,
+      "scale_after_mean_imputation": 6.9964094933559,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Fwd IAT Max": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 7.039681082747643,
+      "scale_after_mean_imputation": 7.012840046391641,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Fwd IAT Min": {
+      "observed_training_rows": 1668466,
+      "missing_training_rows": 11,
+      "log1p_imputation_mean": 2.8274101512262924,
+      "scale_after_mean_imputation": 3.727177602356376,
+      "keep_value": true,
+      "keep_missing_indicator": true
+    },
+    "Bwd IAT Total": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 5.38016648802445,
+      "scale_after_mean_imputation": 6.828333241369988,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Bwd IAT Mean": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 4.745880137730689,
+      "scale_after_mean_imputation": 5.960485640063156,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Bwd IAT Std": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 3.936827734779637,
+      "scale_after_mean_imputation": 6.133353807526721,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Bwd IAT Max": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 5.166368727900833,
+      "scale_after_mean_imputation": 6.506929563489024,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Bwd IAT Min": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 2.098772735455609,
+      "scale_after_mean_imputation": 3.2618957788999547,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Fwd PSH Flags": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 0.03751313569812588,
+      "scale_after_mean_imputation": 0.15682757695383984,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Bwd PSH Flags": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 0.0,
+      "scale_after_mean_imputation": 0.0,
+      "keep_value": false,
+      "keep_missing_indicator": false
+    },
+    "Fwd URG Flags": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 0.0,
+      "scale_after_mean_imputation": 0.0,
+      "keep_value": false,
+      "keep_missing_indicator": false
+    },
+    "Bwd URG Flags": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 0.0,
+      "scale_after_mean_imputation": 0.0,
+      "keep_value": false,
+      "keep_missing_indicator": false
+    },
+    "Fwd Header Length": {
+      "observed_training_rows": 1668442,
+      "missing_training_rows": 35,
+      "log1p_imputation_mean": 4.401038413548924,
+      "scale_after_mean_imputation": 1.0061804399564158,
+      "keep_value": true,
+      "keep_missing_indicator": true
+    },
+    "Bwd Header Length": {
+      "observed_training_rows": 1668455,
+      "missing_training_rows": 22,
+      "log1p_imputation_mean": 3.652505909194629,
+      "scale_after_mean_imputation": 1.895390604385413,
+      "keep_value": true,
+      "keep_missing_indicator": true
+    },
+    "Fwd Packets/s": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 5.129777584363183,
+      "scale_after_mean_imputation": 4.342305970064232,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Bwd Packets/s": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 3.4493352460997007,
+      "scale_after_mean_imputation": 3.677444257744054,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Min Packet Length": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 1.600659575363706,
+      "scale_after_mean_imputation": 1.7800276178344223,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Max Packet Length": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 4.456196830002394,
+      "scale_after_mean_imputation": 2.7364347816304457,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Packet Length Mean": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 3.6907056095341497,
+      "scale_after_mean_imputation": 2.1236115855265916,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Packet Length Std": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 3.404687969833047,
+      "scale_after_mean_imputation": 2.537252725710284,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Packet Length Variance": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 6.7612358228444345,
+      "scale_after_mean_imputation": 5.089801358814829,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "FIN Flag Count": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 0.03645751012713936,
+      "scale_after_mean_imputation": 0.1547296684873067,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "SYN Flag Count": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 0.03751313569812588,
+      "scale_after_mean_imputation": 0.15682757695383984,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "RST Flag Count": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 0.00018943929963393855,
+      "scale_after_mean_imputation": 0.011457461725018743,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "PSH Flag Count": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 0.15541500437073766,
+      "scale_after_mean_imputation": 0.2890876139040413,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "ACK Flag Count": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 0.2417914316996624,
+      "scale_after_mean_imputation": 0.33035428364530267,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "URG Flag Count": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 0.06683509887238688,
+      "scale_after_mean_imputation": 0.20459626072965856,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "CWE Flag Count": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 0.0,
+      "scale_after_mean_imputation": 0.0,
+      "keep_value": false,
+      "keep_missing_indicator": false
+    },
+    "ECE Flag Count": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 0.00019068561081574082,
+      "scale_after_mean_imputation": 0.011495078621223504,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Down/Up Ratio": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 0.42084487898315903,
+      "scale_after_mean_imputation": 0.3535720883956198,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Average Packet Size": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 3.8540443539463474,
+      "scale_after_mean_imputation": 2.1435101830499095,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Avg Fwd Segment Size": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 3.0664302430846115,
+      "scale_after_mean_imputation": 1.6328890638279343,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Avg Bwd Segment Size": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 3.704454461477437,
+      "scale_after_mean_imputation": 2.6196958116323126,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Fwd Avg Bytes/Bulk": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 0.0,
+      "scale_after_mean_imputation": 0.0,
+      "keep_value": false,
+      "keep_missing_indicator": false
+    },
+    "Fwd Avg Packets/Bulk": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 0.0,
+      "scale_after_mean_imputation": 0.0,
+      "keep_value": false,
+      "keep_missing_indicator": false
+    },
+    "Fwd Avg Bulk Rate": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 0.0,
+      "scale_after_mean_imputation": 0.0,
+      "keep_value": false,
+      "keep_missing_indicator": false
+    },
+    "Bwd Avg Bytes/Bulk": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 0.0,
+      "scale_after_mean_imputation": 0.0,
+      "keep_value": false,
+      "keep_missing_indicator": false
+    },
+    "Bwd Avg Packets/Bulk": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 0.0,
+      "scale_after_mean_imputation": 0.0,
+      "keep_value": false,
+      "keep_missing_indicator": false
+    },
+    "Bwd Avg Bulk Rate": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 0.0,
+      "scale_after_mean_imputation": 0.0,
+      "keep_value": false,
+      "keep_missing_indicator": false
+    },
+    "Subflow Fwd Packets": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 1.463473669220474,
+      "scale_after_mean_imputation": 0.7826952912120326,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Subflow Fwd Bytes": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 4.065231377752198,
+      "scale_after_mean_imputation": 2.3495826929490002,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Subflow Bwd Packets": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 1.20058815062959,
+      "scale_after_mean_imputation": 0.9355356106910434,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Subflow Bwd Bytes": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 4.561005390737912,
+      "scale_after_mean_imputation": 3.418804397828429,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Init_Win_bytes_forward": {
+      "observed_training_rows": 1040601,
+      "missing_training_rows": 627876,
+      "log1p_imputation_mean": 6.921637723552517,
+      "scale_after_mean_imputation": 2.4093650815831906,
+      "keep_value": true,
+      "keep_missing_indicator": true
+    },
+    "Init_Win_bytes_backward": {
+      "observed_training_rows": 777309,
+      "missing_training_rows": 891168,
+      "log1p_imputation_mean": 5.824192441357507,
+      "scale_after_mean_imputation": 1.6375640103697586,
+      "keep_value": true,
+      "keep_missing_indicator": true
+    },
+    "act_data_pkt_fwd": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 0.7887153487495228,
+      "scale_after_mean_imputation": 0.8104037191955689,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "min_seg_size_forward": {
+      "observed_training_rows": 1668442,
+      "missing_training_rows": 35,
+      "log1p_imputation_mean": 3.282734640566213,
+      "scale_after_mean_imputation": 0.24796211265721035,
+      "keep_value": true,
+      "keep_missing_indicator": true
+    },
+    "Active Mean": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 2.1544575148184477,
+      "scale_after_mean_imputation": 4.35864592665401,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Active Std": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 0.9014795918390294,
+      "scale_after_mean_imputation": 3.1927753652697874,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Active Max": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 2.244496607761246,
+      "scale_after_mean_imputation": 4.571642727122321,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Active Min": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 2.049296452401164,
+      "scale_after_mean_imputation": 4.132742232418051,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Idle Mean": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 3.8215201174963145,
+      "scale_after_mean_imputation": 7.177389440724712,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Idle Std": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 0.9427661338729546,
+      "scale_after_mean_imputation": 3.2939254498896986,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Idle Max": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 3.8283916032275958,
+      "scale_after_mean_imputation": 7.190174663001738,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    },
+    "Idle Min": {
+      "observed_training_rows": 1668477,
+      "missing_training_rows": 0,
+      "log1p_imputation_mean": 3.804657611478467,
+      "scale_after_mean_imputation": 7.147930568457819,
+      "keep_value": true,
+      "keep_missing_indicator": false
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "reference_vectors_tested": 48,
+  "exact_features_per_vector": 75,
+  "comparison_edge_cases": "passed",
+  "native_csv_inspection_rows": 452,
+  "wrong_profile_detection": "passed",
+  "native_full_monday_run_locally": false
+}

@@ -1,0 +1,211 @@
+--- original/src/main/java/cic/cs/unb/ca/jnetpcap/PacketReader.java
++++ candidate/src/main/java/cic/cs/unb/ca/jnetpcap/PacketReader.java
+@@ -138,7 +138,8 @@
+ 					packetInfo.setFlagECE(tcp.flags_ECE());
+ 					packetInfo.setFlagCWR(tcp.flags_CWR());
+ 					packetInfo.setFlagRST(tcp.flags_RST());
+-					packetInfo.setPayloadBytes(tcp.getPayloadLength());
++					// EXPERIMENTAL legacy length: includes captured Ethernet padding.
++					packetInfo.setPayloadBytes(packet.size() - tcp.getOffset() - tcp.getHeaderLength());
+ 					packetInfo.setHeaderBytes(tcp.getHeaderLength());
+ 				}else if(packet.hasHeader(this.udp)){
+ 					packetInfo.setSrcPort(udp.source());
+@@ -422,7 +423,8 @@
+ 					packetInfo.setFlagECE(protocol.getTcp().flags_ECE());
+ 					packetInfo.setFlagCWR(protocol.getTcp().flags_CWR());
+ 					packetInfo.setFlagRST(protocol.getTcp().flags_RST());
+-					packetInfo.setPayloadBytes(protocol.getTcp().getPayloadLength());
++					// EXPERIMENTAL legacy length: includes captured Ethernet padding.
++					packetInfo.setPayloadBytes(packet.size() - protocol.getTcp().getOffset() - protocol.getTcp().getHeaderLength());
+ 					packetInfo.setHeaderBytes(protocol.getTcp().getHeaderLength());
+ 				}else if(packet.hasHeader(protocol.getUdp())){
+ 					packetInfo.setSrcPort(protocol.getUdp().source());
+--- original/src/main/java/cic/cs/unb/ca/jnetpcap/FlowGenerator.java
++++ candidate/src/main/java/cic/cs/unb/ca/jnetpcap/FlowGenerator.java
+@@ -108,119 +108,22 @@
+     				logger.debug("Timeout current has {} flow",cfsize);
+     	    	}
+     			
+-//        	// Flow finished due FIN flag (tcp only):
+-//    		// 1.- we add the packet-in-process to the flow (it is the last packet)
+-//        	// 2.- we move the flow to finished flow list
+-//        	// 3.- we eliminate the flow from the current flow list   	
+-//    		}else if(packet.hasFlagFIN()){
+-//    	    	logger.debug("FlagFIN current has {} flow",currentFlows.size());
+-//    	    	flow.addPacket(packet);
+-//                if (mListener != null) {
+-//                    mListener.onFlowGenerated(flow);
+-//                } else {
+-//                    finishedFlows.put(getFlowCount(), flow);
+-//                }
+-//                currentFlows.remove(id);
+-    		}else if(packet.hasFlagFIN()){
+-    			//
+-    			// Forward Flow
+-    			//
+-    			if (Arrays.equals(flow.getSrc(), packet.getSrc())) {
+-    				// How many forward FIN received? 
+-    				if (flow.setFwdFINFlags() == 1) {
+-    		        	// Flow finished due FIN flag (tcp only)?:
+-    		    		// 1.- we add the packet-in-process to the flow (it is the last packet)
+-    		        	// 2.- we move the flow to finished flow list
+-    		        	// 3.- we eliminate the flow from the current flow list       					
+-    					if ((flow.getBwdFINFlags() + flow.getBwdFINFlags()) == 2) {
+-    		    	    	logger.debug("FlagFIN current has {} flow",currentFlows.size());
+-    		    	    	flow.addPacket(packet);
+-    		                if (mListener != null) {
+-    		                    mListener.onFlowGenerated(flow);
+-    		                } else {
+-    		                    finishedFlows.put(getFlowCount(), flow);
+-    		                }
+-    		                currentFlows.remove(id);
+-    		            // Forward Flow Finished.
+-    					} else {
+-    						logger.info("Forward flow closed due to FIN Flag");
+-    		    			flow.updateActiveIdleTime(currentTimestamp,this.flowActivityTimeOut);
+-    		    			flow.addPacket(packet);
+-    		    			currentFlows.put(id,flow);    						
+-    					}
+-    				}else{
+-    					// some error
+-    					// TODO: review what to do with the packet
+-    					logger.warn("Forward flow received {} FIN packets", flow.getFwdFINFlags());
+-    				}
+-    		    //
+-    			// Backward Flow
+-    		    //
+-    			} else {    				
+-    				// How many backward FIN packets received?
+-    				if (flow.setBwdFINFlags() == 1) {
+-    		        	// Flow finished due FIN flag (tcp only)?:
+-    		    		// 1.- we add the packet-in-process to the flow (it is the last packet)
+-    		        	// 2.- we move the flow to finished flow list
+-    		        	// 3.- we eliminate the flow from the current flow list       					
+-    					if ((flow.getBwdFINFlags() + flow.getBwdFINFlags()) == 2) {
+-    		    	    	logger.debug("FlagFIN current has {} flow",currentFlows.size());
+-    		    	    	flow.addPacket(packet);
+-    		                if (mListener != null) {
+-    		                    mListener.onFlowGenerated(flow);
+-    		                } else {
+-    		                    finishedFlows.put(getFlowCount(), flow);
+-    		                }
+-    		                currentFlows.remove(id);
+-    		            // Backward Flow Finished.
+-    					} else {
+-    						logger.info("Backwards flow closed due to FIN Flag");
+-    		    			flow.updateActiveIdleTime(currentTimestamp,this.flowActivityTimeOut);
+-    		    			flow.addPacket(packet);
+-    		    			currentFlows.put(id,flow);    						
+-    					}
+-    				}else{
+-    					// some error
+-    					// TODO: review what to do with the packet
+-    					logger.warn("Backward flow received {} FIN packets", flow.getBwdFINFlags());    					
+-    				}    				
+-    			}
+-        	// Flow finished due RST flag (tcp only):
+-    		// 1.- we add the packet-in-process to the flow (it is the last packet)
+-        	// 2.- we move the flow to finished flow list
+-        	// 3.- we eliminate the flow from the current flow list                
+-    		}else if(packet.hasFlagRST()){
+-    			logger.debug("FlagRST current has {} flow",currentFlows.size());
+-    			flow.addPacket(packet);
++            // EXPERIMENTAL legacy candidate: append FIN, then finish this flow.
++            // A FIN on the first packet is retained by the new-flow branch below.
++            // RST alone does not end a flow in this candidate.
++            } else if (packet.hasFlagFIN()) {
++                flow.addPacket(packet);
+                 if (mListener != null) {
+                     mListener.onFlowGenerated(flow);
+                 } else {
+                     finishedFlows.put(getFlowCount(), flow);
+                 }
+-                currentFlows.remove(id);    			
+-    		}else{
+-    			//
+-    			// Forward Flow and fwdFIN = 0
+-    			//
+-    			if (Arrays.equals(flow.getSrc(), packet.getSrc()) && (flow.getFwdFINFlags() == 0)) {
+-        			flow.updateActiveIdleTime(currentTimestamp,this.flowActivityTimeOut);
+-        			flow.addPacket(packet);
+-        			currentFlows.put(id,flow);
+-    			// 
+-    			// Backward Flow and bwdFIN = 0
+-    			//    				
+-    			} else if (flow.getBwdFINFlags() == 0) {
+-        			flow.updateActiveIdleTime(currentTimestamp,this.flowActivityTimeOut);
+-        			flow.addPacket(packet);
+-        			currentFlows.put(id,flow);
+-        		//
+-        		// FLOW already closed!!!
+-        		//
+-    			} else {
+-    				logger.warn("FLOW already closed! fwdFIN {} bwdFIN {}", flow.getFwdFINFlags(), flow.getBwdFINFlags());
+-    				// TODO: we just discard the packet?
+-    			}
+-    		}
++                currentFlows.remove(id);
++            } else {
++                flow.updateActiveIdleTime(currentTimestamp, this.flowActivityTimeOut);
++                flow.addPacket(packet);
++                currentFlows.put(id, flow);
++            }
+     	}else{
+ 			currentFlows.put(packet.fwdFlowId(), new BasicFlow(bidirectional,packet, this.flowActivityTimeOut));
+     	}
+--- original/src/main/java/cic/cs/unb/ca/jnetpcap/BasicFlow.java
++++ candidate/src/main/java/cic/cs/unb/ca/jnetpcap/BasicFlow.java
+@@ -9,7 +9,7 @@
+ 
+ public class BasicFlow {
+ 
+-    // Separate metadata: original counters and flow construction stay intact.
++    // Experimental legacy candidate. Metadata still records true first-packet flags.
+     private ExportFirstPacketFlags exportFirstPacketFlags;
+ 
+ 	private final static String separator = ",";
+@@ -181,7 +181,7 @@
+     public void addPacket(BasicPacketInfo packet){
+ 		updateFlowBulk(packet);
+ 		detectUpdateSubflows(packet);
+-		checkFlags(packet);
++        // EXPERIMENTAL: flag counts are captured on the first packet only.
+     	long currentTimestamp = packet.getTimeStamp();
+     	if(isBidirectional){
+ 			this.flowLengthStats.addValue((double)packet.getPayloadBytes());
+@@ -1206,14 +1206,18 @@
+ 		for(String key: flagCounts.keySet()){
+ 			dump.append(flagCounts.get(key).value).append(separator);				//50,51,52,53,54,55,56,57
+ 		} */
+-		dump.append(flagCounts.get("FIN").value).append(separator);                 //50
+-		dump.append(flagCounts.get("SYN").value).append(separator);                 //51
+-		dump.append(flagCounts.get("RST").value).append(separator);                  //52
+-		dump.append(flagCounts.get("PSH").value).append(separator);                  //53
+-		dump.append(flagCounts.get("ACK").value).append(separator);                  //54
+-		dump.append(flagCounts.get("URG").value).append(separator);                  //55
+-		dump.append(flagCounts.get("CWR").value).append(separator);                  //56
+-		dump.append(flagCounts.get("ECE").value).append(separator);                  //57
++        // Candidate historical HashMap iteration order, made explicit for reproducibility.
++        // These positions retain the historical CSV column names, not true flag meanings.
++        // Only SYN and FIN+ACK first-packet patterns have been checked against this fixture.
++        dump.append(flagCounts.get("RST").value).append(separator);
++        dump.append(flagCounts.get("PSH").value).append(separator);
++        dump.append(flagCounts.get("ECE").value).append(separator);
++        dump.append(flagCounts.get("SYN").value).append(separator);
++        dump.append(flagCounts.get("ACK").value).append(separator);
++        dump.append(flagCounts.get("FIN").value).append(separator);
++        dump.append(flagCounts.get("URG").value).append(separator);
++        dump.append(flagCounts.get("CWR").value).append(separator);
++
+ 		
+ 		dump.append(getDownUpRatio()).append(separator);							//58
+ 		dump.append(getAvgPacketSize()).append(separator);							//59
+@@ -1268,7 +1272,7 @@
+         dump.append(separator).append(exportFirstPacketFlags.toCsv());
+         dump.append(separator).append(flowStartTime);
+         dump.append(separator).append(flowLastSeen);
+-        dump.append(separator).append("first_packet_metadata_v1");
++        dump.append(separator).append("legacy_candidate_v1");
+ 
+     	
+     	return dump.toString();

@@ -1,0 +1,20 @@
+{
+  "status": "context_extraction_complete",
+  "source_sha256": "e17f020123d1d1996ae388abf6dbf412cf05c0bb1bc70dc1c5bc9855b4dbc1f0",
+  "fixture_sha256": "42873a9b5e2e92d1f8068c9e493d140405832b76816bf0ebd3a20ced71198502",
+  "counts": {
+    "scanned_packets": 11709971,
+    "ipv4_tcp": 10718469,
+    "non_ipv4": 83479,
+    "other_ipv4_protocol": 724,
+    "ipv4_udp": 906779,
+    "fragmented_ipv4_skipped": 520,
+    "context_tcp_packets_written": 910,
+    "selected_udp_packets_written": 1329
+  },
+  "packet_bytes_modified": false,
+  "packet_order_preserved": true,
+  "context_rule": "For every selected UDP packet include the preceding valid unfragmented IPv4 TCP packet, once, in capture order.",
+  "scope": "All UDP packets for 25 selected endpoint pairs, plus required TCP context; not a complete traffic window.",
+  "full_exporter_compatibility_established": false
+}

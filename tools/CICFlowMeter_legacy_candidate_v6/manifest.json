@@ -1,0 +1,69 @@
+{
+  "profile": "legacy_candidate_v6",
+  "files": {
+    "src/main/java/cic/cs/unb/ca/jnetpcap/PacketReader.java": {
+      "source_normalized_sha256": "af2c08f298fef4fde099b8f2d833cf63ddc9ff88e46a82a4dee27481b6f6e2f3",
+      "patched_normalized_sha256": "51ea79293db60542b2ef4db6b1a6a052f44d9e61ccb5e0aef5df98de314ada3f",
+      "patch_file": "patched/PacketReader.java"
+    },
+    "src/main/java/cic/cs/unb/ca/jnetpcap/FlowGenerator.java": {
+      "source_normalized_sha256": "c66cb2d4fd97b8f3d0dac74e116e0cf12fe7de99508350222b474d876237e05e",
+      "patched_normalized_sha256": "4dc091dc2525c5c519dabb4e9155a43d42f49bdb2ba4fa1c847ebed0568433c4",
+      "patch_file": "patched/FlowGenerator.java"
+    },
+    "src/main/java/cic/cs/unb/ca/jnetpcap/BasicFlow.java": {
+      "source_normalized_sha256": "4426eec437dcec592df48a095c89a76ba4d1f3cfa94fe53cc8db2a8d772583db",
+      "patched_normalized_sha256": "29d78ce6a63a968ed7b7399737b459a644e72e8eb729851d0b5b7e2a4f2bb94d",
+      "patch_file": "patched/BasicFlow.java"
+    }
+  },
+  "source_zip_sha256": "4090ed6161750810aa4e21dd7cf4d619e2df58d9718bb9fd38282d4968421f87",
+  "scope": "Development regression after inspecting V5 independent failures. Not independent validation for V6.",
+  "unchanged_calculations": [
+    "bulk",
+    "timestamp formatting",
+    "flow segmentation",
+    "previous TCP header emulation"
+  ],
+  "fixture_sha256": {
+    "tcp_39778_reference.json": "19da9566214a63ed6aad648bb181867131fd17dec784eb8162fe2f1147e877be",
+    "udp_with_tcp_context.pcap": "42873a9b5e2e92d1f8068c9e493d140405832b76816bf0ebd3a20ced71198502",
+    "endpoint_1031.pcap": "6fddf293f1ed4b6665fc392c65780b04f545485101ff9269350484a7e6a9ce33",
+    "tcp_60537.pcap": "4608bd40f5259c200a17e521b021a4bb48eec41fdae92824588bf686edb5ed4a",
+    "tcp_60537_reference.json": "31327b96f3eaded9969cf813179b022965f79ca1c36de9237d409d67f55866b6",
+    "tcp_39778.pcap": "7c7ecfc6c772c44467d32d8fe73c7b6a81e5f5002105a7722b1c3e6392ae3759",
+    "udp_references.json": "b09cc92899a256455a04a2961418050dd6fb2515fd9cd471222c0e04684b527f",
+    "independent_context.pcap": "93c91e72859808a1be3b9b44cae4891e22b614efbcb5db2d67f2fe99aabc3713",
+    "short_tcp_references.json": "ea70052bd3d76ed940ca170f6c11635ba216e36262bdfdf78ee2acb81ae918da",
+    "independent_references.json": "a8cd71aa2760632729712724626d54384d8dfe9fd838eb5aa99af4e1df55501a"
+  },
+  "parent_profile": "legacy_candidate_v5",
+  "change_from_v5": "Missing backward TCP window sentinel and suppress FIN-triggered subflow Active/Idle update.",
+  "tasks": [
+    {
+      "name": "v5_failed_audit_regression",
+      "pcap": "independent_context.pcap",
+      "references": "independent_references.json"
+    },
+    {
+      "name": "previous_udp_development",
+      "pcap": "udp_with_tcp_context.pcap",
+      "references": "udp_references.json"
+    },
+    {
+      "name": "previous_short_tcp",
+      "pcap": "endpoint_1031.pcap",
+      "references": "short_tcp_references.json"
+    },
+    {
+      "name": "tcp_60537",
+      "pcap": "tcp_60537.pcap",
+      "references": "tcp_60537_reference.json"
+    },
+    {
+      "name": "tcp_39778",
+      "pcap": "tcp_39778.pcap",
+      "references": "tcp_39778_reference.json"
+    }
+  ]
+}

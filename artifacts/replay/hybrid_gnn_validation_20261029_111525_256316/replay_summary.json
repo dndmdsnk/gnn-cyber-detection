@@ -1,0 +1,607 @@
+{
+  "mode": "offline_graph_replay",
+  "model_type": "hybrid_gnn",
+  "checkpoint_epoch": 4,
+  "checkpoint_sha256": "7b89605ee514ed1911c6dcd42df7e2340a3e3c167253e839bf817b4d3692cecd",
+  "decision_policy_sha256": "5dd3db5618b58f63d6171eaa049bec63a11e11f4b7d89db317088cc66449dfda",
+  "graph_manifest_sha256": "7c63e5b8852d7e47685c71ef816cd05207922d0950042753632f039583944748",
+  "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+  "split": "validation",
+  "threshold": 0.861933171749115,
+  "windows_processed": 98,
+  "flows_processed": 458953,
+  "flagged_flows": 2362,
+  "unflagged_flows": 456591,
+  "ground_truth_used_for_predictions": false,
+  "alert_file": "D:\\gnn-cyber-detection\\artifacts\\replay\\hybrid_gnn_validation_20261029_111525_256316\\alerts.jsonl",
+  "windows": [
+    {
+      "window_start": "2017-07-06 09:00:00",
+      "window_end": "2017-07-06 09:05:00",
+      "flows": 1466,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 09:05:00",
+      "window_end": "2017-07-06 09:10:00",
+      "flows": 3728,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 09:10:00",
+      "window_end": "2017-07-06 09:15:00",
+      "flows": 4330,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 09:15:00",
+      "window_end": "2017-07-06 09:20:00",
+      "flows": 6135,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 09:20:00",
+      "window_end": "2017-07-06 09:25:00",
+      "flows": 5357,
+      "flagged_flows": 93
+    },
+    {
+      "window_start": "2017-07-06 09:25:00",
+      "window_end": "2017-07-06 09:30:00",
+      "flows": 3938,
+      "flagged_flows": 195
+    },
+    {
+      "window_start": "2017-07-06 09:30:00",
+      "window_end": "2017-07-06 09:35:00",
+      "flows": 6505,
+      "flagged_flows": 192
+    },
+    {
+      "window_start": "2017-07-06 09:35:00",
+      "window_end": "2017-07-06 09:40:00",
+      "flows": 5278,
+      "flagged_flows": 191
+    },
+    {
+      "window_start": "2017-07-06 09:40:00",
+      "window_end": "2017-07-06 09:45:00",
+      "flows": 8288,
+      "flagged_flows": 194
+    },
+    {
+      "window_start": "2017-07-06 09:45:00",
+      "window_end": "2017-07-06 09:50:00",
+      "flows": 4674,
+      "flagged_flows": 196
+    },
+    {
+      "window_start": "2017-07-06 09:50:00",
+      "window_end": "2017-07-06 09:55:00",
+      "flows": 5637,
+      "flagged_flows": 194
+    },
+    {
+      "window_start": "2017-07-06 09:55:00",
+      "window_end": "2017-07-06 10:00:00",
+      "flows": 6124,
+      "flagged_flows": 173
+    },
+    {
+      "window_start": "2017-07-06 10:00:00",
+      "window_end": "2017-07-06 10:05:00",
+      "flows": 2991,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 10:05:00",
+      "window_end": "2017-07-06 10:10:00",
+      "flows": 2874,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 10:10:00",
+      "window_end": "2017-07-06 10:15:00",
+      "flows": 4013,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 10:15:00",
+      "window_end": "2017-07-06 10:20:00",
+      "flows": 2493,
+      "flagged_flows": 86
+    },
+    {
+      "window_start": "2017-07-06 10:20:00",
+      "window_end": "2017-07-06 10:25:00",
+      "flows": 3779,
+      "flagged_flows": 171
+    },
+    {
+      "window_start": "2017-07-06 10:25:00",
+      "window_end": "2017-07-06 10:30:00",
+      "flows": 3810,
+      "flagged_flows": 165
+    },
+    {
+      "window_start": "2017-07-06 10:30:00",
+      "window_end": "2017-07-06 10:35:00",
+      "flows": 3869,
+      "flagged_flows": 159
+    },
+    {
+      "window_start": "2017-07-06 10:35:00",
+      "window_end": "2017-07-06 10:40:00",
+      "flows": 4071,
+      "flagged_flows": 44
+    },
+    {
+      "window_start": "2017-07-06 10:40:00",
+      "window_end": "2017-07-06 10:45:00",
+      "flows": 5147,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 10:45:00",
+      "window_end": "2017-07-06 10:50:00",
+      "flows": 3083,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 10:50:00",
+      "window_end": "2017-07-06 10:55:00",
+      "flows": 5613,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 10:55:00",
+      "window_end": "2017-07-06 11:00:00",
+      "flows": 4322,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 11:00:00",
+      "window_end": "2017-07-06 11:05:00",
+      "flows": 2172,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 11:05:00",
+      "window_end": "2017-07-06 11:10:00",
+      "flows": 4520,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 11:10:00",
+      "window_end": "2017-07-06 11:15:00",
+      "flows": 1231,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 11:15:00",
+      "window_end": "2017-07-06 11:20:00",
+      "flows": 3126,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 11:20:00",
+      "window_end": "2017-07-06 11:25:00",
+      "flows": 1923,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 11:25:00",
+      "window_end": "2017-07-06 11:30:00",
+      "flows": 2026,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 11:30:00",
+      "window_end": "2017-07-06 11:35:00",
+      "flows": 1941,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 11:35:00",
+      "window_end": "2017-07-06 11:40:00",
+      "flows": 4765,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 11:40:00",
+      "window_end": "2017-07-06 11:45:00",
+      "flows": 3514,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 11:45:00",
+      "window_end": "2017-07-06 11:50:00",
+      "flows": 5092,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 11:50:00",
+      "window_end": "2017-07-06 11:55:00",
+      "flows": 5552,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 11:55:00",
+      "window_end": "2017-07-06 12:00:00",
+      "flows": 4978,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 12:00:00",
+      "window_end": "2017-07-06 12:05:00",
+      "flows": 6099,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 12:05:00",
+      "window_end": "2017-07-06 12:10:00",
+      "flows": 2012,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 12:10:00",
+      "window_end": "2017-07-06 12:15:00",
+      "flows": 1038,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 12:15:00",
+      "window_end": "2017-07-06 12:20:00",
+      "flows": 4205,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 12:20:00",
+      "window_end": "2017-07-06 12:25:00",
+      "flows": 1299,
+      "flagged_flows": 23
+    },
+    {
+      "window_start": "2017-07-06 12:25:00",
+      "window_end": "2017-07-06 12:30:00",
+      "flows": 1223,
+      "flagged_flows": 4
+    },
+    {
+      "window_start": "2017-07-06 12:30:00",
+      "window_end": "2017-07-06 12:35:00",
+      "flows": 920,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 12:35:00",
+      "window_end": "2017-07-06 12:40:00",
+      "flows": 190,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 12:40:00",
+      "window_end": "2017-07-06 12:45:00",
+      "flows": 664,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 12:45:00",
+      "window_end": "2017-07-06 12:50:00",
+      "flows": 1346,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 12:50:00",
+      "window_end": "2017-07-06 12:55:00",
+      "flows": 483,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 12:55:00",
+      "window_end": "2017-07-06 13:00:00",
+      "flows": 2334,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 13:00:00",
+      "window_end": "2017-07-06 13:05:00",
+      "flows": 1226,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 13:05:00",
+      "window_end": "2017-07-06 13:10:00",
+      "flows": 1245,
+      "flagged_flows": 2
+    },
+    {
+      "window_start": "2017-07-06 13:10:00",
+      "window_end": "2017-07-06 13:15:00",
+      "flows": 4698,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 13:15:00",
+      "window_end": "2017-07-06 13:20:00",
+      "flows": 3699,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 13:20:00",
+      "window_end": "2017-07-06 13:25:00",
+      "flows": 6130,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 13:25:00",
+      "window_end": "2017-07-06 13:30:00",
+      "flows": 5471,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 13:30:00",
+      "window_end": "2017-07-06 13:35:00",
+      "flows": 3069,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 13:35:00",
+      "window_end": "2017-07-06 13:40:00",
+      "flows": 4615,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 13:40:00",
+      "window_end": "2017-07-06 13:45:00",
+      "flows": 6010,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 13:45:00",
+      "window_end": "2017-07-06 13:50:00",
+      "flows": 4101,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 13:50:00",
+      "window_end": "2017-07-06 13:55:00",
+      "flows": 2525,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 13:55:00",
+      "window_end": "2017-07-06 14:00:00",
+      "flows": 5606,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 14:00:00",
+      "window_end": "2017-07-06 14:05:00",
+      "flows": 6952,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 14:05:00",
+      "window_end": "2017-07-06 14:10:00",
+      "flows": 4370,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 14:10:00",
+      "window_end": "2017-07-06 14:15:00",
+      "flows": 2529,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 14:15:00",
+      "window_end": "2017-07-06 14:20:00",
+      "flows": 4211,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 14:20:00",
+      "window_end": "2017-07-06 14:25:00",
+      "flows": 4377,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 14:25:00",
+      "window_end": "2017-07-06 14:30:00",
+      "flows": 1949,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 14:30:00",
+      "window_end": "2017-07-06 14:35:00",
+      "flows": 9144,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 14:35:00",
+      "window_end": "2017-07-06 14:40:00",
+      "flows": 3855,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 14:40:00",
+      "window_end": "2017-07-06 14:45:00",
+      "flows": 3008,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 14:45:00",
+      "window_end": "2017-07-06 14:50:00",
+      "flows": 4231,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 14:50:00",
+      "window_end": "2017-07-06 14:55:00",
+      "flows": 5466,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 14:55:00",
+      "window_end": "2017-07-06 15:00:00",
+      "flows": 7646,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 15:00:00",
+      "window_end": "2017-07-06 15:05:00",
+      "flows": 8473,
+      "flagged_flows": 4
+    },
+    {
+      "window_start": "2017-07-06 15:05:00",
+      "window_end": "2017-07-06 15:10:00",
+      "flows": 11092,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 15:10:00",
+      "window_end": "2017-07-06 15:15:00",
+      "flows": 13392,
+      "flagged_flows": 137
+    },
+    {
+      "window_start": "2017-07-06 15:15:00",
+      "window_end": "2017-07-06 15:20:00",
+      "flows": 11486,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 15:20:00",
+      "window_end": "2017-07-06 15:25:00",
+      "flows": 16967,
+      "flagged_flows": 73
+    },
+    {
+      "window_start": "2017-07-06 15:25:00",
+      "window_end": "2017-07-06 15:30:00",
+      "flows": 10906,
+      "flagged_flows": 18
+    },
+    {
+      "window_start": "2017-07-06 15:30:00",
+      "window_end": "2017-07-06 15:35:00",
+      "flows": 16311,
+      "flagged_flows": 48
+    },
+    {
+      "window_start": "2017-07-06 15:35:00",
+      "window_end": "2017-07-06 15:40:00",
+      "flows": 12734,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 15:40:00",
+      "window_end": "2017-07-06 15:45:00",
+      "flows": 12813,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 15:45:00",
+      "window_end": "2017-07-06 15:50:00",
+      "flows": 8636,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 15:50:00",
+      "window_end": "2017-07-06 15:55:00",
+      "flows": 4132,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 15:55:00",
+      "window_end": "2017-07-06 16:00:00",
+      "flows": 3964,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 16:00:00",
+      "window_end": "2017-07-06 16:05:00",
+      "flows": 3165,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 16:05:00",
+      "window_end": "2017-07-06 16:10:00",
+      "flows": 2854,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 16:10:00",
+      "window_end": "2017-07-06 16:15:00",
+      "flows": 3277,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 16:15:00",
+      "window_end": "2017-07-06 16:20:00",
+      "flows": 3145,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 16:20:00",
+      "window_end": "2017-07-06 16:25:00",
+      "flows": 2736,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 16:25:00",
+      "window_end": "2017-07-06 16:30:00",
+      "flows": 3926,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 16:30:00",
+      "window_end": "2017-07-06 16:35:00",
+      "flows": 4029,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 16:35:00",
+      "window_end": "2017-07-06 16:40:00",
+      "flows": 7066,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 16:40:00",
+      "window_end": "2017-07-06 16:45:00",
+      "flows": 2091,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 16:45:00",
+      "window_end": "2017-07-06 16:50:00",
+      "flows": 4558,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 16:50:00",
+      "window_end": "2017-07-06 16:55:00",
+      "flows": 6277,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 16:55:00",
+      "window_end": "2017-07-06 17:00:00",
+      "flows": 5472,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 17:00:00",
+      "window_end": "2017-07-06 17:05:00",
+      "flows": 3097,
+      "flagged_flows": 0
+    },
+    {
+      "window_start": "2017-07-06 17:05:00",
+      "window_end": "2017-07-06 17:10:00",
+      "flows": 43,
+      "flagged_flows": 0
+    }
+  ]
+}

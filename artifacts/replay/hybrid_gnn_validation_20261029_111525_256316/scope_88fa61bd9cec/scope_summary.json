@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "mode": "offline_graph_replay",
+  "scope_configuration": {
+    "internal_networks": [
+      "192.168.10.0/24"
+    ],
+    "external_definition": "Address outside all configured internal networks"
+  },
+  "scope_config_sha256": "88fa61bd9cec47d42a0e9e59bb1c2a54d6e34a53a8134d9965ef0cdee12e4c88",
+  "model_type": "hybrid_gnn",
+  "checkpoint_sha256": "7b89605ee514ed1911c6dcd42df7e2340a3e3c167253e839bf817b4d3692cecd",
+  "decision_policy_sha256": "5dd3db5618b58f63d6171eaa049bec63a11e11f4b7d89db317088cc66449dfda",
+  "groups_processed": 122,
+  "flow_alerts_preserved": 2362,
+  "groups_by_direction": {
+    "internal_to_internal": 86,
+    "external_to_internal": 15,
+    "internal_to_external": 21,
+    "external_to_external": 0
+  },
+  "flagged_flows_by_direction": {
+    "internal_to_internal": 231,
+    "external_to_internal": 2050,
+    "internal_to_external": 81,
+    "external_to_external": 0
+  },
+  "original_group_file_modified": false,
+  "output_file": "D:\\gnn-cyber-detection\\artifacts\\replay\\hybrid_gnn_validation_20261029_111525_256316\\scope_88fa61bd9cec\\scoped_grouped_alerts.jsonl"
+}

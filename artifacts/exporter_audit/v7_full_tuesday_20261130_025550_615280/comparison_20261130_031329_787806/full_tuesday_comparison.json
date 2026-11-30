@@ -1,0 +1,2046 @@
+{
+  "status": "full_tuesday_comparison_complete",
+  "profile": "legacy_candidate_v7",
+  "inputs": {
+    "original": {
+      "counts": {
+        "rows": 445909,
+        "valid_duration_rows": 445892,
+        "invalid_duration_rows": 17,
+        "empty_records": 0,
+        "invalid_signature_rows": 0,
+        "duplicate_header_value_disagreement_rows": 0
+      },
+      "protocol_counts": {
+        "6": 245781,
+        "0": 316,
+        "17": 199812
+      },
+      "column_count": 85
+    },
+    "export": {
+      "counts": {
+        "rows": 445908,
+        "valid_duration_rows": 445891,
+        "invalid_duration_rows": 17,
+        "empty_records": 0,
+        "invalid_signature_rows": 0,
+        "duplicate_header_value_disagreement_rows": 0
+      },
+      "protocol_counts": {
+        "6": 245781,
+        "0": 315,
+        "17": 199812
+      },
+      "column_count": 95
+    }
+  },
+  "coverage": {
+    "original": {
+      "all_rows": {
+        "unmatched": 135885,
+        "unique": 308021,
+        "ambiguous": 2003
+      },
+      "valid_duration_rows": {
+        "unmatched": 135872,
+        "unique": 308017,
+        "ambiguous": 2003
+      }
+    },
+    "export": {
+      "all_rows": {
+        "unmatched": 135884,
+        "unique": 308021,
+        "ambiguous": 2003
+      },
+      "valid_duration_rows": {
+        "unmatched": 135871,
+        "unique": 308017,
+        "ambiguous": 2003
+      }
+    }
+  },
+  "comparison_counts": {
+    "unique_pairs": 308021,
+    "model_features_match": 272906,
+    "exact_75_float32_matches": 268598,
+    "model_feature_mismatches": 35111,
+    "unique_pairs_excluded_invalid_duration": 4
+  },
+  "model_feature_mismatch_counts": {
+    "Flow IAT Max": 26735,
+    "Fwd IAT Total": 28529,
+    "Fwd IAT Max": 25563,
+    "Init_Win_bytes_forward": 308,
+    "Init_Win_bytes_forward__missing": 308,
+    "Idle Mean": 21513,
+    "Idle Max": 25324,
+    "Flow IAT Std": 9873,
+    "Fwd IAT Mean": 9032,
+    "Fwd IAT Std": 3805,
+    "Bwd IAT Total": 28396,
+    "Bwd IAT Mean": 8409,
+    "Bwd IAT Std": 3052,
+    "Bwd IAT Max": 24148,
+    "Idle Min": 16109,
+    "Flow IAT Mean": 7941,
+    "Flow IAT Min": 1041,
+    "Fwd IAT Min": 7503,
+    "Flow Bytes/s": 3208,
+    "Active Mean": 92,
+    "Active Std": 34,
+    "Active Max": 404,
+    "Idle Std": 854,
+    "Fwd Header Length": 94,
+    "Fwd Header Length__missing": 11,
+    "Bwd Header Length": 60,
+    "Bwd Header Length__missing": 5,
+    "min_seg_size_forward": 88,
+    "min_seg_size_forward__missing": 11,
+    "Active Min": 75,
+    "Bwd IAT Min": 7173
+  },
+  "model_feature_maximum_absolute_differences": {
+    "Flow IAT Max": 0.0009270906448364258,
+    "Fwd IAT Total": 0.0006834268569946289,
+    "Fwd IAT Max": 0.0007079839706420898,
+    "Init_Win_bytes_forward": 2.872805595397949,
+    "Init_Win_bytes_forward__missing": 1.0,
+    "Idle Mean": 0.0006906986236572266,
+    "Idle Max": 0.0006885528564453125,
+    "Flow IAT Std": 0.0007483959197998047,
+    "Fwd IAT Mean": 0.0007605552673339844,
+    "Fwd IAT Std": 0.0006822347640991211,
+    "Bwd IAT Total": 0.0007277727127075195,
+    "Bwd IAT Mean": 0.0008349418640136719,
+    "Bwd IAT Std": 0.0007835626602172852,
+    "Bwd IAT Max": 0.0007663965225219727,
+    "Idle Min": 0.0006943941116333008,
+    "Flow IAT Mean": 0.0010285377502441406,
+    "Flow IAT Min": 0.0011560916900634766,
+    "Fwd IAT Min": 0.0013022422790527344,
+    "Flow Bytes/s": 0.0008776187896728516,
+    "Active Mean": 0.0011014938354492188,
+    "Active Std": 0.0013737678527832031,
+    "Active Max": 0.0010750293731689453,
+    "Idle Std": 0.0014390945434570312,
+    "Fwd Header Length": 6.051643252372742,
+    "Fwd Header Length__missing": 1.0,
+    "Bwd Header Length": 2.2023889124393463,
+    "Bwd Header Length__missing": 1.0,
+    "min_seg_size_forward": 14.100974678993225,
+    "min_seg_size_forward__missing": 1.0,
+    "Active Min": 0.001150369644165039,
+    "Bwd IAT Min": 0.001522064208984375
+  },
+  "raw_numeric_mismatch_counts": {
+    "Bwd Avg Bytes/Bulk": 175411,
+    "Bwd Avg Packets/Bulk": 175411,
+    "Bwd Avg Bulk Rate": 175411,
+    "Flow IAT Max": 26904,
+    "Fwd IAT Total": 29788,
+    "Fwd IAT Max": 26799,
+    "Init_Win_bytes_forward": 308,
+    "Idle Mean": 21755,
+    "Idle Max": 25554,
+    "Flow IAT Std": 9933,
+    "Fwd IAT Mean": 10104,
+    "Fwd IAT Std": 3829,
+    "Bwd IAT Total": 29513,
+    "Bwd IAT Mean": 9312,
+    "Bwd IAT Std": 3069,
+    "Bwd IAT Max": 25248,
+    "Idle Min": 16412,
+    "Flow IAT Mean": 7969,
+    "Flow IAT Min": 1047,
+    "Fwd IAT Min": 8540,
+    "Flow Bytes/s": 3208,
+    "Active Mean": 92,
+    "Active Std": 34,
+    "Active Max": 408,
+    "Idle Std": 861,
+    "Fwd Header Length": 94,
+    "Bwd Header Length": 60,
+    "Fwd Header Length.1": 94,
+    "min_seg_size_forward": 88,
+    "Bwd IAT Min": 8058,
+    "Active Min": 75
+  },
+  "by_protocol": {
+    "6": {
+      "model_features_match": 84155,
+      "model_feature_mismatches": 25582
+    },
+    "0": {
+      "model_feature_mismatches": 308
+    },
+    "17": {
+      "model_feature_mismatches": 9221,
+      "model_features_match": 188751
+    }
+  },
+  "first_30_model_mismatch_examples": [
+    {
+      "original_record": 56,
+      "export_record": 56,
+      "protocol": "0",
+      "differences": [
+        {
+          "feature": "Flow IAT Max",
+          "original": 1.3204861879348755,
+          "export": 1.3206249475479126
+        },
+        {
+          "feature": "Fwd IAT Total",
+          "original": 1.5447877645492554,
+          "export": 1.5447981357574463
+        },
+        {
+          "feature": "Fwd IAT Max",
+          "original": 1.437227487564087,
+          "export": 1.4373332262039185
+        },
+        {
+          "feature": "Init_Win_bytes_forward",
+          "original": 0.0,
+          "export": -2.872805595397949
+        },
+        {
+          "feature": "Init_Win_bytes_forward__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "Idle Mean",
+          "original": 1.8084113597869873,
+          "export": 1.8085297346115112
+        },
+        {
+          "feature": "Idle Max",
+          "original": 1.8484023809432983,
+          "export": 1.8485054969787598
+        }
+      ]
+    },
+    {
+      "original_record": 57,
+      "export_record": 57,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Flow IAT Std",
+          "original": 1.4950131177902222,
+          "export": 1.4949837923049927
+        },
+        {
+          "feature": "Flow IAT Max",
+          "original": 1.4807032346725464,
+          "export": 1.4807475805282593
+        },
+        {
+          "feature": "Fwd IAT Total",
+          "original": 1.47529935836792,
+          "export": 1.4753321409225464
+        },
+        {
+          "feature": "Fwd IAT Mean",
+          "original": 1.6153652667999268,
+          "export": 1.615646243095398
+        },
+        {
+          "feature": "Fwd IAT Std",
+          "original": 1.7384278774261475,
+          "export": 1.7382702827453613
+        },
+        {
+          "feature": "Fwd IAT Max",
+          "original": 1.5592416524887085,
+          "export": 1.55927574634552
+        },
+        {
+          "feature": "Bwd IAT Total",
+          "original": 1.8444072008132935,
+          "export": 1.8444421291351318
+        },
+        {
+          "feature": "Bwd IAT Mean",
+          "original": 2.034790277481079,
+          "export": 2.035092353820801
+        },
+        {
+          "feature": "Bwd IAT Std",
+          "original": 2.1993839740753174,
+          "export": 2.199204206466675
+        },
+        {
+          "feature": "Bwd IAT Max",
+          "original": 1.9683669805526733,
+          "export": 1.9684034585952759
+        },
+        {
+          "feature": "Idle Mean",
+          "original": 1.9718692302703857,
+          "export": 1.9719021320343018
+        },
+        {
+          "feature": "Idle Max",
+          "original": 1.9674073457717896,
+          "export": 1.967440128326416
+        },
+        {
+          "feature": "Idle Min",
+          "original": 1.982354998588562,
+          "export": 1.9823881387710571
+        }
+      ]
+    },
+    {
+      "original_record": 134,
+      "export_record": 134,
+      "protocol": "6",
+      "differences": [
+        {
+          "feature": "Flow IAT Mean",
+          "original": 1.6338045597076416,
+          "export": 1.6341911554336548
+        },
+        {
+          "feature": "Flow IAT Max",
+          "original": 1.2493236064910889,
+          "export": 1.2496647834777832
+        },
+        {
+          "feature": "Flow IAT Min",
+          "original": 3.6905384063720703,
+          "export": 3.6910455226898193
+        },
+        {
+          "feature": "Fwd IAT Total",
+          "original": 1.3051133155822754,
+          "export": 1.3053642511367798
+        },
+        {
+          "feature": "Fwd IAT Mean",
+          "original": 1.594236969947815,
+          "export": 1.5945210456848145
+        },
+        {
+          "feature": "Fwd IAT Max",
+          "original": 1.383033275604248,
+          "export": 1.3832931518554688
+        },
+        {
+          "feature": "Fwd IAT Min",
+          "original": 3.7323851585388184,
+          "export": 3.7328739166259766
+        }
+      ]
+    },
+    {
+      "original_record": 209,
+      "export_record": 209,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Flow Bytes/s",
+          "original": 2.032352924346924,
+          "export": 2.032050848007202
+        }
+      ]
+    },
+    {
+      "original_record": 235,
+      "export_record": 235,
+      "protocol": "6",
+      "differences": [
+        {
+          "feature": "Flow IAT Mean",
+          "original": 1.7502561807632446,
+          "export": 1.7504067420959473
+        },
+        {
+          "feature": "Flow IAT Max",
+          "original": 1.3520832061767578,
+          "export": 1.352216124534607
+        },
+        {
+          "feature": "Flow IAT Min",
+          "original": 3.8432161808013916,
+          "export": 3.8434135913848877
+        },
+        {
+          "feature": "Fwd IAT Total",
+          "original": 1.3806958198547363,
+          "export": 1.380793571472168
+        },
+        {
+          "feature": "Fwd IAT Mean",
+          "original": 1.679782748222351,
+          "export": 1.6798933744430542
+        },
+        {
+          "feature": "Fwd IAT Max",
+          "original": 1.4612903594970703,
+          "export": 1.4613916873931885
+        },
+        {
+          "feature": "Fwd IAT Min",
+          "original": 3.879629135131836,
+          "export": 3.879819631576538
+        }
+      ]
+    },
+    {
+      "original_record": 236,
+      "export_record": 236,
+      "protocol": "6",
+      "differences": [
+        {
+          "feature": "Flow IAT Max",
+          "original": 1.2257534265518188,
+          "export": 1.2261700630187988
+        },
+        {
+          "feature": "Fwd IAT Total",
+          "original": 1.553594946861267,
+          "export": 1.5535799264907837
+        },
+        {
+          "feature": "Fwd IAT Max",
+          "original": 1.3650833368301392,
+          "export": 1.3654005527496338
+        },
+        {
+          "feature": "Bwd IAT Total",
+          "original": 1.9276639223098755,
+          "export": 1.9276478290557861
+        },
+        {
+          "feature": "Bwd IAT Max",
+          "original": 1.75911283493042,
+          "export": 1.7595503330230713
+        },
+        {
+          "feature": "Idle Mean",
+          "original": 1.7795898914337158,
+          "export": 1.779860019683838
+        },
+        {
+          "feature": "Idle Max",
+          "original": 1.7780375480651855,
+          "export": 1.7783468961715698
+        },
+        {
+          "feature": "Idle Min",
+          "original": 1.783064365386963,
+          "export": 1.7829922437667847
+        }
+      ]
+    },
+    {
+      "original_record": 237,
+      "export_record": 237,
+      "protocol": "6",
+      "differences": [
+        {
+          "feature": "Flow IAT Max",
+          "original": 1.2257534265518188,
+          "export": 1.2261700630187988
+        },
+        {
+          "feature": "Fwd IAT Total",
+          "original": 1.553594946861267,
+          "export": 1.5535489320755005
+        },
+        {
+          "feature": "Fwd IAT Max",
+          "original": 1.3650833368301392,
+          "export": 1.3654005527496338
+        },
+        {
+          "feature": "Bwd IAT Total",
+          "original": 1.9276639223098755,
+          "export": 1.9276149272918701
+        },
+        {
+          "feature": "Bwd IAT Max",
+          "original": 1.75911283493042,
+          "export": 1.7594577074050903
+        },
+        {
+          "feature": "Idle Mean",
+          "original": 1.7795898914337158,
+          "export": 1.7798322439193726
+        },
+        {
+          "feature": "Idle Max",
+          "original": 1.7780375480651855,
+          "export": 1.7783468961715698
+        },
+        {
+          "feature": "Idle Min",
+          "original": 1.783064365386963,
+          "export": 1.7829926013946533
+        }
+      ]
+    },
+    {
+      "original_record": 243,
+      "export_record": 243,
+      "protocol": "0",
+      "differences": [
+        {
+          "feature": "Flow IAT Max",
+          "original": 1.3611634969711304,
+          "export": 1.3609179258346558
+        },
+        {
+          "feature": "Fwd IAT Total",
+          "original": 1.5607200860977173,
+          "export": 1.5606086254119873
+        },
+        {
+          "feature": "Fwd IAT Max",
+          "original": 1.468205451965332,
+          "export": 1.4680185317993164
+        },
+        {
+          "feature": "Init_Win_bytes_forward",
+          "original": 0.0,
+          "export": -2.872805595397949
+        },
+        {
+          "feature": "Init_Win_bytes_forward__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "Active Mean",
+          "original": 3.33851957321167,
+          "export": 3.338545322418213
+        },
+        {
+          "feature": "Active Std",
+          "original": 4.84570837020874,
+          "export": 4.846709251403809
+        },
+        {
+          "feature": "Active Max",
+          "original": 3.273554563522339,
+          "export": 3.2738113403320312
+        },
+        {
+          "feature": "Idle Mean",
+          "original": 1.820534348487854,
+          "export": 1.8207441568374634
+        },
+        {
+          "feature": "Idle Std",
+          "original": 4.62760591506958,
+          "export": 4.626478672027588
+        },
+        {
+          "feature": "Idle Max",
+          "original": 1.8786163330078125,
+          "export": 1.8784339427947998
+        },
+        {
+          "feature": "Idle Min",
+          "original": 1.766700029373169,
+          "export": 1.7669346332550049
+        }
+      ]
+    },
+    {
+      "original_record": 253,
+      "export_record": 253,
+      "protocol": "6",
+      "differences": [
+        {
+          "feature": "Flow IAT Std",
+          "original": 1.3592877388000488,
+          "export": 1.3596203327178955
+        },
+        {
+          "feature": "Flow IAT Max",
+          "original": 1.462593674659729,
+          "export": 1.4627450704574585
+        },
+        {
+          "feature": "Fwd IAT Total",
+          "original": 1.4622160196304321,
+          "export": 1.462287187576294
+        },
+        {
+          "feature": "Fwd IAT Std",
+          "original": 1.588927149772644,
+          "export": 1.5889391899108887
+        },
+        {
+          "feature": "Fwd IAT Max",
+          "original": 1.545450210571289,
+          "export": 1.5455656051635742
+        }
+      ]
+    },
+    {
+      "original_record": 254,
+      "export_record": 254,
+      "protocol": "6",
+      "differences": [
+        {
+          "feature": "Flow IAT Max",
+          "original": 1.4629156589508057,
+          "export": 1.462873101234436
+        },
+        {
+          "feature": "Fwd IAT Total",
+          "original": 1.4624524116516113,
+          "export": 1.4623371362686157
+        },
+        {
+          "feature": "Fwd IAT Std",
+          "original": 1.570155143737793,
+          "export": 1.57029128074646
+        },
+        {
+          "feature": "Fwd IAT Max",
+          "original": 1.545695424079895,
+          "export": 1.5456629991531372
+        }
+      ]
+    },
+    {
+      "original_record": 267,
+      "export_record": 267,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Flow IAT Std",
+          "original": 1.5037485361099243,
+          "export": 1.5034586191177368
+        },
+        {
+          "feature": "Flow IAT Max",
+          "original": 1.533616304397583,
+          "export": 1.533582091331482
+        },
+        {
+          "feature": "Fwd IAT Total",
+          "original": 1.5166302919387817,
+          "export": 1.5166124105453491
+        },
+        {
+          "feature": "Fwd IAT Mean",
+          "original": 1.5829429626464844,
+          "export": 1.5827423334121704
+        },
+        {
+          "feature": "Fwd IAT Std",
+          "original": 1.741485357284546,
+          "export": 1.7414815425872803
+        },
+        {
+          "feature": "Fwd IAT Max",
+          "original": 1.599537968635559,
+          "export": 1.5995121002197266
+        },
+        {
+          "feature": "Bwd IAT Total",
+          "original": 1.888357162475586,
+          "export": 1.8883379697799683
+        },
+        {
+          "feature": "Bwd IAT Mean",
+          "original": 1.9998935461044312,
+          "export": 1.9996776580810547
+        },
+        {
+          "feature": "Bwd IAT Std",
+          "original": 2.202871799468994,
+          "export": 2.2028675079345703
+        },
+        {
+          "feature": "Bwd IAT Max",
+          "original": 2.011796236038208,
+          "export": 2.011768341064453
+        },
+        {
+          "feature": "Idle Mean",
+          "original": 2.0112416744232178,
+          "export": 2.011216163635254
+        },
+        {
+          "feature": "Idle Max",
+          "original": 2.006709575653076,
+          "export": 2.0066843032836914
+        },
+        {
+          "feature": "Idle Min",
+          "original": 2.0218896865844727,
+          "export": 2.021864175796509
+        }
+      ]
+    },
+    {
+      "original_record": 268,
+      "export_record": 268,
+      "protocol": "0",
+      "differences": [
+        {
+          "feature": "Init_Win_bytes_forward",
+          "original": 0.0,
+          "export": -2.872805595397949
+        },
+        {
+          "feature": "Init_Win_bytes_forward__missing",
+          "original": 1.0,
+          "export": 0.0
+        }
+      ]
+    },
+    {
+      "original_record": 283,
+      "export_record": 283,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Flow IAT Std",
+          "original": 1.4598712921142578,
+          "export": 1.4600605964660645
+        },
+        {
+          "feature": "Flow IAT Max",
+          "original": 1.4815789461135864,
+          "export": 1.4814563989639282
+        },
+        {
+          "feature": "Fwd IAT Total",
+          "original": 1.4801617860794067,
+          "export": 1.4800711870193481
+        },
+        {
+          "feature": "Fwd IAT Mean",
+          "original": 1.5419564247131348,
+          "export": 1.541384220123291
+        },
+        {
+          "feature": "Fwd IAT Std",
+          "original": 1.7011209726333618,
+          "export": 1.701255202293396
+        },
+        {
+          "feature": "Fwd IAT Max",
+          "original": 1.5599085092544556,
+          "export": 1.5598154067993164
+        },
+        {
+          "feature": "Bwd IAT Total",
+          "original": 1.8495779037475586,
+          "export": 1.8494813442230225
+        },
+        {
+          "feature": "Bwd IAT Mean",
+          "original": 1.9557793140411377,
+          "export": 1.9551634788513184
+        },
+        {
+          "feature": "Bwd IAT Std",
+          "original": 2.156827688217163,
+          "export": 2.1569809913635254
+        },
+        {
+          "feature": "Bwd IAT Max",
+          "original": 1.9690855741500854,
+          "export": 1.9689854383468628
+        },
+        {
+          "feature": "Idle Mean",
+          "original": 1.9725208282470703,
+          "export": 1.972429633140564
+        },
+        {
+          "feature": "Idle Max",
+          "original": 1.9680577516555786,
+          "export": 1.9679666757583618
+        },
+        {
+          "feature": "Idle Min",
+          "original": 1.9830092191696167,
+          "export": 1.9829176664352417
+        }
+      ]
+    },
+    {
+      "original_record": 284,
+      "export_record": 284,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Flow IAT Std",
+          "original": 1.4606740474700928,
+          "export": 1.4608850479125977
+        },
+        {
+          "feature": "Flow IAT Max",
+          "original": 1.4807032346725464,
+          "export": 1.480815052986145
+        },
+        {
+          "feature": "Fwd IAT Std",
+          "original": 1.6970515251159668,
+          "export": 1.697203278541565
+        },
+        {
+          "feature": "Fwd IAT Max",
+          "original": 1.5592416524887085,
+          "export": 1.5593271255493164
+        },
+        {
+          "feature": "Bwd IAT Std",
+          "original": 2.1521854400634766,
+          "export": 2.1523585319519043
+        },
+        {
+          "feature": "Bwd IAT Max",
+          "original": 1.9683669805526733,
+          "export": 1.968458890914917
+        },
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.0,
+          "export": 0.5721591114997864
+        },
+        {
+          "feature": "Fwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 0.0,
+          "export": 0.6986569762229919
+        },
+        {
+          "feature": "Bwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": 0.0,
+          "export": -0.960679829120636
+        },
+        {
+          "feature": "min_seg_size_forward__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "Idle Std",
+          "original": 4.97859001159668,
+          "export": 4.978551387786865
+        },
+        {
+          "feature": "Idle Max",
+          "original": 1.9674073457717896,
+          "export": 1.967490315437317
+        },
+        {
+          "feature": "Idle Min",
+          "original": 1.7884116172790527,
+          "export": 1.7880710363388062
+        }
+      ]
+    },
+    {
+      "original_record": 285,
+      "export_record": 285,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Flow IAT Max",
+          "original": 1.3509166240692139,
+          "export": 1.3509180545806885
+        },
+        {
+          "feature": "Fwd IAT Total",
+          "original": 1.5219459533691406,
+          "export": 1.5219488143920898
+        },
+        {
+          "feature": "Fwd Header Length",
+          "original": 3.6836140155792236,
+          "export": 4.005622386932373
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": -13.238855361938477,
+          "export": -0.960679829120636
+        },
+        {
+          "feature": "Idle Mean",
+          "original": 1.8055678606033325,
+          "export": 1.8057657480239868
+        },
+        {
+          "feature": "Idle Std",
+          "original": 4.610085964202881,
+          "export": 4.609869956970215
+        }
+      ]
+    },
+    {
+      "original_record": 289,
+      "export_record": 289,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Flow IAT Mean",
+          "original": 1.6694273948669434,
+          "export": 1.6697300672531128
+        },
+        {
+          "feature": "Flow IAT Std",
+          "original": 1.565100908279419,
+          "export": 1.565085530281067
+        },
+        {
+          "feature": "Flow IAT Max",
+          "original": 1.4861811399459839,
+          "export": 1.4861972332000732
+        },
+        {
+          "feature": "Idle Mean",
+          "original": 1.9759453535079956,
+          "export": 1.9759572744369507
+        },
+        {
+          "feature": "Idle Max",
+          "original": 1.9714760780334473,
+          "export": 1.9714879989624023
+        },
+        {
+          "feature": "Idle Min",
+          "original": 1.986447811126709,
+          "export": 1.9864598512649536
+        }
+      ]
+    },
+    {
+      "original_record": 293,
+      "export_record": 293,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Flow IAT Max",
+          "original": 1.3509166240692139,
+          "export": 1.3509458303451538
+        },
+        {
+          "feature": "Fwd IAT Total",
+          "original": 1.5182151794433594,
+          "export": 1.5182689428329468
+        },
+        {
+          "feature": "Fwd IAT Max",
+          "original": 1.460402011871338,
+          "export": 1.4604241847991943
+        },
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.0,
+          "export": 4.088682651519775
+        },
+        {
+          "feature": "Fwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": 0.0,
+          "export": -0.960679829120636
+        },
+        {
+          "feature": "min_seg_size_forward__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "Idle Mean",
+          "original": 1.800447702407837,
+          "export": 1.8005732297897339
+        },
+        {
+          "feature": "Idle Max",
+          "original": 1.8710052967071533,
+          "export": 1.8710269927978516
+        }
+      ]
+    },
+    {
+      "original_record": 294,
+      "export_record": 294,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Flow IAT Std",
+          "original": 1.408891201019287,
+          "export": 1.4086313247680664
+        },
+        {
+          "feature": "Flow IAT Max",
+          "original": 1.4622710943222046,
+          "export": 1.462218999862671
+        },
+        {
+          "feature": "Fwd IAT Std",
+          "original": 1.6490626335144043,
+          "export": 1.6487127542495728
+        },
+        {
+          "feature": "Bwd IAT Std",
+          "original": 2.0974438190460205,
+          "export": 2.0970449447631836
+        },
+        {
+          "feature": "Active Mean",
+          "original": 3.296689748764038,
+          "export": 3.2969350814819336
+        },
+        {
+          "feature": "Active Max",
+          "original": 3.123399019241333,
+          "export": 3.1236329078674316
+        },
+        {
+          "feature": "Active Min",
+          "original": 3.5023391246795654,
+          "export": 3.5025978088378906
+        },
+        {
+          "feature": "Idle Mean",
+          "original": 1.9581539630889893,
+          "export": 1.9581152200698853
+        },
+        {
+          "feature": "Idle Max",
+          "original": 1.9537163972854614,
+          "export": 1.9536776542663574
+        },
+        {
+          "feature": "Idle Min",
+          "original": 1.9685832262039185,
+          "export": 1.9685442447662354
+        }
+      ]
+    },
+    {
+      "original_record": 295,
+      "export_record": 295,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Flow IAT Std",
+          "original": 1.3972944021224976,
+          "export": 1.3973140716552734
+        },
+        {
+          "feature": "Fwd IAT Total",
+          "original": 1.5111011266708374,
+          "export": 1.511124849319458
+        },
+        {
+          "feature": "Fwd IAT Std",
+          "original": 1.6385812759399414,
+          "export": 1.6384084224700928
+        },
+        {
+          "feature": "Bwd IAT Total",
+          "original": 1.8824776411056519,
+          "export": 1.8825029134750366
+        },
+        {
+          "feature": "Bwd IAT Std",
+          "original": 2.0854876041412354,
+          "export": 2.0852904319763184
+        },
+        {
+          "feature": "Fwd Header Length",
+          "original": 1.2154669761657715,
+          "export": 1.4564282894134521
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 1.0401611328125,
+          "export": 1.168076992034912
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": -13.238855361938477,
+          "export": -0.960679829120636
+        },
+        {
+          "feature": "Idle Std",
+          "original": 5.035425662994385,
+          "export": 5.035515308380127
+        }
+      ]
+    },
+    {
+      "original_record": 296,
+      "export_record": 296,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Flow IAT Std",
+          "original": 1.402037501335144,
+          "export": 1.4022976160049438
+        },
+        {
+          "feature": "Fwd IAT Total",
+          "original": 1.5175833702087402,
+          "export": 1.5176092386245728
+        },
+        {
+          "feature": "Fwd IAT Std",
+          "original": 1.6431677341461182,
+          "export": 1.6428465843200684
+        },
+        {
+          "feature": "Bwd IAT Total",
+          "original": 1.8893705606460571,
+          "export": 1.8893979787826538
+        },
+        {
+          "feature": "Bwd IAT Std",
+          "original": 2.09071946144104,
+          "export": 2.090353012084961
+        },
+        {
+          "feature": "Fwd Header Length",
+          "original": 0.0,
+          "export": 1.4564282894134521
+        },
+        {
+          "feature": "Fwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "Bwd Header Length",
+          "original": 0.0,
+          "export": 1.168076992034912
+        },
+        {
+          "feature": "Bwd Header Length__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": 0.0,
+          "export": -0.960679829120636
+        },
+        {
+          "feature": "min_seg_size_forward__missing",
+          "original": 1.0,
+          "export": 0.0
+        },
+        {
+          "feature": "Idle Std",
+          "original": 5.035425662994385,
+          "export": 5.035515785217285
+        },
+        {
+          "feature": "Idle Min",
+          "original": 1.7359917163848877,
+          "export": 1.7359893321990967
+        }
+      ]
+    },
+    {
+      "original_record": 297,
+      "export_record": 297,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Flow IAT Max",
+          "original": 1.3509166240692139,
+          "export": 1.3509342670440674
+        },
+        {
+          "feature": "Fwd IAT Total",
+          "original": 1.5199376344680786,
+          "export": 1.5199248790740967
+        },
+        {
+          "feature": "Fwd IAT Max",
+          "original": 1.460402011871338,
+          "export": 1.4604153633117676
+        },
+        {
+          "feature": "Fwd Header Length",
+          "original": 4.017677307128906,
+          "export": 4.381298065185547
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "original": -13.238855361938477,
+          "export": -0.960679829120636
+        },
+        {
+          "feature": "Idle Mean",
+          "original": 1.803396463394165,
+          "export": 1.8037432432174683
+        },
+        {
+          "feature": "Idle Std",
+          "original": 4.607065200805664,
+          "export": 4.607779502868652
+        },
+        {
+          "feature": "Idle Max",
+          "original": 1.8710052967071533,
+          "export": 1.871018409729004
+        }
+      ]
+    },
+    {
+      "original_record": 298,
+      "export_record": 298,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Flow IAT Mean",
+          "original": 1.6635600328445435,
+          "export": 1.6632097959518433
+        },
+        {
+          "feature": "Flow IAT Std",
+          "original": 1.5601167678833008,
+          "export": 1.5602918863296509
+        },
+        {
+          "feature": "Flow IAT Max",
+          "original": 1.4804104566574097,
+          "export": 1.4804270267486572
+        },
+        {
+          "feature": "Idle Mean",
+          "original": 1.9716514348983765,
+          "export": 1.9716635942459106
+        },
+        {
+          "feature": "Idle Max",
+          "original": 1.9671897888183594,
+          "export": 1.967202067375183
+        },
+        {
+          "feature": "Idle Min",
+          "original": 1.9821362495422363,
+          "export": 1.98214852809906
+        }
+      ]
+    },
+    {
+      "original_record": 299,
+      "export_record": 299,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Flow IAT Std",
+          "original": 1.4268128871917725,
+          "export": 1.4268385171890259
+        },
+        {
+          "feature": "Flow IAT Max",
+          "original": 1.459014654159546,
+          "export": 1.4589594602584839
+        },
+        {
+          "feature": "Fwd IAT Mean",
+          "original": 1.5151690244674683,
+          "export": 1.5147043466567993
+        },
+        {
+          "feature": "Fwd IAT Std",
+          "original": 1.6673338413238525,
+          "export": 1.6670390367507935
+        },
+        {
+          "feature": "Bwd IAT Mean",
+          "original": 1.9269477128982544,
+          "export": 1.9264470338821411
+        },
+        {
+          "feature": "Bwd IAT Std",
+          "original": 2.1182861328125,
+          "export": 2.1179490089416504
+        },
+        {
+          "feature": "Active Mean",
+          "original": 3.2036643028259277,
+          "export": 3.204047918319702
+        },
+        {
+          "feature": "Active Max",
+          "original": 3.034707546234131,
+          "export": 3.0350735187530518
+        },
+        {
+          "feature": "Active Min",
+          "original": 3.404228687286377,
+          "export": 3.4046332836151123
+        },
+        {
+          "feature": "Idle Mean",
+          "original": 1.9557307958602905,
+          "export": 1.955689787864685
+        },
+        {
+          "feature": "Idle Max",
+          "original": 1.9512975215911865,
+          "export": 1.9512566328048706
+        },
+        {
+          "feature": "Idle Min",
+          "original": 1.9661500453948975,
+          "export": 1.9661089181900024
+        }
+      ]
+    },
+    {
+      "original_record": 300,
+      "export_record": 300,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Flow IAT Std",
+          "original": 1.4326748847961426,
+          "export": 1.4322137832641602
+        },
+        {
+          "feature": "Flow IAT Max",
+          "original": 1.465471863746643,
+          "export": 1.4653832912445068
+        },
+        {
+          "feature": "Fwd IAT Std",
+          "original": 1.6723276376724243,
+          "export": 1.6721440553665161
+        },
+        {
+          "feature": "Bwd IAT Std",
+          "original": 2.1239824295043945,
+          "export": 2.1237730979919434
+        },
+        {
+          "feature": "Active Mean",
+          "original": 3.2036643028259277,
+          "export": 3.204301595687866
+        },
+        {
+          "feature": "Active Max",
+          "original": 3.034707546234131,
+          "export": 3.0353152751922607
+        },
+        {
+          "feature": "Active Min",
+          "original": 3.404228687286377,
+          "export": 3.4049007892608643
+        },
+        {
+          "feature": "Idle Mean",
+          "original": 1.9605356454849243,
+          "export": 1.9604697227478027
+        },
+        {
+          "feature": "Idle Max",
+          "original": 1.9560937881469727,
+          "export": 1.9560279846191406
+        },
+        {
+          "feature": "Idle Min",
+          "original": 1.9709746837615967,
+          "export": 1.970908522605896
+        }
+      ]
+    },
+    {
+      "original_record": 302,
+      "export_record": 302,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Flow IAT Std",
+          "original": 1.4186360836029053,
+          "export": 1.4184778928756714
+        },
+        {
+          "feature": "Flow IAT Max",
+          "original": 1.4622710943222046,
+          "export": 1.46221923828125
+        },
+        {
+          "feature": "Fwd IAT Mean",
+          "original": 1.5109368562698364,
+          "export": 1.5103228092193604
+        },
+        {
+          "feature": "Fwd IAT Std",
+          "original": 1.6567904949188232,
+          "export": 1.6568450927734375
+        },
+        {
+          "feature": "Bwd IAT Mean",
+          "original": 1.9223926067352295,
+          "export": 1.9217312335968018
+        },
+        {
+          "feature": "Bwd IAT Std",
+          "original": 2.1062591075897217,
+          "export": 2.106321334838867
+        },
+        {
+          "feature": "Active Max",
+          "original": 3.034707546234131,
+          "export": 3.035060167312622
+        },
+        {
+          "feature": "Idle Mean",
+          "original": 1.8795828819274902,
+          "export": 1.8795143365859985
+        },
+        {
+          "feature": "Idle Std",
+          "original": 4.990840435028076,
+          "export": 4.990458965301514
+        },
+        {
+          "feature": "Idle Max",
+          "original": 1.9537163972854614,
+          "export": 1.953677773475647
+        }
+      ]
+    },
+    {
+      "original_record": 303,
+      "export_record": 303,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Flow IAT Std",
+          "original": 1.4237967729568481,
+          "export": 1.424037218093872
+        },
+        {
+          "feature": "Flow IAT Max",
+          "original": 1.4557005167007446,
+          "export": 1.4556267261505127
+        },
+        {
+          "feature": "Fwd IAT Std",
+          "original": 1.6641218662261963,
+          "export": 1.6644164323806763
+        },
+        {
+          "feature": "Bwd IAT Std",
+          "original": 2.114622116088867,
+          "export": 2.1149585247039795
+        },
+        {
+          "feature": "Active Mean",
+          "original": 3.2036643028259277,
+          "export": 3.2041664123535156
+        },
+        {
+          "feature": "Active Max",
+          "original": 3.034707546234131,
+          "export": 3.035186529159546
+        },
+        {
+          "feature": "Active Min",
+          "original": 3.404228687286377,
+          "export": 3.4047582149505615
+        },
+        {
+          "feature": "Idle Mean",
+          "original": 1.953264832496643,
+          "export": 1.9532098770141602
+        },
+        {
+          "feature": "Idle Max",
+          "original": 1.9488359689712524,
+          "export": 1.948781132698059
+        },
+        {
+          "feature": "Idle Min",
+          "original": 1.9636739492416382,
+          "export": 1.9636187553405762
+        }
+      ]
+    },
+    {
+      "original_record": 304,
+      "export_record": 304,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Flow IAT Std",
+          "original": 1.4956536293029785,
+          "export": 1.4959444999694824
+        },
+        {
+          "feature": "Flow IAT Max",
+          "original": 1.4818699359893799,
+          "export": 1.4819056987762451
+        },
+        {
+          "feature": "Fwd IAT Total",
+          "original": 1.4761574268341064,
+          "export": 1.4761840105056763
+        },
+        {
+          "feature": "Fwd IAT Mean",
+          "original": 1.6168221235275269,
+          "export": 1.6166104078292847
+        },
+        {
+          "feature": "Fwd IAT Std",
+          "original": 1.7391983270645142,
+          "export": 1.73915433883667
+        },
+        {
+          "feature": "Fwd IAT Max",
+          "original": 1.5601301193237305,
+          "export": 1.5601576566696167
+        },
+        {
+          "feature": "Bwd IAT Total",
+          "original": 1.8453196287155151,
+          "export": 1.8453482389450073
+        },
+        {
+          "feature": "Bwd IAT Mean",
+          "original": 2.036358118057251,
+          "export": 2.036130666732788
+        },
+        {
+          "feature": "Bwd IAT Std",
+          "original": 2.200263023376465,
+          "export": 2.2002131938934326
+        },
+        {
+          "feature": "Bwd IAT Max",
+          "original": 1.9693244695663452,
+          "export": 1.9693543910980225
+        },
+        {
+          "feature": "Idle Mean",
+          "original": 1.9727373123168945,
+          "export": 1.972764015197754
+        },
+        {
+          "feature": "Idle Max",
+          "original": 1.9682738780975342,
+          "export": 1.968300461769104
+        },
+        {
+          "feature": "Idle Min",
+          "original": 1.9832266569137573,
+          "export": 1.9832533597946167
+        }
+      ]
+    },
+    {
+      "original_record": 305,
+      "export_record": 305,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Flow IAT Max",
+          "original": 1.3509166240692139,
+          "export": 1.350931167602539
+        },
+        {
+          "feature": "Fwd IAT Total",
+          "original": 1.4748682975769043,
+          "export": 1.4747756719589233
+        },
+        {
+          "feature": "Fwd IAT Max",
+          "original": 1.460402011871338,
+          "export": 1.4604130983352661
+        },
+        {
+          "feature": "Active Std",
+          "original": 4.798638820648193,
+          "export": 4.799749374389648
+        },
+        {
+          "feature": "Active Max",
+          "original": 3.1347646713256836,
+          "export": 3.134120464324951
+        },
+        {
+          "feature": "Idle Mean",
+          "original": 1.8352137804031372,
+          "export": 1.8352241516113281
+        },
+        {
+          "feature": "Idle Std",
+          "original": 4.644169330596924,
+          "export": 4.644564628601074
+        },
+        {
+          "feature": "Idle Max",
+          "original": 1.8710052967071533,
+          "export": 1.8710161447525024
+        },
+        {
+          "feature": "Idle Min",
+          "original": 1.7884116172790527,
+          "export": 1.7884206771850586
+        }
+      ]
+    },
+    {
+      "original_record": 306,
+      "export_record": 306,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Flow IAT Std",
+          "original": 1.4268128871917725,
+          "export": 1.4266892671585083
+        },
+        {
+          "feature": "Flow IAT Max",
+          "original": 1.4586858749389648,
+          "export": 1.458834171295166
+        },
+        {
+          "feature": "Fwd IAT Mean",
+          "original": 1.5151690244674683,
+          "export": 1.5147042274475098
+        },
+        {
+          "feature": "Fwd IAT Std",
+          "original": 1.6673338413238525,
+          "export": 1.6670392751693726
+        },
+        {
+          "feature": "Bwd IAT Total",
+          "original": 1.8511159420013428,
+          "export": 1.8511362075805664
+        },
+        {
+          "feature": "Bwd IAT Mean",
+          "original": 1.9269477128982544,
+          "export": 1.9264708757400513
+        },
+        {
+          "feature": "Bwd IAT Std",
+          "original": 2.1182861328125,
+          "export": 2.1179614067077637
+        },
+        {
+          "feature": "Bwd IAT Max",
+          "original": 1.9505655765533447,
+          "export": 1.9505785703659058
+        },
+        {
+          "feature": "Active Mean",
+          "original": 3.205947160720825,
+          "export": 3.2049190998077393
+        },
+        {
+          "feature": "Active Max",
+          "original": 3.036884069442749,
+          "export": 3.0359039306640625
+        },
+        {
+          "feature": "Active Min",
+          "original": 3.4066362380981445,
+          "export": 3.4055519104003906
+        },
+        {
+          "feature": "Idle Mean",
+          "original": 1.9554861783981323,
+          "export": 1.9555965662002563
+        },
+        {
+          "feature": "Idle Max",
+          "original": 1.9510533809661865,
+          "export": 1.9511635303497314
+        },
+        {
+          "feature": "Idle Min",
+          "original": 1.9659044742584229,
+          "export": 1.9660152196884155
+        }
+      ]
+    },
+    {
+      "original_record": 308,
+      "export_record": 308,
+      "protocol": "17",
+      "differences": [
+        {
+          "feature": "Flow IAT Std",
+          "original": 1.4268128871917725,
+          "export": 1.4268161058425903
+        },
+        {
+          "feature": "Flow IAT Max",
+          "original": 1.459014654159546,
+          "export": 1.4589403867721558
+        },
+        {
+          "feature": "Fwd IAT Mean",
+          "original": 1.5151690244674683,
+          "export": 1.5147043466567993
+        },
+        {
+          "feature": "Fwd IAT Std",
+          "original": 1.6673338413238525,
+          "export": 1.667039155960083
+        },
+        {
+          "feature": "Bwd IAT Mean",
+          "original": 1.9269477128982544,
+          "export": 1.9264472723007202
+        },
+        {
+          "feature": "Bwd IAT Std",
+          "original": 2.1182861328125,
+          "export": 2.117949962615967
+        },
+        {
+          "feature": "Active Mean",
+          "original": 3.2036643028259277,
+          "export": 3.2041819095611572
+        },
+        {
+          "feature": "Active Max",
+          "original": 3.034707546234131,
+          "export": 3.035201072692871
+        },
+        {
+          "feature": "Active Min",
+          "original": 3.404228687286377,
+          "export": 3.4047744274139404
+        },
+        {
+          "feature": "Idle Mean",
+          "original": 1.9557307958602905,
+          "export": 1.9556756019592285
+        },
+        {
+          "feature": "Idle Max",
+          "original": 1.9512975215911865,
+          "export": 1.951242446899414
+        },
+        {
+          "feature": "Idle Min",
+          "original": 1.9661500453948975,
+          "export": 1.9660946130752563
+        }
+      ]
+    }
+  ],
+  "first_30_raw_mismatch_examples": [
+    {
+      "original_record": 50,
+      "export_record": 50,
+      "field": "Bwd Avg Bytes/Bulk",
+      "original": "0",
+      "export": "498"
+    },
+    {
+      "original_record": 50,
+      "export_record": 50,
+      "field": "Bwd Avg Packets/Bulk",
+      "original": "0",
+      "export": "6"
+    },
+    {
+      "original_record": 50,
+      "export_record": 50,
+      "field": "Bwd Avg Bulk Rate",
+      "original": "0",
+      "export": "1872180"
+    },
+    {
+      "original_record": 51,
+      "export_record": 51,
+      "field": "Bwd Avg Bytes/Bulk",
+      "original": "0",
+      "export": "498"
+    },
+    {
+      "original_record": 51,
+      "export_record": 51,
+      "field": "Bwd Avg Packets/Bulk",
+      "original": "0",
+      "export": "6"
+    },
+    {
+      "original_record": 51,
+      "export_record": 51,
+      "field": "Bwd Avg Bulk Rate",
+      "original": "0",
+      "export": "2253393"
+    },
+    {
+      "original_record": 53,
+      "export_record": 53,
+      "field": "Bwd Avg Bytes/Bulk",
+      "original": "0",
+      "export": "6458"
+    },
+    {
+      "original_record": 53,
+      "export_record": 53,
+      "field": "Bwd Avg Packets/Bulk",
+      "original": "0",
+      "export": "4"
+    },
+    {
+      "original_record": 53,
+      "export_record": 53,
+      "field": "Bwd Avg Bulk Rate",
+      "original": "0",
+      "export": "6892209"
+    },
+    {
+      "original_record": 55,
+      "export_record": 55,
+      "field": "Bwd Avg Bytes/Bulk",
+      "original": "0",
+      "export": "6458"
+    },
+    {
+      "original_record": 55,
+      "export_record": 55,
+      "field": "Bwd Avg Packets/Bulk",
+      "original": "0",
+      "export": "4"
+    },
+    {
+      "original_record": 55,
+      "export_record": 55,
+      "field": "Bwd Avg Bulk Rate",
+      "original": "0",
+      "export": "7389016"
+    },
+    {
+      "original_record": 56,
+      "export_record": 56,
+      "field": "Flow IAT Max",
+      "original": "2.72E+07",
+      "export": "2.722017E7"
+    },
+    {
+      "original_record": 56,
+      "export_record": 56,
+      "field": "Fwd IAT Total",
+      "original": "1.06E+08",
+      "export": "1.06007973E8"
+    },
+    {
+      "original_record": 56,
+      "export_record": 56,
+      "field": "Fwd IAT Max",
+      "original": "2.72E+07",
+      "export": "2.722017E7"
+    },
+    {
+      "original_record": 56,
+      "export_record": 56,
+      "field": "Init_Win_bytes_forward",
+      "original": "-1",
+      "export": "0"
+    },
+    {
+      "original_record": 56,
+      "export_record": 56,
+      "field": "Idle Mean",
+      "original": "1.98E+07",
+      "export": "1.98168392E7"
+    },
+    {
+      "original_record": 56,
+      "export_record": 56,
+      "field": "Idle Max",
+      "original": "2.72E+07",
+      "export": "2.722017E7"
+    },
+    {
+      "original_record": 57,
+      "export_record": 57,
+      "field": "Flow IAT Std",
+      "original": "2.42E+07",
+      "export": "2.4195428622652385E7"
+    },
+    {
+      "original_record": 57,
+      "export_record": 57,
+      "field": "Flow IAT Max",
+      "original": "6.40E+07",
+      "export": "6.4015127E7"
+    },
+    {
+      "original_record": 57,
+      "export_record": 57,
+      "field": "Fwd IAT Total",
+      "original": "6.40E+07",
+      "export": "6.4015269E7"
+    },
+    {
+      "original_record": 57,
+      "export_record": 57,
+      "field": "Fwd IAT Mean",
+      "original": "2.13E+07",
+      "export": "2.1338423E7"
+    },
+    {
+      "original_record": 57,
+      "export_record": 57,
+      "field": "Fwd IAT Std",
+      "original": "3.70E+07",
+      "export": "3.695922759324388E7"
+    },
+    {
+      "original_record": 57,
+      "export_record": 57,
+      "field": "Fwd IAT Max",
+      "original": "6.40E+07",
+      "export": "6.4015263E7"
+    },
+    {
+      "original_record": 57,
+      "export_record": 57,
+      "field": "Bwd IAT Total",
+      "original": "6.40E+07",
+      "export": "6.4015232E7"
+    },
+    {
+      "original_record": 57,
+      "export_record": 57,
+      "field": "Bwd IAT Mean",
+      "original": "2.13E+07",
+      "export": "2.1338410666666664E7"
+    },
+    {
+      "original_record": 57,
+      "export_record": 57,
+      "field": "Bwd IAT Std",
+      "original": "3.70E+07",
+      "export": "3.695920449923312E7"
+    },
+    {
+      "original_record": 57,
+      "export_record": 57,
+      "field": "Bwd IAT Max",
+      "original": "6.40E+07",
+      "export": "6.4015224E7"
+    },
+    {
+      "original_record": 57,
+      "export_record": 57,
+      "field": "Bwd Avg Bytes/Bulk",
+      "original": "0",
+      "export": "192"
+    },
+    {
+      "original_record": 57,
+      "export_record": 57,
+      "field": "Bwd Avg Packets/Bulk",
+      "original": "0",
+      "export": "4"
+    }
+  ],
+  "by_original_label": {
+    "BENIGN": {
+      "rows": 432074,
+      "invalid_duration_rows": 17,
+      "alignment": {
+        "unmatched": 133413,
+        "unique": 296658,
+        "ambiguous": 2003
+      },
+      "valid_duration_alignment": {
+        "unmatched": 133400,
+        "unique": 296654,
+        "ambiguous": 2003
+      },
+      "unique_pair_feature_results": {
+        "model_features_match": 264623,
+        "model_feature_mismatches": 32031,
+        "invalid_duration_not_transformed": 4
+      }
+    },
+    "FTP-Patator": {
+      "rows": 7938,
+      "invalid_duration_rows": 0,
+      "alignment": {
+        "unique": 5485,
+        "unmatched": 2453
+      },
+      "valid_duration_alignment": {
+        "unique": 5485,
+        "unmatched": 2453
+      },
+      "unique_pair_feature_results": {
+        "model_features_match": 5332,
+        "model_feature_mismatches": 153
+      }
+    },
+    "SSH-Patator": {
+      "rows": 5897,
+      "invalid_duration_rows": 0,
+      "alignment": {
+        "unique": 5878,
+        "unmatched": 19
+      },
+      "valid_duration_alignment": {
+        "unique": 5878,
+        "unmatched": 19
+      },
+      "unique_pair_feature_results": {
+        "model_features_match": 2951,
+        "model_feature_mismatches": 2927
+      }
+    }
+  },
+  "candidate_jar_sha256": "5fdd58df87bee51f7140b5f2cde668a488eaf2dd7536ecf5b27f70b983d04cfb",
+  "original_csv_sha256": "ae9c88e10c41a8eb1ff454ae98bc513454925097d0b0b57180f94e79de445815",
+  "original_hash_basis": "First-use local fingerprint, checked before and after; not independently authenticated publisher hash.",
+  "export_csv_sha256": "1f494a4853e881ecaf7022cb5bdaadc756342bff8faabdba8231d46ddd94d392",
+  "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+  "source_pcap_sha256": "6a1477e2a74e19705fb954714d5cc77a2b7e641e15a04f444015bbc9bf014ca2",
+  "export_directory": "D:\\gnn-cyber-detection\\artifacts\\exporter_audit\\v7_full_tuesday_20261130_025550_615280",
+  "matching_rule": "Exact directed source/destination IP+port, protocol, duration, forward/backward packet counts and byte totals. Labels, timestamp, Flow ID and row order excluded. Only 1-to-1 signatures paired.",
+  "original_duplicate_header_rule": "First Fwd Header Length retained; second stored as Fwd Header Length.1 for raw inspection.",
+  "invalid_duration_rule": "Negative or nonfinite durations retained in coverage, excluded from model-feature transformation.",
+  "raw_numeric_rtol": 1e-08,
+  "raw_numeric_atol": 1e-08,
+  "model_feature_rtol": 1e-06,
+  "model_feature_atol": 1e-06,
+  "limitations": [
+    "Duplicate signatures are ambiguous and are never arbitrarily paired.",
+    "An unmatched signature is not proof of an absent packet flow; changed extraction fields can prevent matching.",
+    "Labels are original-reference annotations used after alignment only; exporter labels are not adopted.",
+    "No timestamp alignment, graph comparison or model inference performed.",
+    "Tuesday is a training day for the frozen model, not held-out model evaluation.",
+    "All raw differences remain reported, including dropped model features."
+  ],
+  "model_inference_performed": false,
+  "preprocessing_refitted": false,
+  "input_files_modified": false,
+  "full_exporter_compatibility_established": false
+}

@@ -1,0 +1,1339 @@
+{
+  "status": "inspection_complete",
+  "files": [
+    {
+      "source_csv": "D:\\gnn-cyber-detection\\data\\raw\\cicids2017\\extracted\\Monday-WorkingHours.pcap_ISCX.csv",
+      "source_sha256": "96f26aea87d513073769b48ce204c2921791149e1c6225f7db65a3fed7973820",
+      "duplicate_headers_preserved_by_position": {
+        "Fwd Header Length": 2
+      },
+      "counts": {
+        "parsed_records": 529918,
+        "empty_records": 0,
+        "rows_with_differences": 0,
+        "differing_pair_cells": 0,
+        "invalid_pair_cells": 0
+      },
+      "per_field": {
+        "Subflow Fwd Packets": {
+          "exact_equal": 529918
+        },
+        "Subflow Fwd Bytes": {
+          "exact_equal": 529918
+        },
+        "Subflow Bwd Packets": {
+          "exact_equal": 529918
+        },
+        "Subflow Bwd Bytes": {
+          "exact_equal": 529918
+        }
+      },
+      "difference_examples": [],
+      "example_limit": 1000,
+      "examples_truncated": false
+    },
+    {
+      "source_csv": "D:\\gnn-cyber-detection\\data\\raw\\cicids2017\\extracted\\Tuesday-WorkingHours.pcap_ISCX.csv",
+      "source_sha256": "ae9c88e10c41a8eb1ff454ae98bc513454925097d0b0b57180f94e79de445815",
+      "duplicate_headers_preserved_by_position": {
+        "Fwd Header Length": 2
+      },
+      "counts": {
+        "parsed_records": 445909,
+        "rows_with_differences": 38,
+        "differing_pair_cells": 38,
+        "empty_records": 0,
+        "invalid_pair_cells": 0
+      },
+      "per_field": {
+        "Subflow Fwd Packets": {
+          "exact_equal": 445909
+        },
+        "Subflow Fwd Bytes": {
+          "exact_equal": 445909
+        },
+        "Subflow Bwd Packets": {
+          "exact_equal": 445909
+        },
+        "Subflow Bwd Bytes": {
+          "exact_equal": 445871,
+          "consistent_with_scientific_rounding": 38
+        }
+      },
+      "difference_examples": [
+        {
+          "parsed_source_record": 2599,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.59E+07",
+              "subflow_original_string": "15938088",
+              "subflow_minus_total": "38088",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 2762,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.71E+07",
+              "subflow_original_string": "17137427",
+              "subflow_minus_total": "37427",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 2775,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "2.34E+07",
+              "subflow_original_string": "23422772",
+              "subflow_minus_total": "22772",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 2780,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.45E+07",
+              "subflow_original_string": "14484660",
+              "subflow_minus_total": "-15340",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 2851,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "2.02E+07",
+              "subflow_original_string": "20199367",
+              "subflow_minus_total": "-633",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 3517,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.07E+07",
+              "subflow_original_string": "10685203",
+              "subflow_minus_total": "-14797",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 6395,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.07E+07",
+              "subflow_original_string": "10685203",
+              "subflow_minus_total": "-14797",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 9337,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "5.24E+07",
+              "subflow_original_string": "52399261",
+              "subflow_minus_total": "-739",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 13211,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "4.22E+08",
+              "subflow_original_string": "422311734",
+              "subflow_minus_total": "311734",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 13953,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.80E+07",
+              "subflow_original_string": "17970932",
+              "subflow_minus_total": "-29068",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 14741,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "6.15E+08",
+              "subflow_original_string": "615111383",
+              "subflow_minus_total": "111383",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 15228,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.53E+07",
+              "subflow_original_string": "15257715",
+              "subflow_minus_total": "-42285",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 15762,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "5.38E+08",
+              "subflow_original_string": "537584897",
+              "subflow_minus_total": "-415103",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 15779,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.07E+07",
+              "subflow_original_string": "10746523",
+              "subflow_minus_total": "46523",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 15855,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "5.14E+08",
+              "subflow_original_string": "513865807",
+              "subflow_minus_total": "-134193",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 16991,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.46E+07",
+              "subflow_original_string": "14627125",
+              "subflow_minus_total": "27125",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 17893,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "5.55E+08",
+              "subflow_original_string": "554863725",
+              "subflow_minus_total": "-136275",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 17920,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "4.36E+08",
+              "subflow_original_string": "435748658",
+              "subflow_minus_total": "-251342",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 18582,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.47E+07",
+              "subflow_original_string": "14696396",
+              "subflow_minus_total": "-3604",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 19014,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "2.45E+08",
+              "subflow_original_string": "244884527",
+              "subflow_minus_total": "-115473",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 20023,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.54E+07",
+              "subflow_original_string": "15389781",
+              "subflow_minus_total": "-10219",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 20317,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "4.09E+08",
+              "subflow_original_string": "408721205",
+              "subflow_minus_total": "-278795",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 21909,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "4.74E+08",
+              "subflow_original_string": "473567060",
+              "subflow_minus_total": "-432940",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 22202,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.16E+07",
+              "subflow_original_string": "11605803",
+              "subflow_minus_total": "5803",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 23131,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "4.39E+08",
+              "subflow_original_string": "439341096",
+              "subflow_minus_total": "341096",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 23320,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "3.99E+08",
+              "subflow_original_string": "399392754",
+              "subflow_minus_total": "392754",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 25742,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "4.16E+08",
+              "subflow_original_string": "415741350",
+              "subflow_minus_total": "-258650",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 43223,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "6.27E+08",
+              "subflow_original_string": "627039032",
+              "subflow_minus_total": "39032",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 89876,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.31E+07",
+              "subflow_original_string": "13137253",
+              "subflow_minus_total": "37253",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 150177,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.81E+07",
+              "subflow_original_string": "18090362",
+              "subflow_minus_total": "-9638",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 150210,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "2.08E+07",
+              "subflow_original_string": "20789442",
+              "subflow_minus_total": "-10558",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 150702,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "2.44E+07",
+              "subflow_original_string": "24417815",
+              "subflow_minus_total": "17815",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 156873,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "3.13E+07",
+              "subflow_original_string": "31282894",
+              "subflow_minus_total": "-17106",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 158342,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "3.13E+07",
+              "subflow_original_string": "31282912",
+              "subflow_minus_total": "-17088",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 175223,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "3.15E+07",
+              "subflow_original_string": "31512435",
+              "subflow_minus_total": "12435",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 302585,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.31E+08",
+              "subflow_original_string": "130657206",
+              "subflow_minus_total": "-342794",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 306116,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "2.00E+07",
+              "subflow_original_string": "19998703",
+              "subflow_minus_total": "-1297",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 377350,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "2.55E+08",
+              "subflow_original_string": "255393462",
+              "subflow_minus_total": "393462",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        }
+      ],
+      "example_limit": 1000,
+      "examples_truncated": false
+    },
+    {
+      "source_csv": "D:\\gnn-cyber-detection\\data\\raw\\cicids2017\\extracted\\Wednesday-workingHours.pcap_ISCX.csv",
+      "source_sha256": "ed538e85b84181e8897dedb3d37d365982f44b27eccd67c477581a8b65f3d170",
+      "duplicate_headers_preserved_by_position": {
+        "Fwd Header Length": 2
+      },
+      "counts": {
+        "parsed_records": 692703,
+        "rows_with_differences": 44,
+        "differing_pair_cells": 44,
+        "empty_records": 0,
+        "invalid_pair_cells": 0
+      },
+      "per_field": {
+        "Subflow Fwd Packets": {
+          "exact_equal": 692703
+        },
+        "Subflow Fwd Bytes": {
+          "exact_equal": 692703
+        },
+        "Subflow Bwd Packets": {
+          "exact_equal": 692703
+        },
+        "Subflow Bwd Bytes": {
+          "exact_equal": 692659,
+          "consistent_with_scientific_rounding": 44
+        }
+      },
+      "difference_examples": [
+        {
+          "parsed_source_record": 322,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "5.16E+08",
+              "subflow_original_string": "515934703",
+              "subflow_minus_total": "-65297",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 722,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "5.84E+08",
+              "subflow_original_string": "583510015",
+              "subflow_minus_total": "-489985",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 729,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.07E+07",
+              "subflow_original_string": "10680833",
+              "subflow_minus_total": "-19167",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 1042,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.05E+07",
+              "subflow_original_string": "10495437",
+              "subflow_minus_total": "-4563",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 1056,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.91E+07",
+              "subflow_original_string": "19112585",
+              "subflow_minus_total": "12585",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 1116,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.66E+07",
+              "subflow_original_string": "16649954",
+              "subflow_minus_total": "49954",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 1136,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "2.34E+07",
+              "subflow_original_string": "23403823",
+              "subflow_minus_total": "3823",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 1144,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.46E+07",
+              "subflow_original_string": "14574002",
+              "subflow_minus_total": "-25998",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 1228,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "2.02E+07",
+              "subflow_original_string": "20172901",
+              "subflow_minus_total": "-27099",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 1497,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "4.54E+08",
+              "subflow_original_string": "453688028",
+              "subflow_minus_total": "-311972",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 2114,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "5.24E+07",
+              "subflow_original_string": "52399201",
+              "subflow_minus_total": "-799",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 2519,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.80E+07",
+              "subflow_original_string": "18019058",
+              "subflow_minus_total": "19058",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 2521,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "2.01E+07",
+              "subflow_original_string": "20061490",
+              "subflow_minus_total": "-38510",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 2666,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "4.75E+08",
+              "subflow_original_string": "475054535",
+              "subflow_minus_total": "54535",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 2809,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.07E+07",
+              "subflow_original_string": "10687621",
+              "subflow_minus_total": "-12379",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 2968,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "2.15E+07",
+              "subflow_original_string": "21465787",
+              "subflow_minus_total": "-34213",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 4201,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "3.47E+08",
+              "subflow_original_string": "346573861",
+              "subflow_minus_total": "-426139",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 4405,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "5.83E+08",
+              "subflow_original_string": "583205144",
+              "subflow_minus_total": "205144",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 5111,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.09E+07",
+              "subflow_original_string": "10862085",
+              "subflow_minus_total": "-37915",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 5322,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "5.85E+08",
+              "subflow_original_string": "584509539",
+              "subflow_minus_total": "-490461",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 6527,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "5.93E+08",
+              "subflow_original_string": "593469129",
+              "subflow_minus_total": "469129",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 6756,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "5.87E+08",
+              "subflow_original_string": "586657661",
+              "subflow_minus_total": "-342339",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 7769,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "5.81E+08",
+              "subflow_original_string": "581315629",
+              "subflow_minus_total": "315629",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 8098,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.39E+08",
+              "subflow_original_string": "138782675",
+              "subflow_minus_total": "-217325",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 9937,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "3.99E+08",
+              "subflow_original_string": "399368696",
+              "subflow_minus_total": "368696",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 12454,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "6.27E+08",
+              "subflow_original_string": "627046409",
+              "subflow_minus_total": "46409",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+6",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 246286,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.54E+07",
+              "subflow_original_string": "15371711",
+              "subflow_minus_total": "-28289",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 246928,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.23E+07",
+              "subflow_original_string": "12275443",
+              "subflow_minus_total": "-24557",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 273603,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.50E+07",
+              "subflow_original_string": "14966187",
+              "subflow_minus_total": "-33813",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 273644,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "2.99E+07",
+              "subflow_original_string": "29938755",
+              "subflow_minus_total": "38755",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 300399,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.52E+07",
+              "subflow_original_string": "15215985",
+              "subflow_minus_total": "15985",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 300435,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "5.44E+07",
+              "subflow_original_string": "54402644",
+              "subflow_minus_total": "2644",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 308443,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.45E+07",
+              "subflow_original_string": "14480680",
+              "subflow_minus_total": "-19320",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 308469,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "5.61E+07",
+              "subflow_original_string": "56070833",
+              "subflow_minus_total": "-29167",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 309282,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.52E+07",
+              "subflow_original_string": "15189762",
+              "subflow_minus_total": "-10238",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 309307,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "5.57E+07",
+              "subflow_original_string": "55742088",
+              "subflow_minus_total": "42088",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 309959,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.55E+07",
+              "subflow_original_string": "15505800",
+              "subflow_minus_total": "5800",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 309972,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "5.18E+07",
+              "subflow_original_string": "51791768",
+              "subflow_minus_total": "-8232",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 311238,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.55E+07",
+              "subflow_original_string": "15501233",
+              "subflow_minus_total": "1233",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 311257,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "5.54E+07",
+              "subflow_original_string": "55414459",
+              "subflow_minus_total": "14459",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 313222,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "1.60E+07",
+              "subflow_original_string": "15950526",
+              "subflow_minus_total": "-49474",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 313242,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "5.55E+07",
+              "subflow_original_string": "55477425",
+              "subflow_minus_total": "-22575",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 631309,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "2.00E+07",
+              "subflow_original_string": "19998809",
+              "subflow_minus_total": "-1191",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        },
+        {
+          "parsed_source_record": 683486,
+          "differences": [
+            {
+              "total_field": "Total Length of Bwd Packets",
+              "subflow_field": "Subflow Bwd Bytes",
+              "total_original_string": "2.94E+07",
+              "subflow_original_string": "29429993",
+              "subflow_minus_total": "29993",
+              "total_uses_scientific_notation": true,
+              "total_last_printed_digit_quantum": "1E+5",
+              "classification": "consistent_with_scientific_rounding"
+            }
+          ]
+        }
+      ],
+      "example_limit": 1000,
+      "examples_truncated": false
+    }
+  ],
+  "comparison_rule": "Exact Decimal comparison first. For differences only: a scientific-notation total with digit quantum > 1 is consistent with rounding if the absolute difference is at most half that quantum; either tie direction is accepted.",
+  "limitations": [
+    "Rounding consistency does not prove how the CSV was produced.",
+    "This does not verify candidate exporter compatibility."
+  ],
+  "input_modified": false,
+  "model_inference_performed": false
+}

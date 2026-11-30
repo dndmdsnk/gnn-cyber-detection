@@ -1,0 +1,16 @@
+{
+  "local_unit_tests": 7,
+  "local_unit_tests_passed": 7,
+  "python_syntax_check": "passed",
+  "trained_model_inference_run_locally": false,
+  "full_monday_audit_run_locally": false,
+  "reason": "Trained checkpoint and full comparison database remain on user Windows machine; local environment lacks torch/PyG.",
+  "runtime_checks": [
+    "Reviewed source/policy and checkpoint/preprocessor hashes",
+    "Read-only comparison DB and input change guards",
+    "Frozen feature vector recomputation",
+    "527938 unique valid pairs, 256 moved, 407 feature mismatch pairs",
+    "Repeated first graph CPU inference",
+    "All four score arrays complete and finite"
+  ]
+}

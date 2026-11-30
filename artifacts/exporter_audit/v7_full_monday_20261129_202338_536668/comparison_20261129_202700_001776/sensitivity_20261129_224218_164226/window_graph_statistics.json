@@ -1,0 +1,2746 @@
+[
+  {
+    "scenario": "A",
+    "window": "2017-07-03 08:55:00",
+    "flows": 734,
+    "nodes": 56,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 09:00:00",
+    "flows": 1327,
+    "nodes": 110,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 09:05:00",
+    "flows": 4392,
+    "nodes": 332,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 09:10:00",
+    "flows": 2880,
+    "nodes": 271,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 09:15:00",
+    "flows": 5996,
+    "nodes": 523,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 09:20:00",
+    "flows": 6164,
+    "nodes": 535,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 09:25:00",
+    "flows": 6880,
+    "nodes": 652,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 09:30:00",
+    "flows": 7546,
+    "nodes": 513,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 09:35:00",
+    "flows": 4647,
+    "nodes": 426,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 09:40:00",
+    "flows": 6275,
+    "nodes": 562,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 09:45:00",
+    "flows": 11611,
+    "nodes": 759,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 09:50:00",
+    "flows": 9478,
+    "nodes": 851,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 09:55:00",
+    "flows": 6595,
+    "nodes": 579,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 10:00:00",
+    "flows": 10404,
+    "nodes": 743,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 10:05:00",
+    "flows": 7849,
+    "nodes": 539,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 10:10:00",
+    "flows": 6919,
+    "nodes": 576,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 10:15:00",
+    "flows": 4522,
+    "nodes": 388,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 10:20:00",
+    "flows": 8253,
+    "nodes": 756,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 10:25:00",
+    "flows": 8304,
+    "nodes": 645,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 10:30:00",
+    "flows": 8000,
+    "nodes": 795,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 10:35:00",
+    "flows": 3374,
+    "nodes": 357,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 10:40:00",
+    "flows": 8097,
+    "nodes": 648,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 10:45:00",
+    "flows": 3956,
+    "nodes": 415,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 10:50:00",
+    "flows": 10298,
+    "nodes": 776,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 10:55:00",
+    "flows": 4865,
+    "nodes": 506,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 11:00:00",
+    "flows": 8457,
+    "nodes": 744,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 11:05:00",
+    "flows": 7322,
+    "nodes": 649,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 11:10:00",
+    "flows": 7964,
+    "nodes": 677,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 11:15:00",
+    "flows": 6567,
+    "nodes": 523,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 11:20:00",
+    "flows": 6567,
+    "nodes": 644,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 11:25:00",
+    "flows": 7500,
+    "nodes": 601,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 11:30:00",
+    "flows": 8185,
+    "nodes": 654,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 11:35:00",
+    "flows": 5541,
+    "nodes": 500,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 11:40:00",
+    "flows": 7139,
+    "nodes": 587,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 11:45:00",
+    "flows": 7997,
+    "nodes": 603,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 11:50:00",
+    "flows": 6320,
+    "nodes": 545,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 11:55:00",
+    "flows": 9165,
+    "nodes": 683,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 12:00:00",
+    "flows": 7654,
+    "nodes": 642,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 12:05:00",
+    "flows": 5824,
+    "nodes": 485,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 12:10:00",
+    "flows": 4986,
+    "nodes": 443,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 12:15:00",
+    "flows": 6033,
+    "nodes": 453,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 12:20:00",
+    "flows": 4126,
+    "nodes": 495,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 12:25:00",
+    "flows": 4887,
+    "nodes": 409,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 12:30:00",
+    "flows": 4773,
+    "nodes": 567,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 12:35:00",
+    "flows": 2890,
+    "nodes": 289,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 12:40:00",
+    "flows": 3769,
+    "nodes": 291,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 12:45:00",
+    "flows": 3145,
+    "nodes": 260,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 12:50:00",
+    "flows": 5303,
+    "nodes": 359,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 12:55:00",
+    "flows": 4456,
+    "nodes": 414,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 13:00:00",
+    "flows": 4026,
+    "nodes": 353,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 13:05:00",
+    "flows": 3659,
+    "nodes": 336,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 13:10:00",
+    "flows": 3268,
+    "nodes": 323,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 13:15:00",
+    "flows": 3915,
+    "nodes": 385,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 13:20:00",
+    "flows": 2314,
+    "nodes": 198,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 13:25:00",
+    "flows": 3870,
+    "nodes": 347,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 13:30:00",
+    "flows": 4168,
+    "nodes": 336,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 13:35:00",
+    "flows": 6678,
+    "nodes": 477,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 13:40:00",
+    "flows": 4664,
+    "nodes": 387,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 13:45:00",
+    "flows": 8884,
+    "nodes": 530,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 13:50:00",
+    "flows": 7270,
+    "nodes": 568,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 13:55:00",
+    "flows": 4537,
+    "nodes": 448,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 14:00:00",
+    "flows": 5168,
+    "nodes": 384,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 14:05:00",
+    "flows": 4347,
+    "nodes": 394,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 14:10:00",
+    "flows": 4743,
+    "nodes": 399,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 14:15:00",
+    "flows": 3270,
+    "nodes": 331,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 14:20:00",
+    "flows": 5742,
+    "nodes": 501,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 14:25:00",
+    "flows": 3676,
+    "nodes": 308,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 14:30:00",
+    "flows": 3918,
+    "nodes": 338,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 14:35:00",
+    "flows": 2700,
+    "nodes": 279,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 14:40:00",
+    "flows": 3396,
+    "nodes": 275,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 14:45:00",
+    "flows": 2686,
+    "nodes": 248,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 14:50:00",
+    "flows": 4017,
+    "nodes": 330,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 14:55:00",
+    "flows": 4642,
+    "nodes": 310,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 15:00:00",
+    "flows": 4449,
+    "nodes": 366,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 15:05:00",
+    "flows": 3868,
+    "nodes": 295,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 15:10:00",
+    "flows": 3730,
+    "nodes": 354,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 15:15:00",
+    "flows": 6026,
+    "nodes": 541,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 15:20:00",
+    "flows": 5342,
+    "nodes": 529,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 15:25:00",
+    "flows": 3661,
+    "nodes": 361,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 15:30:00",
+    "flows": 3744,
+    "nodes": 358,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 15:35:00",
+    "flows": 1950,
+    "nodes": 201,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 15:40:00",
+    "flows": 2828,
+    "nodes": 237,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 15:45:00",
+    "flows": 3796,
+    "nodes": 322,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 15:50:00",
+    "flows": 4291,
+    "nodes": 388,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 15:55:00",
+    "flows": 5081,
+    "nodes": 384,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 16:00:00",
+    "flows": 5243,
+    "nodes": 449,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 16:05:00",
+    "flows": 4612,
+    "nodes": 378,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 16:10:00",
+    "flows": 3270,
+    "nodes": 290,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 16:15:00",
+    "flows": 5179,
+    "nodes": 376,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 16:20:00",
+    "flows": 4242,
+    "nodes": 379,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 16:25:00",
+    "flows": 4395,
+    "nodes": 387,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 16:30:00",
+    "flows": 8604,
+    "nodes": 685,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 16:35:00",
+    "flows": 4994,
+    "nodes": 403,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 16:40:00",
+    "flows": 6882,
+    "nodes": 502,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 16:45:00",
+    "flows": 8343,
+    "nodes": 651,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 16:50:00",
+    "flows": 6062,
+    "nodes": 546,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 16:55:00",
+    "flows": 3874,
+    "nodes": 429,
+    "flagged": 0
+  },
+  {
+    "scenario": "A",
+    "window": "2017-07-03 17:00:00",
+    "flows": 1978,
+    "nodes": 228,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 08:55:00",
+    "flows": 734,
+    "nodes": 56,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 09:00:00",
+    "flows": 1326,
+    "nodes": 109,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 09:05:00",
+    "flows": 4392,
+    "nodes": 332,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 09:10:00",
+    "flows": 2870,
+    "nodes": 265,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 09:15:00",
+    "flows": 6006,
+    "nodes": 523,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 09:20:00",
+    "flows": 6162,
+    "nodes": 534,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 09:25:00",
+    "flows": 6878,
+    "nodes": 652,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 09:30:00",
+    "flows": 7551,
+    "nodes": 515,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 09:35:00",
+    "flows": 4643,
+    "nodes": 426,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 09:40:00",
+    "flows": 6275,
+    "nodes": 562,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 09:45:00",
+    "flows": 11615,
+    "nodes": 759,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 09:50:00",
+    "flows": 9472,
+    "nodes": 851,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 09:55:00",
+    "flows": 6599,
+    "nodes": 579,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 10:00:00",
+    "flows": 10396,
+    "nodes": 741,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 10:05:00",
+    "flows": 7857,
+    "nodes": 539,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 10:10:00",
+    "flows": 6921,
+    "nodes": 576,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 10:15:00",
+    "flows": 4520,
+    "nodes": 388,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 10:20:00",
+    "flows": 8251,
+    "nodes": 756,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 10:25:00",
+    "flows": 8301,
+    "nodes": 644,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 10:30:00",
+    "flows": 8007,
+    "nodes": 795,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 10:35:00",
+    "flows": 3372,
+    "nodes": 356,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 10:40:00",
+    "flows": 8099,
+    "nodes": 648,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 10:45:00",
+    "flows": 3940,
+    "nodes": 414,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 10:50:00",
+    "flows": 10309,
+    "nodes": 774,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 10:55:00",
+    "flows": 4866,
+    "nodes": 506,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 11:00:00",
+    "flows": 8461,
+    "nodes": 744,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 11:05:00",
+    "flows": 7321,
+    "nodes": 649,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 11:10:00",
+    "flows": 7963,
+    "nodes": 676,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 11:15:00",
+    "flows": 6567,
+    "nodes": 522,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 11:20:00",
+    "flows": 6569,
+    "nodes": 644,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 11:25:00",
+    "flows": 7486,
+    "nodes": 601,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 11:30:00",
+    "flows": 8199,
+    "nodes": 654,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 11:35:00",
+    "flows": 5541,
+    "nodes": 500,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 11:40:00",
+    "flows": 7138,
+    "nodes": 587,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 11:45:00",
+    "flows": 7996,
+    "nodes": 603,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 11:50:00",
+    "flows": 6321,
+    "nodes": 545,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 11:55:00",
+    "flows": 9159,
+    "nodes": 682,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 12:00:00",
+    "flows": 7658,
+    "nodes": 642,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 12:05:00",
+    "flows": 5827,
+    "nodes": 485,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 12:10:00",
+    "flows": 4983,
+    "nodes": 443,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 12:15:00",
+    "flows": 6036,
+    "nodes": 453,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 12:20:00",
+    "flows": 4123,
+    "nodes": 495,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 12:25:00",
+    "flows": 4883,
+    "nodes": 407,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 12:30:00",
+    "flows": 4779,
+    "nodes": 567,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 12:35:00",
+    "flows": 2884,
+    "nodes": 286,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 12:40:00",
+    "flows": 3776,
+    "nodes": 291,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 12:45:00",
+    "flows": 3145,
+    "nodes": 260,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 12:50:00",
+    "flows": 5294,
+    "nodes": 358,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 12:55:00",
+    "flows": 4465,
+    "nodes": 414,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 13:00:00",
+    "flows": 4025,
+    "nodes": 353,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 13:05:00",
+    "flows": 3660,
+    "nodes": 337,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 13:10:00",
+    "flows": 3260,
+    "nodes": 320,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 13:15:00",
+    "flows": 3923,
+    "nodes": 385,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 13:20:00",
+    "flows": 2314,
+    "nodes": 198,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 13:25:00",
+    "flows": 3870,
+    "nodes": 347,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 13:30:00",
+    "flows": 4166,
+    "nodes": 336,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 13:35:00",
+    "flows": 6677,
+    "nodes": 477,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 13:40:00",
+    "flows": 4666,
+    "nodes": 387,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 13:45:00",
+    "flows": 8875,
+    "nodes": 528,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 13:50:00",
+    "flows": 7273,
+    "nodes": 565,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 13:55:00",
+    "flows": 4544,
+    "nodes": 448,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 14:00:00",
+    "flows": 5166,
+    "nodes": 384,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 14:05:00",
+    "flows": 4349,
+    "nodes": 394,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 14:10:00",
+    "flows": 4740,
+    "nodes": 399,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 14:15:00",
+    "flows": 3267,
+    "nodes": 330,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 14:20:00",
+    "flows": 5745,
+    "nodes": 500,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 14:25:00",
+    "flows": 3679,
+    "nodes": 308,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 14:30:00",
+    "flows": 3917,
+    "nodes": 337,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 14:35:00",
+    "flows": 2701,
+    "nodes": 279,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 14:40:00",
+    "flows": 3395,
+    "nodes": 275,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 14:45:00",
+    "flows": 2683,
+    "nodes": 247,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 14:50:00",
+    "flows": 4016,
+    "nodes": 330,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 14:55:00",
+    "flows": 4646,
+    "nodes": 310,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 15:00:00",
+    "flows": 4448,
+    "nodes": 366,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 15:05:00",
+    "flows": 3869,
+    "nodes": 295,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 15:10:00",
+    "flows": 3731,
+    "nodes": 354,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 15:15:00",
+    "flows": 6025,
+    "nodes": 540,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 15:20:00",
+    "flows": 5342,
+    "nodes": 529,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 15:25:00",
+    "flows": 3658,
+    "nodes": 359,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 15:30:00",
+    "flows": 3746,
+    "nodes": 358,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 15:35:00",
+    "flows": 1952,
+    "nodes": 201,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 15:40:00",
+    "flows": 2828,
+    "nodes": 237,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 15:45:00",
+    "flows": 3784,
+    "nodes": 316,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 15:50:00",
+    "flows": 4303,
+    "nodes": 388,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 15:55:00",
+    "flows": 5081,
+    "nodes": 384,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 16:00:00",
+    "flows": 5243,
+    "nodes": 449,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 16:05:00",
+    "flows": 4612,
+    "nodes": 378,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 16:10:00",
+    "flows": 3263,
+    "nodes": 287,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 16:15:00",
+    "flows": 5186,
+    "nodes": 376,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 16:20:00",
+    "flows": 4238,
+    "nodes": 377,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 16:25:00",
+    "flows": 4398,
+    "nodes": 387,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 16:30:00",
+    "flows": 8603,
+    "nodes": 685,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 16:35:00",
+    "flows": 4996,
+    "nodes": 403,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 16:40:00",
+    "flows": 6881,
+    "nodes": 501,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 16:45:00",
+    "flows": 8339,
+    "nodes": 651,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 16:50:00",
+    "flows": 6065,
+    "nodes": 545,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 16:55:00",
+    "flows": 3876,
+    "nodes": 429,
+    "flagged": 0
+  },
+  {
+    "scenario": "B",
+    "window": "2017-07-03 17:00:00",
+    "flows": 1978,
+    "nodes": 228,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 08:55:00",
+    "flows": 734,
+    "nodes": 56,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 09:00:00",
+    "flows": 1327,
+    "nodes": 110,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 09:05:00",
+    "flows": 4392,
+    "nodes": 332,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 09:10:00",
+    "flows": 2880,
+    "nodes": 271,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 09:15:00",
+    "flows": 5996,
+    "nodes": 523,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 09:20:00",
+    "flows": 6164,
+    "nodes": 535,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 09:25:00",
+    "flows": 6880,
+    "nodes": 652,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 09:30:00",
+    "flows": 7546,
+    "nodes": 513,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 09:35:00",
+    "flows": 4647,
+    "nodes": 426,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 09:40:00",
+    "flows": 6275,
+    "nodes": 562,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 09:45:00",
+    "flows": 11611,
+    "nodes": 759,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 09:50:00",
+    "flows": 9478,
+    "nodes": 851,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 09:55:00",
+    "flows": 6595,
+    "nodes": 579,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 10:00:00",
+    "flows": 10404,
+    "nodes": 743,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 10:05:00",
+    "flows": 7849,
+    "nodes": 539,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 10:10:00",
+    "flows": 6919,
+    "nodes": 576,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 10:15:00",
+    "flows": 4522,
+    "nodes": 388,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 10:20:00",
+    "flows": 8253,
+    "nodes": 756,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 10:25:00",
+    "flows": 8304,
+    "nodes": 645,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 10:30:00",
+    "flows": 8000,
+    "nodes": 795,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 10:35:00",
+    "flows": 3374,
+    "nodes": 357,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 10:40:00",
+    "flows": 8097,
+    "nodes": 648,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 10:45:00",
+    "flows": 3956,
+    "nodes": 415,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 10:50:00",
+    "flows": 10298,
+    "nodes": 776,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 10:55:00",
+    "flows": 4865,
+    "nodes": 506,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 11:00:00",
+    "flows": 8457,
+    "nodes": 744,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 11:05:00",
+    "flows": 7322,
+    "nodes": 649,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 11:10:00",
+    "flows": 7964,
+    "nodes": 677,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 11:15:00",
+    "flows": 6567,
+    "nodes": 523,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 11:20:00",
+    "flows": 6567,
+    "nodes": 644,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 11:25:00",
+    "flows": 7500,
+    "nodes": 601,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 11:30:00",
+    "flows": 8185,
+    "nodes": 654,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 11:35:00",
+    "flows": 5541,
+    "nodes": 500,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 11:40:00",
+    "flows": 7139,
+    "nodes": 587,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 11:45:00",
+    "flows": 7997,
+    "nodes": 603,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 11:50:00",
+    "flows": 6320,
+    "nodes": 545,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 11:55:00",
+    "flows": 9165,
+    "nodes": 683,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 12:00:00",
+    "flows": 7654,
+    "nodes": 642,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 12:05:00",
+    "flows": 5824,
+    "nodes": 485,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 12:10:00",
+    "flows": 4986,
+    "nodes": 443,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 12:15:00",
+    "flows": 6033,
+    "nodes": 453,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 12:20:00",
+    "flows": 4126,
+    "nodes": 495,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 12:25:00",
+    "flows": 4887,
+    "nodes": 409,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 12:30:00",
+    "flows": 4773,
+    "nodes": 567,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 12:35:00",
+    "flows": 2890,
+    "nodes": 289,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 12:40:00",
+    "flows": 3769,
+    "nodes": 291,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 12:45:00",
+    "flows": 3145,
+    "nodes": 260,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 12:50:00",
+    "flows": 5303,
+    "nodes": 359,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 12:55:00",
+    "flows": 4456,
+    "nodes": 414,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 13:00:00",
+    "flows": 4026,
+    "nodes": 353,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 13:05:00",
+    "flows": 3659,
+    "nodes": 336,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 13:10:00",
+    "flows": 3268,
+    "nodes": 323,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 13:15:00",
+    "flows": 3915,
+    "nodes": 385,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 13:20:00",
+    "flows": 2314,
+    "nodes": 198,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 13:25:00",
+    "flows": 3870,
+    "nodes": 347,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 13:30:00",
+    "flows": 4168,
+    "nodes": 336,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 13:35:00",
+    "flows": 6678,
+    "nodes": 477,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 13:40:00",
+    "flows": 4664,
+    "nodes": 387,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 13:45:00",
+    "flows": 8884,
+    "nodes": 530,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 13:50:00",
+    "flows": 7270,
+    "nodes": 568,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 13:55:00",
+    "flows": 4537,
+    "nodes": 448,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 14:00:00",
+    "flows": 5168,
+    "nodes": 384,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 14:05:00",
+    "flows": 4347,
+    "nodes": 394,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 14:10:00",
+    "flows": 4743,
+    "nodes": 399,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 14:15:00",
+    "flows": 3270,
+    "nodes": 331,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 14:20:00",
+    "flows": 5742,
+    "nodes": 501,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 14:25:00",
+    "flows": 3676,
+    "nodes": 308,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 14:30:00",
+    "flows": 3918,
+    "nodes": 338,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 14:35:00",
+    "flows": 2700,
+    "nodes": 279,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 14:40:00",
+    "flows": 3396,
+    "nodes": 275,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 14:45:00",
+    "flows": 2686,
+    "nodes": 248,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 14:50:00",
+    "flows": 4017,
+    "nodes": 330,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 14:55:00",
+    "flows": 4642,
+    "nodes": 310,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 15:00:00",
+    "flows": 4449,
+    "nodes": 366,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 15:05:00",
+    "flows": 3868,
+    "nodes": 295,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 15:10:00",
+    "flows": 3730,
+    "nodes": 354,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 15:15:00",
+    "flows": 6026,
+    "nodes": 541,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 15:20:00",
+    "flows": 5342,
+    "nodes": 529,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 15:25:00",
+    "flows": 3661,
+    "nodes": 361,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 15:30:00",
+    "flows": 3744,
+    "nodes": 358,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 15:35:00",
+    "flows": 1950,
+    "nodes": 201,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 15:40:00",
+    "flows": 2828,
+    "nodes": 237,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 15:45:00",
+    "flows": 3796,
+    "nodes": 322,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 15:50:00",
+    "flows": 4291,
+    "nodes": 388,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 15:55:00",
+    "flows": 5081,
+    "nodes": 384,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 16:00:00",
+    "flows": 5243,
+    "nodes": 449,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 16:05:00",
+    "flows": 4612,
+    "nodes": 378,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 16:10:00",
+    "flows": 3270,
+    "nodes": 290,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 16:15:00",
+    "flows": 5179,
+    "nodes": 376,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 16:20:00",
+    "flows": 4242,
+    "nodes": 379,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 16:25:00",
+    "flows": 4395,
+    "nodes": 387,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 16:30:00",
+    "flows": 8604,
+    "nodes": 685,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 16:35:00",
+    "flows": 4994,
+    "nodes": 403,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 16:40:00",
+    "flows": 6882,
+    "nodes": 502,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 16:45:00",
+    "flows": 8343,
+    "nodes": 651,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 16:50:00",
+    "flows": 6062,
+    "nodes": 546,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 16:55:00",
+    "flows": 3874,
+    "nodes": 429,
+    "flagged": 0
+  },
+  {
+    "scenario": "C",
+    "window": "2017-07-03 17:00:00",
+    "flows": 1978,
+    "nodes": 228,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 08:55:00",
+    "flows": 734,
+    "nodes": 56,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 09:00:00",
+    "flows": 1326,
+    "nodes": 109,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 09:05:00",
+    "flows": 4392,
+    "nodes": 332,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 09:10:00",
+    "flows": 2870,
+    "nodes": 265,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 09:15:00",
+    "flows": 6006,
+    "nodes": 523,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 09:20:00",
+    "flows": 6162,
+    "nodes": 534,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 09:25:00",
+    "flows": 6878,
+    "nodes": 652,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 09:30:00",
+    "flows": 7551,
+    "nodes": 515,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 09:35:00",
+    "flows": 4643,
+    "nodes": 426,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 09:40:00",
+    "flows": 6275,
+    "nodes": 562,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 09:45:00",
+    "flows": 11615,
+    "nodes": 759,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 09:50:00",
+    "flows": 9472,
+    "nodes": 851,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 09:55:00",
+    "flows": 6599,
+    "nodes": 579,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 10:00:00",
+    "flows": 10396,
+    "nodes": 741,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 10:05:00",
+    "flows": 7857,
+    "nodes": 539,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 10:10:00",
+    "flows": 6921,
+    "nodes": 576,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 10:15:00",
+    "flows": 4520,
+    "nodes": 388,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 10:20:00",
+    "flows": 8251,
+    "nodes": 756,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 10:25:00",
+    "flows": 8301,
+    "nodes": 644,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 10:30:00",
+    "flows": 8007,
+    "nodes": 795,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 10:35:00",
+    "flows": 3372,
+    "nodes": 356,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 10:40:00",
+    "flows": 8099,
+    "nodes": 648,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 10:45:00",
+    "flows": 3940,
+    "nodes": 414,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 10:50:00",
+    "flows": 10309,
+    "nodes": 774,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 10:55:00",
+    "flows": 4866,
+    "nodes": 506,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 11:00:00",
+    "flows": 8461,
+    "nodes": 744,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 11:05:00",
+    "flows": 7321,
+    "nodes": 649,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 11:10:00",
+    "flows": 7963,
+    "nodes": 676,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 11:15:00",
+    "flows": 6567,
+    "nodes": 522,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 11:20:00",
+    "flows": 6569,
+    "nodes": 644,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 11:25:00",
+    "flows": 7486,
+    "nodes": 601,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 11:30:00",
+    "flows": 8199,
+    "nodes": 654,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 11:35:00",
+    "flows": 5541,
+    "nodes": 500,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 11:40:00",
+    "flows": 7138,
+    "nodes": 587,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 11:45:00",
+    "flows": 7996,
+    "nodes": 603,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 11:50:00",
+    "flows": 6321,
+    "nodes": 545,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 11:55:00",
+    "flows": 9159,
+    "nodes": 682,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 12:00:00",
+    "flows": 7658,
+    "nodes": 642,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 12:05:00",
+    "flows": 5827,
+    "nodes": 485,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 12:10:00",
+    "flows": 4983,
+    "nodes": 443,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 12:15:00",
+    "flows": 6036,
+    "nodes": 453,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 12:20:00",
+    "flows": 4123,
+    "nodes": 495,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 12:25:00",
+    "flows": 4883,
+    "nodes": 407,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 12:30:00",
+    "flows": 4779,
+    "nodes": 567,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 12:35:00",
+    "flows": 2884,
+    "nodes": 286,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 12:40:00",
+    "flows": 3776,
+    "nodes": 291,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 12:45:00",
+    "flows": 3145,
+    "nodes": 260,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 12:50:00",
+    "flows": 5294,
+    "nodes": 358,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 12:55:00",
+    "flows": 4465,
+    "nodes": 414,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 13:00:00",
+    "flows": 4025,
+    "nodes": 353,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 13:05:00",
+    "flows": 3660,
+    "nodes": 337,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 13:10:00",
+    "flows": 3260,
+    "nodes": 320,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 13:15:00",
+    "flows": 3923,
+    "nodes": 385,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 13:20:00",
+    "flows": 2314,
+    "nodes": 198,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 13:25:00",
+    "flows": 3870,
+    "nodes": 347,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 13:30:00",
+    "flows": 4166,
+    "nodes": 336,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 13:35:00",
+    "flows": 6677,
+    "nodes": 477,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 13:40:00",
+    "flows": 4666,
+    "nodes": 387,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 13:45:00",
+    "flows": 8875,
+    "nodes": 528,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 13:50:00",
+    "flows": 7273,
+    "nodes": 565,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 13:55:00",
+    "flows": 4544,
+    "nodes": 448,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 14:00:00",
+    "flows": 5166,
+    "nodes": 384,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 14:05:00",
+    "flows": 4349,
+    "nodes": 394,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 14:10:00",
+    "flows": 4740,
+    "nodes": 399,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 14:15:00",
+    "flows": 3267,
+    "nodes": 330,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 14:20:00",
+    "flows": 5745,
+    "nodes": 500,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 14:25:00",
+    "flows": 3679,
+    "nodes": 308,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 14:30:00",
+    "flows": 3917,
+    "nodes": 337,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 14:35:00",
+    "flows": 2701,
+    "nodes": 279,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 14:40:00",
+    "flows": 3395,
+    "nodes": 275,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 14:45:00",
+    "flows": 2683,
+    "nodes": 247,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 14:50:00",
+    "flows": 4016,
+    "nodes": 330,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 14:55:00",
+    "flows": 4646,
+    "nodes": 310,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 15:00:00",
+    "flows": 4448,
+    "nodes": 366,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 15:05:00",
+    "flows": 3869,
+    "nodes": 295,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 15:10:00",
+    "flows": 3731,
+    "nodes": 354,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 15:15:00",
+    "flows": 6025,
+    "nodes": 540,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 15:20:00",
+    "flows": 5342,
+    "nodes": 529,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 15:25:00",
+    "flows": 3658,
+    "nodes": 359,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 15:30:00",
+    "flows": 3746,
+    "nodes": 358,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 15:35:00",
+    "flows": 1952,
+    "nodes": 201,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 15:40:00",
+    "flows": 2828,
+    "nodes": 237,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 15:45:00",
+    "flows": 3784,
+    "nodes": 316,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 15:50:00",
+    "flows": 4303,
+    "nodes": 388,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 15:55:00",
+    "flows": 5081,
+    "nodes": 384,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 16:00:00",
+    "flows": 5243,
+    "nodes": 449,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 16:05:00",
+    "flows": 4612,
+    "nodes": 378,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 16:10:00",
+    "flows": 3263,
+    "nodes": 287,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 16:15:00",
+    "flows": 5186,
+    "nodes": 376,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 16:20:00",
+    "flows": 4238,
+    "nodes": 377,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 16:25:00",
+    "flows": 4398,
+    "nodes": 387,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 16:30:00",
+    "flows": 8603,
+    "nodes": 685,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 16:35:00",
+    "flows": 4996,
+    "nodes": 403,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 16:40:00",
+    "flows": 6881,
+    "nodes": 501,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 16:45:00",
+    "flows": 8339,
+    "nodes": 651,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 16:50:00",
+    "flows": 6065,
+    "nodes": 545,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 16:55:00",
+    "flows": 3876,
+    "nodes": 429,
+    "flagged": 0
+  },
+  {
+    "scenario": "D",
+    "window": "2017-07-03 17:00:00",
+    "flows": 1978,
+    "nodes": 228,
+    "flagged": 0
+  }
+]

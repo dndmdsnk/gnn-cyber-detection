@@ -1,0 +1,187 @@
+{
+  "pair_classifications": {
+    "within_original_feature_tolerance": 272906,
+    "remaining_differences": 402,
+    "rounding_consistent_interior": 34451,
+    "rounding_consistent_with_boundary": 258
+  },
+  "by_reference_label": {
+    "BENIGN": {
+      "within_original_feature_tolerance": 264623,
+      "remaining_differences": 402,
+      "rounding_consistent_interior": 31371,
+      "rounding_consistent_with_boundary": 258
+    },
+    "FTP-Patator": {
+      "within_original_feature_tolerance": 5332,
+      "rounding_consistent_interior": 153
+    },
+    "SSH-Patator": {
+      "within_original_feature_tolerance": 2951,
+      "rounding_consistent_interior": 2927
+    }
+  },
+  "feature_classifications": {
+    "Flow IAT Max": {
+      "scientific_rounding_interior": 26735
+    },
+    "Fwd IAT Total": {
+      "scientific_rounding_interior": 28529
+    },
+    "Fwd IAT Max": {
+      "scientific_rounding_interior": 25563
+    },
+    "Init_Win_bytes_forward": {
+      "outside_rounding_interval": 308
+    },
+    "Init_Win_bytes_forward__missing": {
+      "outside_rounding_interval": 308
+    },
+    "Idle Mean": {
+      "scientific_rounding_interior": 21513
+    },
+    "Idle Max": {
+      "scientific_rounding_interior": 25324
+    },
+    "Flow IAT Std": {
+      "scientific_rounding_interior": 9873
+    },
+    "Fwd IAT Mean": {
+      "scientific_rounding_interior": 9032
+    },
+    "Fwd IAT Std": {
+      "scientific_rounding_interior": 3805
+    },
+    "Bwd IAT Total": {
+      "scientific_rounding_interior": 28396
+    },
+    "Bwd IAT Mean": {
+      "scientific_rounding_interior": 8409
+    },
+    "Bwd IAT Std": {
+      "scientific_rounding_interior": 3052
+    },
+    "Bwd IAT Max": {
+      "scientific_rounding_interior": 24148
+    },
+    "Idle Min": {
+      "scientific_rounding_interior": 16109
+    },
+    "Flow IAT Mean": {
+      "scientific_rounding_interior": 7940,
+      "scientific_rounding_boundary": 1
+    },
+    "Flow IAT Min": {
+      "scientific_rounding_interior": 1041
+    },
+    "Fwd IAT Min": {
+      "scientific_rounding_interior": 7503
+    },
+    "Flow Bytes/s": {
+      "scientific_rounding_boundary": 257,
+      "scientific_rounding_interior": 2951
+    },
+    "Active Mean": {
+      "scientific_rounding_interior": 92
+    },
+    "Active Std": {
+      "scientific_rounding_interior": 34
+    },
+    "Active Max": {
+      "scientific_rounding_interior": 404
+    },
+    "Idle Std": {
+      "scientific_rounding_interior": 854
+    },
+    "Fwd Header Length": {
+      "outside_rounding_interval": 94
+    },
+    "Fwd Header Length__missing": {
+      "outside_rounding_interval": 11
+    },
+    "Bwd Header Length": {
+      "outside_rounding_interval": 60
+    },
+    "Bwd Header Length__missing": {
+      "outside_rounding_interval": 5
+    },
+    "min_seg_size_forward": {
+      "outside_rounding_interval": 88
+    },
+    "min_seg_size_forward__missing": {
+      "outside_rounding_interval": 11
+    },
+    "Active Min": {
+      "scientific_rounding_interior": 75
+    },
+    "Bwd IAT Min": {
+      "scientific_rounding_interior": 7173
+    }
+  },
+  "fixture_selection": "First two records per label and remaining feature; duplicates across categories retained. No packets extracted.",
+  "unmatched_core_precision_inventory": {
+    "original | Flow Duration": {
+      "unmatched_rows": 135885
+    },
+    "original | Total Fwd Packets": {
+      "unmatched_rows": 135885
+    },
+    "original | Total Backward Packets": {
+      "unmatched_rows": 135885
+    },
+    "original | Total Length of Fwd Packets": {
+      "unmatched_rows": 135885
+    },
+    "original | Total Length of Bwd Packets": {
+      "unmatched_rows": 135885,
+      "scientific_integer_precision_loss": 38
+    },
+    "export | Flow Duration": {
+      "unmatched_rows": 135884
+    },
+    "export | Total Fwd Packets": {
+      "unmatched_rows": 135884
+    },
+    "export | Total Backward Packets": {
+      "unmatched_rows": 135884
+    },
+    "export | Total Length of Fwd Packets": {
+      "unmatched_rows": 135884
+    },
+    "export | Total Length of Bwd Packets": {
+      "unmatched_rows": 135884,
+      "scientific_integer_precision_loss": 6
+    }
+  },
+  "candidate_statistics": {
+    "unmatched_rows_without_exact_endpoint_packetcount_counterpart": 3,
+    "groups_examined": 10000,
+    "original_unmatched_without_interval_candidate": 10138,
+    "groups_skipped_run_budget": 124407,
+    "unmatched_rows_in_budget_skipped_groups": 251490
+  },
+  "candidate_labels": {},
+  "first_twenty_candidates": [],
+  "max_pair_comparisons_per_group": 250000,
+  "max_groups": 10000,
+  "max_comparisons": 2000000,
+  "comparison_products_reserved": 10599,
+  "candidate_coverage_complete": false,
+  "status": "precision_diagnostic_partial_candidates",
+  "source_database_sha256": "2e09de70126cee03ae7fc0e1c4d599d353740aea9e151c5d55e557dd3e0dab38",
+  "source_report_sha256": "1b4bed710a614b931f2271cf29b3d8439f765123117e33d65d47a2c515e75f3b",
+  "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+  "source_comparison_directory": "D:\\gnn-cyber-detection\\artifacts\\exporter_audit\\v7_full_tuesday_20261130_025550_615280\\comparison_20261130_031329_787806",
+  "limitations": [
+    "Scientific-notation intervals are a rounding hypothesis, not proof of historical serialization. Boundaries include either tie convention.",
+    "Only positive decimal exponents in explicit scientific notation are relaxed. Plain integer fields stay exact.",
+    "Exploratory matching keeps directed endpoints, protocol and packet counts exact. Duration and byte totals use original precision intervals.",
+    "Uniqueness checked against all rows in each assessed group; no greedy pairing, labels/timestamps/row order not used for matching.",
+    "Budget-skipped and large groups are explicitly unassessed. No claim of exhaustive matching when groups are skipped.",
+    "Candidate identity is not validated and candidate pairs do not replace strict benchmark pairs.",
+    "Packet-count precision loss, if present, is reported but not relaxed.",
+    "No packet extraction, timestamp alignment, model inference or preprocessing refit performed."
+  ],
+  "input_modified": false,
+  "full_compatibility_established": false
+}

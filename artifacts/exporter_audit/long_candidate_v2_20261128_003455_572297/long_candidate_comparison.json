@@ -1,0 +1,1924 @@
+{
+  "status": "audit_complete",
+  "profile": "legacy_candidate_v2",
+  "candidate_directory": "D:\\gnn-cyber-detection\\artifacts\\exporter_audit\\legacy_candidate_20261127_211925_626456",
+  "candidate_jar_sha256": "4516682ecabbf6eda87cf486a5003d14e969496acc76d0ffcf07b6bdf1f4f511",
+  "java_version": "openjdk version \"1.8.0_504\"\nOpenJDK Runtime Environment (Temurin)(build 1.8.0_504-b01)\nOpenJDK 64-Bit Server VM (Temurin)(build 25.504-b01, mixed mode)",
+  "fixture_sha256": {
+    "extraction_report.json": "29dee07d824502b26b9ea8a589ad75e69d30f6a1ec74230bc10841aee3999cd7",
+    "original_long_references.json": "ea3c4d26ac17ee0bdf7ddf4d51d217633cd0aff0357d520f3778cd4d978a5b1a",
+    "tcp_60537.pcap": "4608bd40f5259c200a17e521b021a4bb48eec41fdae92824588bf686edb5ed4a",
+    "udp_55421.pcap": "ec694b8fe81ccc489c6e98b0c42e2cdf153b7b613b98141cf4dc05c98630b320",
+    "tcp_39778.pcap": "7c7ecfc6c772c44467d32d8fe73c7b6a81e5f5002105a7722b1c3e6392ae3759"
+  },
+  "records": [
+    {
+      "fixture": "tcp_60537",
+      "original_record": 170343,
+      "candidate_rows": 12,
+      "candidate_csv_sha256": "1e056cd4fca90bde94a6b5fce077b5db81d7db283ab46979dbd439a8dd9a2250",
+      "expected_packet_segment_start_us": 1499095150316511,
+      "expected_packet_segment_end_us": 1499095270316498,
+      "status": "compared_with_mismatches",
+      "numeric_column_checks": 80,
+      "mismatch_count": 7,
+      "checks": [
+        {
+          "field": "Source Port",
+          "original_column_position": 3,
+          "original_string": "60537",
+          "candidate_string": "60537",
+          "matches": true
+        },
+        {
+          "field": "Destination Port",
+          "original_column_position": 5,
+          "original_string": "443",
+          "candidate_string": "443",
+          "matches": true
+        },
+        {
+          "field": "Protocol",
+          "original_column_position": 6,
+          "original_string": "6",
+          "candidate_string": "6",
+          "matches": true
+        },
+        {
+          "field": "Flow Duration",
+          "original_column_position": 8,
+          "original_string": "119999987",
+          "candidate_string": "119999987",
+          "matches": true
+        },
+        {
+          "field": "Total Fwd Packets",
+          "original_column_position": 9,
+          "original_string": "25",
+          "candidate_string": "25",
+          "matches": true
+        },
+        {
+          "field": "Total Backward Packets",
+          "original_column_position": 10,
+          "original_string": "22",
+          "candidate_string": "22",
+          "matches": true
+        },
+        {
+          "field": "Total Length of Fwd Packets",
+          "original_column_position": 11,
+          "original_string": "1876.0",
+          "candidate_string": "1876.0",
+          "matches": true
+        },
+        {
+          "field": "Total Length of Bwd Packets",
+          "original_column_position": 12,
+          "original_string": "1314.0",
+          "candidate_string": "1314.0",
+          "matches": true
+        },
+        {
+          "field": "Fwd Packet Length Max",
+          "original_column_position": 13,
+          "original_string": "869.0",
+          "candidate_string": "869.0",
+          "matches": true
+        },
+        {
+          "field": "Fwd Packet Length Min",
+          "original_column_position": 14,
+          "original_string": "6.0",
+          "candidate_string": "6.0",
+          "matches": true
+        },
+        {
+          "field": "Fwd Packet Length Mean",
+          "original_column_position": 15,
+          "original_string": "75.03999999999999",
+          "candidate_string": "75.03999999999999",
+          "matches": true
+        },
+        {
+          "field": "Fwd Packet Length Std",
+          "original_column_position": 16,
+          "original_string": "238.9538797899433",
+          "candidate_string": "238.9538797899433",
+          "matches": true
+        },
+        {
+          "field": "Bwd Packet Length Max",
+          "original_column_position": 17,
+          "original_string": "597.0",
+          "candidate_string": "597.0",
+          "matches": true
+        },
+        {
+          "field": "Bwd Packet Length Min",
+          "original_column_position": 18,
+          "original_string": "6.0",
+          "candidate_string": "6.0",
+          "matches": true
+        },
+        {
+          "field": "Bwd Packet Length Mean",
+          "original_column_position": 19,
+          "original_string": "59.727272727272734",
+          "candidate_string": "59.727272727272734",
+          "matches": true
+        },
+        {
+          "field": "Bwd Packet Length Std",
+          "original_column_position": 20,
+          "original_string": "173.89876141243568",
+          "candidate_string": "173.89876141243568",
+          "matches": true
+        },
+        {
+          "field": "Flow Bytes/s",
+          "original_column_position": 21,
+          "original_string": "26.583336213194755",
+          "candidate_string": "26.583336213194755",
+          "matches": true
+        },
+        {
+          "field": "Flow Packets/s",
+          "original_column_position": 22,
+          "original_string": "0.3916667090972268",
+          "candidate_string": "0.3916667090972268",
+          "matches": true
+        },
+        {
+          "field": "Flow IAT Mean",
+          "original_column_position": 23,
+          "original_string": "2608695.369565218",
+          "candidate_string": "2608695.369565218",
+          "matches": true
+        },
+        {
+          "field": "Flow IAT Std",
+          "original_column_position": 24,
+          "original_string": "4356966.529327824",
+          "candidate_string": "4356966.529327824",
+          "matches": true
+        },
+        {
+          "field": "Flow IAT Max",
+          "original_column_position": 25,
+          "original_string": "1.0029305E7",
+          "candidate_string": "1.0029305E7",
+          "matches": true
+        },
+        {
+          "field": "Flow IAT Min",
+          "original_column_position": 26,
+          "original_string": "12.0",
+          "candidate_string": "12.0",
+          "matches": true
+        },
+        {
+          "field": "Fwd IAT Total",
+          "original_column_position": 27,
+          "original_string": "1.19999987E8",
+          "candidate_string": "1.19999987E8",
+          "matches": true
+        },
+        {
+          "field": "Fwd IAT Mean",
+          "original_column_position": 28,
+          "original_string": "4999999.458333332",
+          "candidate_string": "4999999.458333332",
+          "matches": true
+        },
+        {
+          "field": "Fwd IAT Std",
+          "original_column_position": 29,
+          "original_string": "4989844.516599934",
+          "candidate_string": "4989844.516599934",
+          "matches": true
+        },
+        {
+          "field": "Fwd IAT Max",
+          "original_column_position": 30,
+          "original_string": "1.0029724E7",
+          "candidate_string": "1.0029724E7",
+          "matches": true
+        },
+        {
+          "field": "Fwd IAT Min",
+          "original_column_position": 31,
+          "original_string": "113346.0",
+          "candidate_string": "113346.0",
+          "matches": true
+        },
+        {
+          "field": "Bwd IAT Total",
+          "original_column_position": 32,
+          "original_string": "1.09884089E8",
+          "candidate_string": "1.09884089E8",
+          "matches": true
+        },
+        {
+          "field": "Bwd IAT Mean",
+          "original_column_position": 33,
+          "original_string": "5232575.666666666",
+          "candidate_string": "5232575.666666666",
+          "matches": true
+        },
+        {
+          "field": "Bwd IAT Std",
+          "original_column_position": 34,
+          "original_string": "5091399.198565001",
+          "candidate_string": "5091399.198565001",
+          "matches": true
+        },
+        {
+          "field": "Bwd IAT Max",
+          "original_column_position": 35,
+          "original_string": "1.0143945E7",
+          "candidate_string": "1.0143945E7",
+          "matches": true
+        },
+        {
+          "field": "Bwd IAT Min",
+          "original_column_position": 36,
+          "original_string": "12278.0",
+          "candidate_string": "12278.0",
+          "matches": true
+        },
+        {
+          "field": "Fwd PSH Flags",
+          "original_column_position": 37,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Bwd PSH Flags",
+          "original_column_position": 38,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Fwd URG Flags",
+          "original_column_position": 39,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Bwd URG Flags",
+          "original_column_position": 40,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original_string": "500",
+          "candidate_string": "500",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original_string": "440",
+          "candidate_string": "440",
+          "matches": true
+        },
+        {
+          "field": "Fwd Packets/s",
+          "original_column_position": 43,
+          "original_string": "0.2083333559027802",
+          "candidate_string": "0.2083333559027802",
+          "matches": true
+        },
+        {
+          "field": "Bwd Packets/s",
+          "original_column_position": 44,
+          "original_string": "0.1833333531944466",
+          "candidate_string": "0.1833333531944466",
+          "matches": true
+        },
+        {
+          "field": "Min Packet Length",
+          "original_column_position": 45,
+          "original_string": "6.0",
+          "candidate_string": "6.0",
+          "matches": true
+        },
+        {
+          "field": "Max Packet Length",
+          "original_column_position": 46,
+          "original_string": "869.0",
+          "candidate_string": "869.0",
+          "matches": true
+        },
+        {
+          "field": "Packet Length Mean",
+          "original_column_position": 47,
+          "original_string": "66.58333333333331",
+          "candidate_string": "66.58333333333331",
+          "matches": true
+        },
+        {
+          "field": "Packet Length Std",
+          "original_column_position": 48,
+          "original_string": "206.89825162340713",
+          "candidate_string": "206.89825162340713",
+          "matches": true
+        },
+        {
+          "field": "Packet Length Variance",
+          "original_column_position": 49,
+          "original_string": "42806.886524822694",
+          "candidate_string": "42806.886524822694",
+          "matches": true
+        },
+        {
+          "field": "FIN Flag Count",
+          "original_column_position": 50,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "SYN Flag Count",
+          "original_column_position": 51,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "RST Flag Count",
+          "original_column_position": 52,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "PSH Flag Count",
+          "original_column_position": 53,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "ACK Flag Count",
+          "original_column_position": 54,
+          "original_string": "1",
+          "candidate_string": "1",
+          "matches": true
+        },
+        {
+          "field": "URG Flag Count",
+          "original_column_position": 55,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "CWE Flag Count",
+          "original_column_position": 56,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "ECE Flag Count",
+          "original_column_position": 57,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Down/Up Ratio",
+          "original_column_position": 58,
+          "original_string": "0.0",
+          "candidate_string": "0.0",
+          "matches": true
+        },
+        {
+          "field": "Average Packet Size",
+          "original_column_position": 59,
+          "original_string": "68.0",
+          "candidate_string": "68.0",
+          "matches": true
+        },
+        {
+          "field": "Avg Fwd Segment Size",
+          "original_column_position": 60,
+          "original_string": "75.04",
+          "candidate_string": "75.04",
+          "matches": true
+        },
+        {
+          "field": "Avg Bwd Segment Size",
+          "original_column_position": 61,
+          "original_string": "59.72727272727273",
+          "candidate_string": "59.72727272727273",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original_string": "500",
+          "candidate_string": "500",
+          "matches": true
+        },
+        {
+          "field": "Fwd Avg Bytes/Bulk",
+          "original_column_position": 63,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Fwd Avg Packets/Bulk",
+          "original_column_position": 64,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Fwd Avg Bulk Rate",
+          "original_column_position": 65,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Bwd Avg Bytes/Bulk",
+          "original_column_position": 66,
+          "original_string": "0",
+          "candidate_string": "24",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Packets/Bulk",
+          "original_column_position": 67,
+          "original_string": "0",
+          "candidate_string": "4",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Bulk Rate",
+          "original_column_position": 68,
+          "original_string": "0",
+          "candidate_string": "167",
+          "matches": false
+        },
+        {
+          "field": "Subflow Fwd Packets",
+          "original_column_position": 69,
+          "original_string": "25",
+          "candidate_string": "1",
+          "matches": false
+        },
+        {
+          "field": "Subflow Fwd Bytes",
+          "original_column_position": 70,
+          "original_string": "1876",
+          "candidate_string": "144",
+          "matches": false
+        },
+        {
+          "field": "Subflow Bwd Packets",
+          "original_column_position": 71,
+          "original_string": "22",
+          "candidate_string": "1",
+          "matches": false
+        },
+        {
+          "field": "Subflow Bwd Bytes",
+          "original_column_position": 72,
+          "original_string": "1314",
+          "candidate_string": "101",
+          "matches": false
+        },
+        {
+          "field": "Init_Win_bytes_forward",
+          "original_column_position": 73,
+          "original_string": "65073",
+          "candidate_string": "65073",
+          "matches": true
+        },
+        {
+          "field": "Init_Win_bytes_backward",
+          "original_column_position": 74,
+          "original_string": "65535",
+          "candidate_string": "65535",
+          "matches": true
+        },
+        {
+          "field": "act_data_pkt_fwd",
+          "original_column_position": 75,
+          "original_string": "24",
+          "candidate_string": "24",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original_string": "20",
+          "candidate_string": "20",
+          "matches": true
+        },
+        {
+          "field": "Active Mean",
+          "original_column_position": 77,
+          "original_string": "143598.0",
+          "candidate_string": "143598.0",
+          "matches": true
+        },
+        {
+          "field": "Active Std",
+          "original_column_position": 78,
+          "original_string": "233.10512649875517",
+          "candidate_string": "233.10512649875517",
+          "matches": true
+        },
+        {
+          "field": "Active Max",
+          "original_column_position": 79,
+          "original_string": "144026.0",
+          "candidate_string": "144026.0",
+          "matches": true
+        },
+        {
+          "field": "Active Min",
+          "original_column_position": 80,
+          "original_string": "143314.0",
+          "candidate_string": "143314.0",
+          "matches": true
+        },
+        {
+          "field": "Idle Mean",
+          "original_column_position": 81,
+          "original_string": "9856400.916666668",
+          "candidate_string": "9856400.916666668",
+          "matches": true
+        },
+        {
+          "field": "Idle Std",
+          "original_column_position": 82,
+          "original_string": "346106.16133741377",
+          "candidate_string": "346106.16133741377",
+          "matches": true
+        },
+        {
+          "field": "Idle Max",
+          "original_column_position": 83,
+          "original_string": "1.0029305E7",
+          "candidate_string": "1.0029305E7",
+          "matches": true
+        },
+        {
+          "field": "Idle Min",
+          "original_column_position": 84,
+          "original_string": "9107055.0",
+          "candidate_string": "9107055.0",
+          "matches": true
+        }
+      ],
+      "mismatches": [
+        {
+          "field": "Bwd Avg Bytes/Bulk",
+          "original_column_position": 66,
+          "original_string": "0",
+          "candidate_string": "24",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Packets/Bulk",
+          "original_column_position": 67,
+          "original_string": "0",
+          "candidate_string": "4",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Bulk Rate",
+          "original_column_position": 68,
+          "original_string": "0",
+          "candidate_string": "167",
+          "matches": false
+        },
+        {
+          "field": "Subflow Fwd Packets",
+          "original_column_position": 69,
+          "original_string": "25",
+          "candidate_string": "1",
+          "matches": false
+        },
+        {
+          "field": "Subflow Fwd Bytes",
+          "original_column_position": 70,
+          "original_string": "1876",
+          "candidate_string": "144",
+          "matches": false
+        },
+        {
+          "field": "Subflow Bwd Packets",
+          "original_column_position": 71,
+          "original_string": "22",
+          "candidate_string": "1",
+          "matches": false
+        },
+        {
+          "field": "Subflow Bwd Bytes",
+          "original_column_position": 72,
+          "original_string": "1314",
+          "candidate_string": "101",
+          "matches": false
+        }
+      ],
+      "alignment_basis": "Exact packet-derived candidate start/end and oriented endpoints; original duration and packet counts are included in comparisons. No global timezone mapping asserted."
+    },
+    {
+      "fixture": "tcp_39778",
+      "original_record": 254659,
+      "candidate_rows": 10,
+      "candidate_csv_sha256": "4975e7cb57f2d2194777c8601e1136bf0f38b786d6abcfed11d378f4e1fe01ca",
+      "expected_packet_segment_start_us": 1499104017830149,
+      "expected_packet_segment_end_us": 1499104137830124,
+      "status": "compared_with_mismatches",
+      "numeric_column_checks": 80,
+      "mismatch_count": 4,
+      "checks": [
+        {
+          "field": "Source Port",
+          "original_column_position": 3,
+          "original_string": "39778",
+          "candidate_string": "39778",
+          "matches": true
+        },
+        {
+          "field": "Destination Port",
+          "original_column_position": 5,
+          "original_string": "443",
+          "candidate_string": "443",
+          "matches": true
+        },
+        {
+          "field": "Protocol",
+          "original_column_position": 6,
+          "original_string": "6",
+          "candidate_string": "6",
+          "matches": true
+        },
+        {
+          "field": "Flow Duration",
+          "original_column_position": 8,
+          "original_string": "119999975",
+          "candidate_string": "119999975",
+          "matches": true
+        },
+        {
+          "field": "Total Fwd Packets",
+          "original_column_position": 9,
+          "original_string": "17",
+          "candidate_string": "17",
+          "matches": true
+        },
+        {
+          "field": "Total Backward Packets",
+          "original_column_position": 10,
+          "original_string": "14",
+          "candidate_string": "14",
+          "matches": true
+        },
+        {
+          "field": "Total Length of Fwd Packets",
+          "original_column_position": 11,
+          "original_string": "1168.0",
+          "candidate_string": "1168.0",
+          "matches": true
+        },
+        {
+          "field": "Total Length of Bwd Packets",
+          "original_column_position": 12,
+          "original_string": "1911.0",
+          "candidate_string": "1911.0",
+          "matches": true
+        },
+        {
+          "field": "Fwd Packet Length Max",
+          "original_column_position": 13,
+          "original_string": "584.0",
+          "candidate_string": "584.0",
+          "matches": true
+        },
+        {
+          "field": "Fwd Packet Length Min",
+          "original_column_position": 14,
+          "original_string": "0.0",
+          "candidate_string": "0.0",
+          "matches": true
+        },
+        {
+          "field": "Fwd Packet Length Mean",
+          "original_column_position": 15,
+          "original_string": "68.70588235294117",
+          "candidate_string": "68.70588235294117",
+          "matches": true
+        },
+        {
+          "field": "Fwd Packet Length Std",
+          "original_column_position": 16,
+          "original_string": "193.94965993328086",
+          "candidate_string": "193.94965993328086",
+          "matches": true
+        },
+        {
+          "field": "Bwd Packet Length Max",
+          "original_column_position": 17,
+          "original_string": "722.0",
+          "candidate_string": "722.0",
+          "matches": true
+        },
+        {
+          "field": "Bwd Packet Length Min",
+          "original_column_position": 18,
+          "original_string": "0.0",
+          "candidate_string": "0.0",
+          "matches": true
+        },
+        {
+          "field": "Bwd Packet Length Mean",
+          "original_column_position": 19,
+          "original_string": "136.5",
+          "candidate_string": "136.5",
+          "matches": true
+        },
+        {
+          "field": "Bwd Packet Length Std",
+          "original_column_position": 20,
+          "original_string": "261.62002687397325",
+          "candidate_string": "261.62002687397325",
+          "matches": true
+        },
+        {
+          "field": "Flow Bytes/s",
+          "original_column_position": 21,
+          "original_string": "25.658338678820556",
+          "candidate_string": "25.658338678820556",
+          "matches": true
+        },
+        {
+          "field": "Flow Packets/s",
+          "original_column_position": 22,
+          "original_string": "0.258333387152789",
+          "candidate_string": "0.258333387152789",
+          "matches": true
+        },
+        {
+          "field": "Flow IAT Mean",
+          "original_column_position": 23,
+          "original_string": "3999999.166666667",
+          "candidate_string": "3999999.166666667",
+          "matches": true
+        },
+        {
+          "field": "Flow IAT Std",
+          "original_column_position": 24,
+          "original_string": "4963819.981924455",
+          "candidate_string": "4963819.981924455",
+          "matches": true
+        },
+        {
+          "field": "Flow IAT Max",
+          "original_column_position": 25,
+          "original_string": "1.0027261E7",
+          "candidate_string": "1.0027261E7",
+          "matches": true
+        },
+        {
+          "field": "Flow IAT Min",
+          "original_column_position": 26,
+          "original_string": "3.0",
+          "candidate_string": "3.0",
+          "matches": true
+        },
+        {
+          "field": "Fwd IAT Total",
+          "original_column_position": 27,
+          "original_string": "1.19999975E8",
+          "candidate_string": "1.19999975E8",
+          "matches": true
+        },
+        {
+          "field": "Fwd IAT Mean",
+          "original_column_position": 28,
+          "original_string": "7499998.4375",
+          "candidate_string": "7499998.4375",
+          "matches": true
+        },
+        {
+          "field": "Fwd IAT Std",
+          "original_column_position": 29,
+          "original_string": "4465906.9440557305",
+          "candidate_string": "4465906.9440557305",
+          "matches": true
+        },
+        {
+          "field": "Fwd IAT Max",
+          "original_column_position": 30,
+          "original_string": "1.0048015E7",
+          "candidate_string": "1.0048015E7",
+          "matches": true
+        },
+        {
+          "field": "Fwd IAT Min",
+          "original_column_position": 31,
+          "original_string": "3.0",
+          "candidate_string": "3.0",
+          "matches": true
+        },
+        {
+          "field": "Bwd IAT Total",
+          "original_column_position": 32,
+          "original_string": "1.09951987E8",
+          "candidate_string": "1.09951987E8",
+          "matches": true
+        },
+        {
+          "field": "Bwd IAT Mean",
+          "original_column_position": 33,
+          "original_string": "8457845.153846156",
+          "candidate_string": "8457845.153846156",
+          "matches": true
+        },
+        {
+          "field": "Bwd IAT Std",
+          "original_column_position": 34,
+          "original_string": "3755195.221644982",
+          "candidate_string": "3755195.221644982",
+          "matches": true
+        },
+        {
+          "field": "Bwd IAT Max",
+          "original_column_position": 35,
+          "original_string": "1.0050441E7",
+          "candidate_string": "1.0050441E7",
+          "matches": true
+        },
+        {
+          "field": "Bwd IAT Min",
+          "original_column_position": 36,
+          "original_string": "3.0",
+          "candidate_string": "3.0",
+          "matches": true
+        },
+        {
+          "field": "Fwd PSH Flags",
+          "original_column_position": 37,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Bwd PSH Flags",
+          "original_column_position": 38,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Fwd URG Flags",
+          "original_column_position": 39,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Bwd URG Flags",
+          "original_column_position": 40,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original_string": "544",
+          "candidate_string": "544",
+          "matches": true
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original_string": "448",
+          "candidate_string": "448",
+          "matches": true
+        },
+        {
+          "field": "Fwd Packets/s",
+          "original_column_position": 43,
+          "original_string": "0.14166669618056169",
+          "candidate_string": "0.14166669618056169",
+          "matches": true
+        },
+        {
+          "field": "Bwd Packets/s",
+          "original_column_position": 44,
+          "original_string": "0.11666669097222727",
+          "candidate_string": "0.11666669097222727",
+          "matches": true
+        },
+        {
+          "field": "Min Packet Length",
+          "original_column_position": 45,
+          "original_string": "0.0",
+          "candidate_string": "0.0",
+          "matches": true
+        },
+        {
+          "field": "Max Packet Length",
+          "original_column_position": 46,
+          "original_string": "722.0",
+          "candidate_string": "722.0",
+          "matches": true
+        },
+        {
+          "field": "Packet Length Mean",
+          "original_column_position": 47,
+          "original_string": "96.21875",
+          "candidate_string": "96.21875",
+          "matches": true
+        },
+        {
+          "field": "Packet Length Std",
+          "original_column_position": 48,
+          "original_string": "222.63027855037905",
+          "candidate_string": "222.63027855037905",
+          "matches": true
+        },
+        {
+          "field": "Packet Length Variance",
+          "original_column_position": 49,
+          "original_string": "49564.24092741936",
+          "candidate_string": "49564.24092741936",
+          "matches": true
+        },
+        {
+          "field": "FIN Flag Count",
+          "original_column_position": 50,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "SYN Flag Count",
+          "original_column_position": 51,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "RST Flag Count",
+          "original_column_position": 52,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "PSH Flag Count",
+          "original_column_position": 53,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "ACK Flag Count",
+          "original_column_position": 54,
+          "original_string": "1",
+          "candidate_string": "1",
+          "matches": true
+        },
+        {
+          "field": "URG Flag Count",
+          "original_column_position": 55,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "CWE Flag Count",
+          "original_column_position": 56,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "ECE Flag Count",
+          "original_column_position": 57,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Down/Up Ratio",
+          "original_column_position": 58,
+          "original_string": "0.0",
+          "candidate_string": "0.0",
+          "matches": true
+        },
+        {
+          "field": "Average Packet Size",
+          "original_column_position": 59,
+          "original_string": "99.3225806451613",
+          "candidate_string": "99.3225806451613",
+          "matches": true
+        },
+        {
+          "field": "Avg Fwd Segment Size",
+          "original_column_position": 60,
+          "original_string": "68.70588235294117",
+          "candidate_string": "68.70588235294117",
+          "matches": true
+        },
+        {
+          "field": "Avg Bwd Segment Size",
+          "original_column_position": 61,
+          "original_string": "136.5",
+          "candidate_string": "136.5",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original_string": "544",
+          "candidate_string": "544",
+          "matches": true
+        },
+        {
+          "field": "Fwd Avg Bytes/Bulk",
+          "original_column_position": 63,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Fwd Avg Packets/Bulk",
+          "original_column_position": 64,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Fwd Avg Bulk Rate",
+          "original_column_position": 65,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Bwd Avg Bytes/Bulk",
+          "original_column_position": 66,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Bwd Avg Packets/Bulk",
+          "original_column_position": 67,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Bwd Avg Bulk Rate",
+          "original_column_position": 68,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Subflow Fwd Packets",
+          "original_column_position": 69,
+          "original_string": "17",
+          "candidate_string": "1",
+          "matches": false
+        },
+        {
+          "field": "Subflow Fwd Bytes",
+          "original_column_position": 70,
+          "original_string": "1168",
+          "candidate_string": "89",
+          "matches": false
+        },
+        {
+          "field": "Subflow Bwd Packets",
+          "original_column_position": 71,
+          "original_string": "14",
+          "candidate_string": "1",
+          "matches": false
+        },
+        {
+          "field": "Subflow Bwd Bytes",
+          "original_column_position": 72,
+          "original_string": "1911",
+          "candidate_string": "147",
+          "matches": false
+        },
+        {
+          "field": "Init_Win_bytes_forward",
+          "original_column_position": 73,
+          "original_string": "716",
+          "candidate_string": "716",
+          "matches": true
+        },
+        {
+          "field": "Init_Win_bytes_backward",
+          "original_column_position": 74,
+          "original_string": "305",
+          "candidate_string": "305",
+          "matches": true
+        },
+        {
+          "field": "act_data_pkt_fwd",
+          "original_column_position": 75,
+          "original_string": "2",
+          "candidate_string": "2",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original_string": "32",
+          "candidate_string": "32",
+          "matches": true
+        },
+        {
+          "field": "Active Mean",
+          "original_column_position": 77,
+          "original_string": "23356.25",
+          "candidate_string": "23356.25",
+          "matches": true
+        },
+        {
+          "field": "Active Std",
+          "original_column_position": 78,
+          "original_string": "470.99104894022986",
+          "candidate_string": "470.99104894022986",
+          "matches": true
+        },
+        {
+          "field": "Active Max",
+          "original_column_position": 79,
+          "original_string": "24334.0",
+          "candidate_string": "24334.0",
+          "matches": true
+        },
+        {
+          "field": "Active Min",
+          "original_column_position": 80,
+          "original_string": "23041.0",
+          "candidate_string": "23041.0",
+          "matches": true
+        },
+        {
+          "field": "Idle Mean",
+          "original_column_position": 81,
+          "original_string": "9976641.666666666",
+          "candidate_string": "9976641.666666666",
+          "matches": true
+        },
+        {
+          "field": "Idle Std",
+          "original_column_position": 82,
+          "original_string": "112195.45218244923",
+          "candidate_string": "112195.45218244923",
+          "matches": true
+        },
+        {
+          "field": "Idle Max",
+          "original_column_position": 83,
+          "original_string": "1.0027261E7",
+          "candidate_string": "1.0027261E7",
+          "matches": true
+        },
+        {
+          "field": "Idle Min",
+          "original_column_position": 84,
+          "original_string": "9733266.0",
+          "candidate_string": "9733266.0",
+          "matches": true
+        }
+      ],
+      "mismatches": [
+        {
+          "field": "Subflow Fwd Packets",
+          "original_column_position": 69,
+          "original_string": "17",
+          "candidate_string": "1",
+          "matches": false
+        },
+        {
+          "field": "Subflow Fwd Bytes",
+          "original_column_position": 70,
+          "original_string": "1168",
+          "candidate_string": "89",
+          "matches": false
+        },
+        {
+          "field": "Subflow Bwd Packets",
+          "original_column_position": 71,
+          "original_string": "14",
+          "candidate_string": "1",
+          "matches": false
+        },
+        {
+          "field": "Subflow Bwd Bytes",
+          "original_column_position": 72,
+          "original_string": "1911",
+          "candidate_string": "147",
+          "matches": false
+        }
+      ],
+      "alignment_basis": "Exact packet-derived candidate start/end and oriented endpoints; original duration and packet counts are included in comparisons. No global timezone mapping asserted."
+    },
+    {
+      "fixture": "udp_55421",
+      "original_record": 327607,
+      "candidate_rows": 3,
+      "candidate_csv_sha256": "61dea73b2df84928e2669f91039a14c67d4ecaf3fe6e91c22b64dda7cce3f305",
+      "expected_packet_segment_start_us": 1499111214081570,
+      "expected_packet_segment_end_us": 1499111334081535,
+      "status": "compared_with_mismatches",
+      "numeric_column_checks": 80,
+      "mismatch_count": 13,
+      "checks": [
+        {
+          "field": "Source Port",
+          "original_column_position": 3,
+          "original_string": "55421",
+          "candidate_string": "55421",
+          "matches": true
+        },
+        {
+          "field": "Destination Port",
+          "original_column_position": 5,
+          "original_string": "53",
+          "candidate_string": "53",
+          "matches": true
+        },
+        {
+          "field": "Protocol",
+          "original_column_position": 6,
+          "original_string": "17",
+          "candidate_string": "17",
+          "matches": true
+        },
+        {
+          "field": "Flow Duration",
+          "original_column_position": 8,
+          "original_string": "119999965",
+          "candidate_string": "119999965",
+          "matches": true
+        },
+        {
+          "field": "Total Fwd Packets",
+          "original_column_position": 9,
+          "original_string": "4",
+          "candidate_string": "4",
+          "matches": true
+        },
+        {
+          "field": "Total Backward Packets",
+          "original_column_position": 10,
+          "original_string": "2",
+          "candidate_string": "2",
+          "matches": true
+        },
+        {
+          "field": "Total Length of Fwd Packets",
+          "original_column_position": 11,
+          "original_string": "208.0",
+          "candidate_string": "208.0",
+          "matches": true
+        },
+        {
+          "field": "Total Length of Bwd Packets",
+          "original_column_position": 12,
+          "original_string": "180.0",
+          "candidate_string": "180.0",
+          "matches": true
+        },
+        {
+          "field": "Fwd Packet Length Max",
+          "original_column_position": 13,
+          "original_string": "74.0",
+          "candidate_string": "74.0",
+          "matches": true
+        },
+        {
+          "field": "Fwd Packet Length Min",
+          "original_column_position": 14,
+          "original_string": "30.0",
+          "candidate_string": "30.0",
+          "matches": true
+        },
+        {
+          "field": "Fwd Packet Length Mean",
+          "original_column_position": 15,
+          "original_string": "52.0",
+          "candidate_string": "52.0",
+          "matches": true
+        },
+        {
+          "field": "Fwd Packet Length Std",
+          "original_column_position": 16,
+          "original_string": "25.403411844343534",
+          "candidate_string": "25.403411844343534",
+          "matches": true
+        },
+        {
+          "field": "Bwd Packet Length Max",
+          "original_column_position": 17,
+          "original_string": "90.0",
+          "candidate_string": "90.0",
+          "matches": true
+        },
+        {
+          "field": "Bwd Packet Length Min",
+          "original_column_position": 18,
+          "original_string": "90.0",
+          "candidate_string": "90.0",
+          "matches": true
+        },
+        {
+          "field": "Bwd Packet Length Mean",
+          "original_column_position": 19,
+          "original_string": "90.0",
+          "candidate_string": "90.0",
+          "matches": true
+        },
+        {
+          "field": "Bwd Packet Length Std",
+          "original_column_position": 20,
+          "original_string": "0.0",
+          "candidate_string": "0.0",
+          "matches": true
+        },
+        {
+          "field": "Flow Bytes/s",
+          "original_column_position": 21,
+          "original_string": "3.2333342763891637",
+          "candidate_string": "3.2333342763891637",
+          "matches": true
+        },
+        {
+          "field": "Flow Packets/s",
+          "original_column_position": 22,
+          "original_string": "0.05000001458333759",
+          "candidate_string": "0.05000001458333759",
+          "matches": true
+        },
+        {
+          "field": "Flow IAT Mean",
+          "original_column_position": 23,
+          "original_string": "2.3999993E7",
+          "candidate_string": "2.3999993E7",
+          "matches": true
+        },
+        {
+          "field": "Flow IAT Std",
+          "original_column_position": 24,
+          "original_string": "5.3665487233612925E7",
+          "candidate_string": "5.3665487233612925E7",
+          "matches": true
+        },
+        {
+          "field": "Flow IAT Max",
+          "original_column_position": 25,
+          "original_string": "1.19999735E8",
+          "candidate_string": "1.19999735E8",
+          "matches": true
+        },
+        {
+          "field": "Flow IAT Min",
+          "original_column_position": 26,
+          "original_string": "48.0",
+          "candidate_string": "48.0",
+          "matches": true
+        },
+        {
+          "field": "Fwd IAT Total",
+          "original_column_position": 27,
+          "original_string": "1.19999965E8",
+          "candidate_string": "1.19999965E8",
+          "matches": true
+        },
+        {
+          "field": "Fwd IAT Mean",
+          "original_column_position": 28,
+          "original_string": "3.999998833333333E7",
+          "candidate_string": "3.999998833333333E7",
+          "matches": true
+        },
+        {
+          "field": "Fwd IAT Std",
+          "original_column_position": 29,
+          "original_string": "6.928192895705691E7",
+          "candidate_string": "6.928192895705691E7",
+          "matches": true
+        },
+        {
+          "field": "Fwd IAT Max",
+          "original_column_position": 30,
+          "original_string": "1.19999869E8",
+          "candidate_string": "1.19999869E8",
+          "matches": true
+        },
+        {
+          "field": "Fwd IAT Min",
+          "original_column_position": 31,
+          "original_string": "48.0",
+          "candidate_string": "48.0",
+          "matches": true
+        },
+        {
+          "field": "Bwd IAT Total",
+          "original_column_position": 32,
+          "original_string": "48.0",
+          "candidate_string": "48.0",
+          "matches": true
+        },
+        {
+          "field": "Bwd IAT Mean",
+          "original_column_position": 33,
+          "original_string": "48.0",
+          "candidate_string": "48.0",
+          "matches": true
+        },
+        {
+          "field": "Bwd IAT Std",
+          "original_column_position": 34,
+          "original_string": "0.0",
+          "candidate_string": "0.0",
+          "matches": true
+        },
+        {
+          "field": "Bwd IAT Max",
+          "original_column_position": 35,
+          "original_string": "48.0",
+          "candidate_string": "48.0",
+          "matches": true
+        },
+        {
+          "field": "Bwd IAT Min",
+          "original_column_position": 36,
+          "original_string": "48.0",
+          "candidate_string": "48.0",
+          "matches": true
+        },
+        {
+          "field": "Fwd PSH Flags",
+          "original_column_position": 37,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Bwd PSH Flags",
+          "original_column_position": 38,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Fwd URG Flags",
+          "original_column_position": 39,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Bwd URG Flags",
+          "original_column_position": 40,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original_string": "104",
+          "candidate_string": "32",
+          "matches": false
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original_string": "64",
+          "candidate_string": "16",
+          "matches": false
+        },
+        {
+          "field": "Fwd Packets/s",
+          "original_column_position": 43,
+          "original_string": "0.03333334305555839",
+          "candidate_string": "0.03333334305555839",
+          "matches": true
+        },
+        {
+          "field": "Bwd Packets/s",
+          "original_column_position": 44,
+          "original_string": "0.016666671527779196",
+          "candidate_string": "0.016666671527779196",
+          "matches": true
+        },
+        {
+          "field": "Min Packet Length",
+          "original_column_position": 45,
+          "original_string": "30.0",
+          "candidate_string": "30.0",
+          "matches": true
+        },
+        {
+          "field": "Max Packet Length",
+          "original_column_position": 46,
+          "original_string": "90.0",
+          "candidate_string": "90.0",
+          "matches": true
+        },
+        {
+          "field": "Packet Length Mean",
+          "original_column_position": 47,
+          "original_string": "66.0",
+          "candidate_string": "66.0",
+          "matches": true
+        },
+        {
+          "field": "Packet Length Std",
+          "original_column_position": 48,
+          "original_string": "25.612496949731394",
+          "candidate_string": "25.612496949731394",
+          "matches": true
+        },
+        {
+          "field": "Packet Length Variance",
+          "original_column_position": 49,
+          "original_string": "656.0",
+          "candidate_string": "656.0",
+          "matches": true
+        },
+        {
+          "field": "FIN Flag Count",
+          "original_column_position": 50,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "SYN Flag Count",
+          "original_column_position": 51,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "RST Flag Count",
+          "original_column_position": 52,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "PSH Flag Count",
+          "original_column_position": 53,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "ACK Flag Count",
+          "original_column_position": 54,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "URG Flag Count",
+          "original_column_position": 55,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "CWE Flag Count",
+          "original_column_position": 56,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "ECE Flag Count",
+          "original_column_position": 57,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Down/Up Ratio",
+          "original_column_position": 58,
+          "original_string": "0.0",
+          "candidate_string": "0.0",
+          "matches": true
+        },
+        {
+          "field": "Average Packet Size",
+          "original_column_position": 59,
+          "original_string": "77.0",
+          "candidate_string": "77.0",
+          "matches": true
+        },
+        {
+          "field": "Avg Fwd Segment Size",
+          "original_column_position": 60,
+          "original_string": "52.0",
+          "candidate_string": "52.0",
+          "matches": true
+        },
+        {
+          "field": "Avg Bwd Segment Size",
+          "original_column_position": 61,
+          "original_string": "90.0",
+          "candidate_string": "90.0",
+          "matches": true
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original_string": "104",
+          "candidate_string": "32",
+          "matches": false
+        },
+        {
+          "field": "Fwd Avg Bytes/Bulk",
+          "original_column_position": 63,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Fwd Avg Packets/Bulk",
+          "original_column_position": 64,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Fwd Avg Bulk Rate",
+          "original_column_position": 65,
+          "original_string": "0",
+          "candidate_string": "0",
+          "matches": true
+        },
+        {
+          "field": "Bwd Avg Bytes/Bulk",
+          "original_column_position": 66,
+          "original_string": "0",
+          "candidate_string": "328",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Packets/Bulk",
+          "original_column_position": 67,
+          "original_string": "0",
+          "candidate_string": "4",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Bulk Rate",
+          "original_column_position": 68,
+          "original_string": "0",
+          "candidate_string": "1802197",
+          "matches": false
+        },
+        {
+          "field": "Subflow Fwd Packets",
+          "original_column_position": 69,
+          "original_string": "4",
+          "candidate_string": "2",
+          "matches": false
+        },
+        {
+          "field": "Subflow Fwd Bytes",
+          "original_column_position": 70,
+          "original_string": "208",
+          "candidate_string": "104",
+          "matches": false
+        },
+        {
+          "field": "Subflow Bwd Packets",
+          "original_column_position": 71,
+          "original_string": "2",
+          "candidate_string": "1",
+          "matches": false
+        },
+        {
+          "field": "Subflow Bwd Bytes",
+          "original_column_position": 72,
+          "original_string": "180",
+          "candidate_string": "90",
+          "matches": false
+        },
+        {
+          "field": "Init_Win_bytes_forward",
+          "original_column_position": 73,
+          "original_string": "-1",
+          "candidate_string": "0",
+          "matches": false
+        },
+        {
+          "field": "Init_Win_bytes_backward",
+          "original_column_position": 74,
+          "original_string": "-1",
+          "candidate_string": "0",
+          "matches": false
+        },
+        {
+          "field": "act_data_pkt_fwd",
+          "original_column_position": 75,
+          "original_string": "3",
+          "candidate_string": "3",
+          "matches": true
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original_string": "20",
+          "candidate_string": "8",
+          "matches": false
+        },
+        {
+          "field": "Active Mean",
+          "original_column_position": 77,
+          "original_string": "182.0",
+          "candidate_string": "182.0",
+          "matches": true
+        },
+        {
+          "field": "Active Std",
+          "original_column_position": 78,
+          "original_string": "0.0",
+          "candidate_string": "0.0",
+          "matches": true
+        },
+        {
+          "field": "Active Max",
+          "original_column_position": 79,
+          "original_string": "182.0",
+          "candidate_string": "182.0",
+          "matches": true
+        },
+        {
+          "field": "Active Min",
+          "original_column_position": 80,
+          "original_string": "182.0",
+          "candidate_string": "182.0",
+          "matches": true
+        },
+        {
+          "field": "Idle Mean",
+          "original_column_position": 81,
+          "original_string": "1.19999735E8",
+          "candidate_string": "1.19999735E8",
+          "matches": true
+        },
+        {
+          "field": "Idle Std",
+          "original_column_position": 82,
+          "original_string": "0.0",
+          "candidate_string": "0.0",
+          "matches": true
+        },
+        {
+          "field": "Idle Max",
+          "original_column_position": 83,
+          "original_string": "1.19999735E8",
+          "candidate_string": "1.19999735E8",
+          "matches": true
+        },
+        {
+          "field": "Idle Min",
+          "original_column_position": 84,
+          "original_string": "1.19999735E8",
+          "candidate_string": "1.19999735E8",
+          "matches": true
+        }
+      ],
+      "mismatches": [
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 41,
+          "original_string": "104",
+          "candidate_string": "32",
+          "matches": false
+        },
+        {
+          "field": "Bwd Header Length",
+          "original_column_position": 42,
+          "original_string": "64",
+          "candidate_string": "16",
+          "matches": false
+        },
+        {
+          "field": "Fwd Header Length",
+          "original_column_position": 62,
+          "original_string": "104",
+          "candidate_string": "32",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Bytes/Bulk",
+          "original_column_position": 66,
+          "original_string": "0",
+          "candidate_string": "328",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Packets/Bulk",
+          "original_column_position": 67,
+          "original_string": "0",
+          "candidate_string": "4",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Bulk Rate",
+          "original_column_position": 68,
+          "original_string": "0",
+          "candidate_string": "1802197",
+          "matches": false
+        },
+        {
+          "field": "Subflow Fwd Packets",
+          "original_column_position": 69,
+          "original_string": "4",
+          "candidate_string": "2",
+          "matches": false
+        },
+        {
+          "field": "Subflow Fwd Bytes",
+          "original_column_position": 70,
+          "original_string": "208",
+          "candidate_string": "104",
+          "matches": false
+        },
+        {
+          "field": "Subflow Bwd Packets",
+          "original_column_position": 71,
+          "original_string": "2",
+          "candidate_string": "1",
+          "matches": false
+        },
+        {
+          "field": "Subflow Bwd Bytes",
+          "original_column_position": 72,
+          "original_string": "180",
+          "candidate_string": "90",
+          "matches": false
+        },
+        {
+          "field": "Init_Win_bytes_forward",
+          "original_column_position": 73,
+          "original_string": "-1",
+          "candidate_string": "0",
+          "matches": false
+        },
+        {
+          "field": "Init_Win_bytes_backward",
+          "original_column_position": 74,
+          "original_string": "-1",
+          "candidate_string": "0",
+          "matches": false
+        },
+        {
+          "field": "min_seg_size_forward",
+          "original_column_position": 76,
+          "original_string": "20",
+          "candidate_string": "8",
+          "matches": false
+        }
+      ],
+      "alignment_basis": "Exact packet-derived candidate start/end and oriented endpoints; original duration and packet counts are included in comparisons. No global timezone mapping asserted."
+    }
+  ],
+  "comparison_rtol": 1e-08,
+  "comparison_atol": 1e-08,
+  "excluded_fields": [
+    "Flow ID",
+    "Timestamp",
+    "Label"
+  ],
+  "original_capture_timestamps_shifted": false,
+  "exporter_rebuilt": false,
+  "model_inference_performed": false,
+  "full_compatibility_approved": false,
+  "scope": "Three selected original records; other exported segments are retained in CSVs but lack original reference comparisons here."
+}

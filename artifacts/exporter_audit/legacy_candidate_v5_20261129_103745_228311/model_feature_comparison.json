@@ -1,0 +1,43 @@
+{
+  "status": "comparison_complete",
+  "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+  "records": [
+    {
+      "original_record": 9,
+      "fixture": "endpoint_1031",
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 426718,
+      "fixture": "endpoint_1031",
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 170343,
+      "fixture": "tcp_60537",
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "original_record": 254659,
+      "fixture": "tcp_39778",
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0
+    }
+  ],
+  "rtol": 1e-06,
+  "atol": 1e-06,
+  "preprocessing_refitted": false,
+  "model_inference_performed": false,
+  "scope": "Four TCP development flows only; edge features only, no node aggregation or graph completeness validation."
+}

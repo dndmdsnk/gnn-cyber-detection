@@ -1,0 +1,15 @@
+{
+  "profile": "legacy_candidate_v4",
+  "java_target8_compilation": "passed locally",
+  "windows_native_execution": "pending",
+  "udp_training_rows_supporting_minus_one_sentinel": 626913,
+  "tcp_reference_flows_with_75_equal_model_features": 4,
+  "udp_reference_remaining_model_feature_differences": [
+    "Fwd Header Length",
+    "Bwd Header Length",
+    "min_seg_size_forward"
+  ],
+  "unrelated_output_fields_unchanged_from_v3": true,
+  "standalone_transform_matches_project_transform_on_long_references": true,
+  "full_compatibility_established": false
+}

@@ -1,0 +1,10 @@
+{
+  "threshold": 0.861933171749115,
+  "comparison": "attack_score >= threshold",
+  "selected_on": "validation",
+  "criterion": "maximum binary F1",
+  "checkpoint_epoch": 4,
+  "checkpoint_sha256": "7b89605ee514ed1911c6dcd42df7e2340a3e3c167253e839bf817b4d3692cecd",
+  "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+  "graph_manifest_sha256": "7c63e5b8852d7e47685c71ef816cd05207922d0950042753632f039583944748"
+}

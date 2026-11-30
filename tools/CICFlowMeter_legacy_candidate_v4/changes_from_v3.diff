@@ -1,0 +1,49 @@
+--- v3/BasicFlow.java
++++ v4/BasicFlow.java
+@@ -700,8 +700,8 @@
+ 		dump+=getSflow_bpackets()+",";
+ 		dump+=getSflow_bbytes()+",";
+ 
+-		dump+=this.Init_Win_bytes_forward+",";
+-		dump+=this.Init_Win_bytes_backward+",";
++		dump+=this.getInit_Win_bytes_forward()+",";
++		dump+=this.getInit_Win_bytes_backward()+",";
+ 		dump+=this.Act_data_pkt_forward+",";
+ 		dump+=this.min_seg_size_forward+",";
+ 
+@@ -1040,11 +1040,13 @@
+ 	}
+ 	
+ 	public int getInit_Win_bytes_forward() {
+-		return Init_Win_bytes_forward;
++		// UDP has no TCP receive window; preserve the training missing sentinel.
++		return this.protocol == 17 ? -1 : Init_Win_bytes_forward;
+ 	}
+ 	
+ 	public int getInit_Win_bytes_backward() {
+-		return Init_Win_bytes_backward;
++		// UDP has no TCP receive window; preserve the training missing sentinel.
++		return this.protocol == 17 ? -1 : Init_Win_bytes_backward;
+ 	}
+ 	
+ 	public long getAct_data_pkt_forward() {
+@@ -1239,8 +1241,8 @@
+ 		dump.append(getSflow_bpackets()).append(separator);							//71
+ 		dump.append(getSflow_bbytes()).append(separator);							//72
+ 			
+-    	dump.append(Init_Win_bytes_forward).append(separator);						//73
+-    	dump.append(Init_Win_bytes_backward).append(separator);						//74
++    	dump.append(getInit_Win_bytes_forward()).append(separator);						//73
++    	dump.append(getInit_Win_bytes_backward()).append(separator);						//74
+     	dump.append(Act_data_pkt_forward).append(separator);						//75
+     	dump.append(min_seg_size_forward).append(separator);						//76
+     	
+@@ -1274,7 +1276,7 @@
+         dump.append(separator).append(exportFirstPacketFlags.toCsv());
+         dump.append(separator).append(flowStartTime);
+         dump.append(separator).append(flowLastSeen);
+-        dump.append(separator).append("legacy_candidate_v3");
++        dump.append(separator).append("legacy_candidate_v4");
+ 
+     	
+     	return dump.toString();

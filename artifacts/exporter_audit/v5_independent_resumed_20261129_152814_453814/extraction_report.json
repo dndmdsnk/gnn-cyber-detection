@@ -1,0 +1,19 @@
+{
+  "status": "extraction_complete",
+  "source_sha256": "e17f020123d1d1996ae388abf6dbf412cf05c0bb1bc70dc1c5bc9855b4dbc1f0",
+  "fixture_sha256": "93c91e72859808a1be3b9b44cae4891e22b614efbcb5db2d67f2fe99aabc3713",
+  "counts": {
+    "scanned_packets": 11709971,
+    "ipv4_tcp": 10718469,
+    "non_ipv4": 83479,
+    "other_ipv4_protocol": 724,
+    "ipv4_udp": 906779,
+    "reviewed_unrelated_fragment_packets": 520,
+    "additional_context_tcp_packets": 1027,
+    "selected_udp_packets": 1190,
+    "selected_tcp_packets": 870
+  },
+  "packet_bytes_modified": false,
+  "packet_order_preserved": true,
+  "scope": "All packets for 48 selected TCP/UDP endpoint pairs, plus preceding IPv4 TCP context for selected UDP packets. Not a complete graph window."
+}

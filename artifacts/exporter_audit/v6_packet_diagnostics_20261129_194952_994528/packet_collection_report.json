@@ -1,0 +1,199 @@
+{
+  "status": "packet_evidence_collected",
+  "source_sha256": "e17f020123d1d1996ae388abf6dbf412cf05c0bb1bc70dc1c5bc9855b4dbc1f0",
+  "source_packets": 11709971,
+  "selected_packets": 11406,
+  "selection_plan": [
+    {
+      "export_record": 74,
+      "reason": "proto0_forward",
+      "ip_pair": [
+        "8.0.6.4",
+        "8.6.0.1"
+      ],
+      "start_us": 1499082993157427,
+      "end_us": 1499083114876575,
+      "selection_id": 0,
+      "direct_packets": 1628
+    },
+    {
+      "export_record": 128,
+      "reason": "UDP header mismatch; original minimum=0",
+      "ip_pair": [
+        "192.168.10.12",
+        "224.0.0.251"
+      ],
+      "start_us": 1499083040057686,
+      "end_us": 1499083156034608,
+      "selection_id": 1,
+      "direct_packets": 267
+    },
+    {
+      "export_record": 134,
+      "reason": "UDP header mismatch; original minimum=8",
+      "ip_pair": [
+        "152.2.133.52",
+        "192.168.10.12"
+      ],
+      "start_us": 1499083050568196,
+      "end_us": 1499083119605392,
+      "selection_id": 2,
+      "direct_packets": 16
+    },
+    {
+      "export_record": 148,
+      "reason": "UDP header mismatch; original minimum=-83885313",
+      "ip_pair": [
+        "192.168.10.50",
+        "224.0.0.251"
+      ],
+      "start_us": 1499083067676618,
+      "end_us": 1499083133186026,
+      "selection_id": 3,
+      "direct_packets": 291
+    },
+    {
+      "export_record": 159,
+      "reason": "UDP header mismatch; original minimum=20",
+      "ip_pair": [
+        "192.168.10.17",
+        "67.162.205.205"
+      ],
+      "start_us": 1499083066332560,
+      "end_us": 1499083083412158,
+      "selection_id": 4,
+      "direct_packets": 14
+    },
+    {
+      "export_record": 188,
+      "reason": "UDP header mismatch; original minimum=32",
+      "ip_pair": [
+        "129.6.15.28",
+        "192.168.10.17"
+      ],
+      "start_us": 1499083068332572,
+      "end_us": 1499083160362790,
+      "selection_id": 5,
+      "direct_packets": 16
+    },
+    {
+      "export_record": 468,
+      "reason": "UDP header mismatch; original minimum=12",
+      "ip_pair": [
+        "192.168.10.17",
+        "69.89.207.99"
+      ],
+      "start_us": 1499083349332695,
+      "end_us": 1499083417384879,
+      "selection_id": 6,
+      "direct_packets": 4
+    },
+    {
+      "export_record": 692,
+      "reason": "UDP header mismatch; original minimum=40",
+      "ip_pair": [
+        "192.168.10.1",
+        "192.168.10.3"
+      ],
+      "start_us": 1499083382157368,
+      "end_us": 1499083384218270,
+      "selection_id": 7,
+      "direct_packets": 5
+    },
+    {
+      "export_record": 16882,
+      "reason": "proto0_backward",
+      "ip_pair": [
+        "13.107.4.50",
+        "192.168.10.14"
+      ],
+      "start_us": 1499085118684914,
+      "end_us": 1499085240078613,
+      "selection_id": 8,
+      "direct_packets": 879
+    },
+    {
+      "export_record": 33415,
+      "reason": "UDP header mismatch; original minimum=93",
+      "ip_pair": [
+        "192.168.10.3",
+        "192.168.10.9"
+      ],
+      "start_us": 1499083004580230,
+      "end_us": 1499083006580847,
+      "selection_id": 9,
+      "direct_packets": 16
+    },
+    {
+      "export_record": 453406,
+      "reason": "UDP header mismatch; original minimum=78",
+      "ip_pair": [
+        "192.168.10.3",
+        "192.168.10.50"
+      ],
+      "start_us": 1499083069628735,
+      "end_us": 1499083071629000,
+      "selection_id": 10,
+      "direct_packets": 237
+    },
+    {
+      "export_record": 462386,
+      "reason": "UDP header mismatch; original minimum=48",
+      "ip_pair": [
+        "192.168.10.3",
+        "224.0.0.252"
+      ],
+      "start_us": 1499083069736488,
+      "end_us": 1499083072157532,
+      "selection_id": 11,
+      "direct_packets": 33
+    },
+    {
+      "export_record": 364,
+      "reason": "Unmatched UDP bytes/packet=16.0",
+      "ip_pair": [
+        "192.168.10.12",
+        "192.168.10.255"
+      ],
+      "start_us": 1499083045967739,
+      "end_us": 1499083154366698,
+      "selection_id": 12,
+      "direct_packets": 586
+    },
+    {
+      "export_record": 237463,
+      "reason": "Unmatched TCP/protocol classification: full address-pair context",
+      "ip_pair": [
+        "13.79.162.43",
+        "192.168.10.9"
+      ],
+      "start_us": null,
+      "end_us": null,
+      "selection_id": 13,
+      "direct_packets": 48
+    },
+    {
+      "export_record": 346258,
+      "reason": "Unmatched UDP bytes/packet=15.0",
+      "ip_pair": [
+        "192.168.10.12",
+        "255.255.255.255"
+      ],
+      "start_us": 1499083426929991,
+      "end_us": 1499083428930008,
+      "selection_id": 14,
+      "direct_packets": 12
+    }
+  ],
+  "selection_without_direct_packets": [],
+  "context_rule": "For each direct match include preceding 32 capture frames and preceding valid unfragmented IPv4 TCP frame.",
+  "limitations": [
+    "Targeted diagnostic selection, not a representative holdout.",
+    "Protocol 0 selections also include all non-IPv4 packets within the candidate time range.",
+    "Fragments retained as original packets; no reassembly performed.",
+    "Context is limited; this fixture does not establish full exporter replay parity."
+  ],
+  "input_files_modified": false,
+  "exporter_modified": false,
+  "model_inference_performed": false
+}

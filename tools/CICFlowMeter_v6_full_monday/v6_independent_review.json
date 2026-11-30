@@ -1,0 +1,21 @@
+{
+  "status": "submitted_independent_results_verified",
+  "profile": "legacy_candidate_v6",
+  "candidate_jar_sha256": "b14ee797f304bd8cbdcb72a846efe8dec7349cdff9f52cf740e10203d2c7cc79",
+  "references": 48,
+  "tcp_matches": 24,
+  "udp_matches": 24,
+  "exactly_equal_float32_features_per_reference": 75,
+  "unmatched": 0,
+  "ambiguous": 0,
+  "prior_reference_endpoint_overlap": 0,
+  "selected_fixture_reextraction_byte_identical": true,
+  "raw_difference_fields": [
+    "Bwd Avg Bulk Rate",
+    "Bwd Avg Bytes/Bulk",
+    "Bwd Avg Packets/Bulk"
+  ],
+  "verification_limit": "Original full Monday CSV/PCAP and JAR are on the user computer. Submitted report arithmetic, hashes of supplied artifacts, sample exclusions and fixture consistency verified locally. Full population selection was not rerun locally.",
+  "full_exporter_compatibility_established": false,
+  "model_inference_performed": false
+}

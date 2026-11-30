@@ -1,0 +1,8 @@
+{
+  "native_fixture_packets": 16,
+  "byte_identical_fixture_roundtrip": true,
+  "udp_padding_decode_test": "passed",
+  "fragment_classification_test": "passed",
+  "non_ipv4_selection_test": "passed",
+  "full_monday_pcap_run_locally": false
+}

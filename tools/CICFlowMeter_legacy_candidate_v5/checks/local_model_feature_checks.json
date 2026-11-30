@@ -1,0 +1,30 @@
+{
+  "scope": "Actual Java flow core. UDP header inputs supplied from independently observed packet context; native PacketReader not executed locally.",
+  "records": [
+    {
+      "original_record": 9,
+      "exactly_equal_float32_features": 75,
+      "difference_count": 0
+    },
+    {
+      "original_record": 426718,
+      "exactly_equal_float32_features": 75,
+      "difference_count": 0
+    },
+    {
+      "original_record": 170343,
+      "exactly_equal_float32_features": 75,
+      "difference_count": 0
+    },
+    {
+      "original_record": 254659,
+      "exactly_equal_float32_features": 75,
+      "difference_count": 0
+    },
+    {
+      "original_record": 327607,
+      "exactly_equal_float32_features": 75,
+      "difference_count": 0
+    }
+  ]
+}

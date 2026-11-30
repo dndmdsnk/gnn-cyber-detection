@@ -1,0 +1,1380 @@
+{
+  "status": "inspection_complete",
+  "source_csv": "D:\\gnn-cyber-detection\\data\\raw\\cicids2017\\extracted\\Monday-WorkingHours.pcap_ISCX.csv",
+  "source_sha256": "96f26aea87d513073769b48ce204c2921791149e1c6225f7db65a3fed7973820",
+  "column_count": 85,
+  "duplicate_headers_preserved_by_position": {
+    "Fwd Header Length": 2
+  },
+  "source_record_definition": "1-based parsed data-record position, excluding the header, before any exclusions",
+  "comparison_pairs": [
+    {
+      "total_field": "Total Fwd Packets",
+      "subflow_field": "Subflow Fwd Packets"
+    },
+    {
+      "total_field": "Total Length of Fwd Packets",
+      "subflow_field": "Subflow Fwd Bytes"
+    },
+    {
+      "total_field": "Total Backward Packets",
+      "subflow_field": "Subflow Bwd Packets"
+    },
+    {
+      "total_field": "Total Length of Bwd Packets",
+      "subflow_field": "Subflow Bwd Bytes"
+    }
+  ],
+  "counts": {
+    "parsed_records": 529918,
+    "compared_records": 529918,
+    "all_four_equal": 529918,
+    "empty_records": 0,
+    "invalid_subflow_or_total_records": 0,
+    "any_subflow_difference": 0
+  },
+  "per_field": {
+    "Subflow Fwd Packets": {
+      "equal_to_total": 529918,
+      "different_from_total": 0,
+      "greater_than_total": 0,
+      "zero_subflow_with_positive_total": 0
+    },
+    "Subflow Fwd Bytes": {
+      "equal_to_total": 529918,
+      "different_from_total": 0,
+      "greater_than_total": 0,
+      "zero_subflow_with_positive_total": 0
+    },
+    "Subflow Bwd Packets": {
+      "equal_to_total": 529918,
+      "different_from_total": 0,
+      "greater_than_total": 0,
+      "zero_subflow_with_positive_total": 0
+    },
+    "Subflow Bwd Bytes": {
+      "equal_to_total": 529918,
+      "different_from_total": 0,
+      "greater_than_total": 0,
+      "zero_subflow_with_positive_total": 0
+    }
+  },
+  "duration_groups": {
+    "at_most_1_second": {
+      "rows": 411679,
+      "all_four_equal": 411679,
+      "any_difference": 0
+    },
+    "over_1_second": {
+      "rows": 118224,
+      "all_four_equal": 118224,
+      "any_difference": 0
+    },
+    "invalid_duration": {
+      "rows": 15,
+      "all_four_equal": 15,
+      "any_difference": 0
+    }
+  },
+  "first_differing_records": [],
+  "longest_all_equal_records": [
+    {
+      "parsed_source_record": 170343,
+      "fields": [
+        {
+          "column_position": 1,
+          "column_name": "Flow ID",
+          "original_value": "192.168.10.19-212.77.101.100-60537-443-6"
+        },
+        {
+          "column_position": 2,
+          "column_name": "Source IP",
+          "original_value": "192.168.10.19"
+        },
+        {
+          "column_position": 3,
+          "column_name": "Source Port",
+          "original_value": "60537"
+        },
+        {
+          "column_position": 4,
+          "column_name": "Destination IP",
+          "original_value": "212.77.101.100"
+        },
+        {
+          "column_position": 5,
+          "column_name": "Destination Port",
+          "original_value": "443"
+        },
+        {
+          "column_position": 6,
+          "column_name": "Protocol",
+          "original_value": "6"
+        },
+        {
+          "column_position": 7,
+          "column_name": "Timestamp",
+          "original_value": "03/07/2017 12:19:10"
+        },
+        {
+          "column_position": 8,
+          "column_name": "Flow Duration",
+          "original_value": "119999987"
+        },
+        {
+          "column_position": 9,
+          "column_name": "Total Fwd Packets",
+          "original_value": "25"
+        },
+        {
+          "column_position": 10,
+          "column_name": "Total Backward Packets",
+          "original_value": "22"
+        },
+        {
+          "column_position": 11,
+          "column_name": "Total Length of Fwd Packets",
+          "original_value": "1876.0"
+        },
+        {
+          "column_position": 12,
+          "column_name": "Total Length of Bwd Packets",
+          "original_value": "1314.0"
+        },
+        {
+          "column_position": 13,
+          "column_name": "Fwd Packet Length Max",
+          "original_value": "869.0"
+        },
+        {
+          "column_position": 14,
+          "column_name": "Fwd Packet Length Min",
+          "original_value": "6.0"
+        },
+        {
+          "column_position": 15,
+          "column_name": "Fwd Packet Length Mean",
+          "original_value": "75.03999999999999"
+        },
+        {
+          "column_position": 16,
+          "column_name": "Fwd Packet Length Std",
+          "original_value": "238.9538797899433"
+        },
+        {
+          "column_position": 17,
+          "column_name": "Bwd Packet Length Max",
+          "original_value": "597.0"
+        },
+        {
+          "column_position": 18,
+          "column_name": "Bwd Packet Length Min",
+          "original_value": "6.0"
+        },
+        {
+          "column_position": 19,
+          "column_name": "Bwd Packet Length Mean",
+          "original_value": "59.727272727272734"
+        },
+        {
+          "column_position": 20,
+          "column_name": "Bwd Packet Length Std",
+          "original_value": "173.89876141243568"
+        },
+        {
+          "column_position": 21,
+          "column_name": "Flow Bytes/s",
+          "original_value": "26.583336213194755"
+        },
+        {
+          "column_position": 22,
+          "column_name": "Flow Packets/s",
+          "original_value": "0.3916667090972268"
+        },
+        {
+          "column_position": 23,
+          "column_name": "Flow IAT Mean",
+          "original_value": "2608695.369565218"
+        },
+        {
+          "column_position": 24,
+          "column_name": "Flow IAT Std",
+          "original_value": "4356966.529327824"
+        },
+        {
+          "column_position": 25,
+          "column_name": "Flow IAT Max",
+          "original_value": "1.0029305E7"
+        },
+        {
+          "column_position": 26,
+          "column_name": "Flow IAT Min",
+          "original_value": "12.0"
+        },
+        {
+          "column_position": 27,
+          "column_name": "Fwd IAT Total",
+          "original_value": "1.19999987E8"
+        },
+        {
+          "column_position": 28,
+          "column_name": "Fwd IAT Mean",
+          "original_value": "4999999.458333332"
+        },
+        {
+          "column_position": 29,
+          "column_name": "Fwd IAT Std",
+          "original_value": "4989844.516599934"
+        },
+        {
+          "column_position": 30,
+          "column_name": "Fwd IAT Max",
+          "original_value": "1.0029724E7"
+        },
+        {
+          "column_position": 31,
+          "column_name": "Fwd IAT Min",
+          "original_value": "113346.0"
+        },
+        {
+          "column_position": 32,
+          "column_name": "Bwd IAT Total",
+          "original_value": "1.09884089E8"
+        },
+        {
+          "column_position": 33,
+          "column_name": "Bwd IAT Mean",
+          "original_value": "5232575.666666666"
+        },
+        {
+          "column_position": 34,
+          "column_name": "Bwd IAT Std",
+          "original_value": "5091399.198565001"
+        },
+        {
+          "column_position": 35,
+          "column_name": "Bwd IAT Max",
+          "original_value": "1.0143945E7"
+        },
+        {
+          "column_position": 36,
+          "column_name": "Bwd IAT Min",
+          "original_value": "12278.0"
+        },
+        {
+          "column_position": 37,
+          "column_name": "Fwd PSH Flags",
+          "original_value": "0"
+        },
+        {
+          "column_position": 38,
+          "column_name": "Bwd PSH Flags",
+          "original_value": "0"
+        },
+        {
+          "column_position": 39,
+          "column_name": "Fwd URG Flags",
+          "original_value": "0"
+        },
+        {
+          "column_position": 40,
+          "column_name": "Bwd URG Flags",
+          "original_value": "0"
+        },
+        {
+          "column_position": 41,
+          "column_name": "Fwd Header Length",
+          "original_value": "500"
+        },
+        {
+          "column_position": 42,
+          "column_name": "Bwd Header Length",
+          "original_value": "440"
+        },
+        {
+          "column_position": 43,
+          "column_name": "Fwd Packets/s",
+          "original_value": "0.2083333559027802"
+        },
+        {
+          "column_position": 44,
+          "column_name": "Bwd Packets/s",
+          "original_value": "0.1833333531944466"
+        },
+        {
+          "column_position": 45,
+          "column_name": "Min Packet Length",
+          "original_value": "6.0"
+        },
+        {
+          "column_position": 46,
+          "column_name": "Max Packet Length",
+          "original_value": "869.0"
+        },
+        {
+          "column_position": 47,
+          "column_name": "Packet Length Mean",
+          "original_value": "66.58333333333331"
+        },
+        {
+          "column_position": 48,
+          "column_name": "Packet Length Std",
+          "original_value": "206.89825162340713"
+        },
+        {
+          "column_position": 49,
+          "column_name": "Packet Length Variance",
+          "original_value": "42806.886524822694"
+        },
+        {
+          "column_position": 50,
+          "column_name": "FIN Flag Count",
+          "original_value": "0"
+        },
+        {
+          "column_position": 51,
+          "column_name": "SYN Flag Count",
+          "original_value": "0"
+        },
+        {
+          "column_position": 52,
+          "column_name": "RST Flag Count",
+          "original_value": "0"
+        },
+        {
+          "column_position": 53,
+          "column_name": "PSH Flag Count",
+          "original_value": "0"
+        },
+        {
+          "column_position": 54,
+          "column_name": "ACK Flag Count",
+          "original_value": "1"
+        },
+        {
+          "column_position": 55,
+          "column_name": "URG Flag Count",
+          "original_value": "0"
+        },
+        {
+          "column_position": 56,
+          "column_name": "CWE Flag Count",
+          "original_value": "0"
+        },
+        {
+          "column_position": 57,
+          "column_name": "ECE Flag Count",
+          "original_value": "0"
+        },
+        {
+          "column_position": 58,
+          "column_name": "Down/Up Ratio",
+          "original_value": "0.0"
+        },
+        {
+          "column_position": 59,
+          "column_name": "Average Packet Size",
+          "original_value": "68.0"
+        },
+        {
+          "column_position": 60,
+          "column_name": "Avg Fwd Segment Size",
+          "original_value": "75.04"
+        },
+        {
+          "column_position": 61,
+          "column_name": "Avg Bwd Segment Size",
+          "original_value": "59.72727272727273"
+        },
+        {
+          "column_position": 62,
+          "column_name": "Fwd Header Length",
+          "original_value": "500"
+        },
+        {
+          "column_position": 63,
+          "column_name": "Fwd Avg Bytes/Bulk",
+          "original_value": "0"
+        },
+        {
+          "column_position": 64,
+          "column_name": "Fwd Avg Packets/Bulk",
+          "original_value": "0"
+        },
+        {
+          "column_position": 65,
+          "column_name": "Fwd Avg Bulk Rate",
+          "original_value": "0"
+        },
+        {
+          "column_position": 66,
+          "column_name": "Bwd Avg Bytes/Bulk",
+          "original_value": "0"
+        },
+        {
+          "column_position": 67,
+          "column_name": "Bwd Avg Packets/Bulk",
+          "original_value": "0"
+        },
+        {
+          "column_position": 68,
+          "column_name": "Bwd Avg Bulk Rate",
+          "original_value": "0"
+        },
+        {
+          "column_position": 69,
+          "column_name": "Subflow Fwd Packets",
+          "original_value": "25"
+        },
+        {
+          "column_position": 70,
+          "column_name": "Subflow Fwd Bytes",
+          "original_value": "1876"
+        },
+        {
+          "column_position": 71,
+          "column_name": "Subflow Bwd Packets",
+          "original_value": "22"
+        },
+        {
+          "column_position": 72,
+          "column_name": "Subflow Bwd Bytes",
+          "original_value": "1314"
+        },
+        {
+          "column_position": 73,
+          "column_name": "Init_Win_bytes_forward",
+          "original_value": "65073"
+        },
+        {
+          "column_position": 74,
+          "column_name": "Init_Win_bytes_backward",
+          "original_value": "65535"
+        },
+        {
+          "column_position": 75,
+          "column_name": "act_data_pkt_fwd",
+          "original_value": "24"
+        },
+        {
+          "column_position": 76,
+          "column_name": "min_seg_size_forward",
+          "original_value": "20"
+        },
+        {
+          "column_position": 77,
+          "column_name": "Active Mean",
+          "original_value": "143598.0"
+        },
+        {
+          "column_position": 78,
+          "column_name": "Active Std",
+          "original_value": "233.10512649875517"
+        },
+        {
+          "column_position": 79,
+          "column_name": "Active Max",
+          "original_value": "144026.0"
+        },
+        {
+          "column_position": 80,
+          "column_name": "Active Min",
+          "original_value": "143314.0"
+        },
+        {
+          "column_position": 81,
+          "column_name": "Idle Mean",
+          "original_value": "9856400.916666668"
+        },
+        {
+          "column_position": 82,
+          "column_name": "Idle Std",
+          "original_value": "346106.16133741377"
+        },
+        {
+          "column_position": 83,
+          "column_name": "Idle Max",
+          "original_value": "1.0029305E7"
+        },
+        {
+          "column_position": 84,
+          "column_name": "Idle Min",
+          "original_value": "9107055.0"
+        },
+        {
+          "column_position": 85,
+          "column_name": "Label",
+          "original_value": "BENIGN"
+        }
+      ]
+    },
+    {
+      "parsed_source_record": 254659,
+      "fields": [
+        {
+          "column_position": 1,
+          "column_name": "Flow ID",
+          "original_value": "192.168.10.17-93.184.216.172-39778-443-6"
+        },
+        {
+          "column_position": 2,
+          "column_name": "Source IP",
+          "original_value": "192.168.10.17"
+        },
+        {
+          "column_position": 3,
+          "column_name": "Source Port",
+          "original_value": "39778"
+        },
+        {
+          "column_position": 4,
+          "column_name": "Destination IP",
+          "original_value": "93.184.216.172"
+        },
+        {
+          "column_position": 5,
+          "column_name": "Destination Port",
+          "original_value": "443"
+        },
+        {
+          "column_position": 6,
+          "column_name": "Protocol",
+          "original_value": "6"
+        },
+        {
+          "column_position": 7,
+          "column_name": "Timestamp",
+          "original_value": "03/07/2017 02:46:57"
+        },
+        {
+          "column_position": 8,
+          "column_name": "Flow Duration",
+          "original_value": "119999975"
+        },
+        {
+          "column_position": 9,
+          "column_name": "Total Fwd Packets",
+          "original_value": "17"
+        },
+        {
+          "column_position": 10,
+          "column_name": "Total Backward Packets",
+          "original_value": "14"
+        },
+        {
+          "column_position": 11,
+          "column_name": "Total Length of Fwd Packets",
+          "original_value": "1168.0"
+        },
+        {
+          "column_position": 12,
+          "column_name": "Total Length of Bwd Packets",
+          "original_value": "1911.0"
+        },
+        {
+          "column_position": 13,
+          "column_name": "Fwd Packet Length Max",
+          "original_value": "584.0"
+        },
+        {
+          "column_position": 14,
+          "column_name": "Fwd Packet Length Min",
+          "original_value": "0.0"
+        },
+        {
+          "column_position": 15,
+          "column_name": "Fwd Packet Length Mean",
+          "original_value": "68.70588235294117"
+        },
+        {
+          "column_position": 16,
+          "column_name": "Fwd Packet Length Std",
+          "original_value": "193.94965993328086"
+        },
+        {
+          "column_position": 17,
+          "column_name": "Bwd Packet Length Max",
+          "original_value": "722.0"
+        },
+        {
+          "column_position": 18,
+          "column_name": "Bwd Packet Length Min",
+          "original_value": "0.0"
+        },
+        {
+          "column_position": 19,
+          "column_name": "Bwd Packet Length Mean",
+          "original_value": "136.5"
+        },
+        {
+          "column_position": 20,
+          "column_name": "Bwd Packet Length Std",
+          "original_value": "261.62002687397325"
+        },
+        {
+          "column_position": 21,
+          "column_name": "Flow Bytes/s",
+          "original_value": "25.658338678820556"
+        },
+        {
+          "column_position": 22,
+          "column_name": "Flow Packets/s",
+          "original_value": "0.258333387152789"
+        },
+        {
+          "column_position": 23,
+          "column_name": "Flow IAT Mean",
+          "original_value": "3999999.166666667"
+        },
+        {
+          "column_position": 24,
+          "column_name": "Flow IAT Std",
+          "original_value": "4963819.981924455"
+        },
+        {
+          "column_position": 25,
+          "column_name": "Flow IAT Max",
+          "original_value": "1.0027261E7"
+        },
+        {
+          "column_position": 26,
+          "column_name": "Flow IAT Min",
+          "original_value": "3.0"
+        },
+        {
+          "column_position": 27,
+          "column_name": "Fwd IAT Total",
+          "original_value": "1.19999975E8"
+        },
+        {
+          "column_position": 28,
+          "column_name": "Fwd IAT Mean",
+          "original_value": "7499998.4375"
+        },
+        {
+          "column_position": 29,
+          "column_name": "Fwd IAT Std",
+          "original_value": "4465906.9440557305"
+        },
+        {
+          "column_position": 30,
+          "column_name": "Fwd IAT Max",
+          "original_value": "1.0048015E7"
+        },
+        {
+          "column_position": 31,
+          "column_name": "Fwd IAT Min",
+          "original_value": "3.0"
+        },
+        {
+          "column_position": 32,
+          "column_name": "Bwd IAT Total",
+          "original_value": "1.09951987E8"
+        },
+        {
+          "column_position": 33,
+          "column_name": "Bwd IAT Mean",
+          "original_value": "8457845.153846156"
+        },
+        {
+          "column_position": 34,
+          "column_name": "Bwd IAT Std",
+          "original_value": "3755195.221644982"
+        },
+        {
+          "column_position": 35,
+          "column_name": "Bwd IAT Max",
+          "original_value": "1.0050441E7"
+        },
+        {
+          "column_position": 36,
+          "column_name": "Bwd IAT Min",
+          "original_value": "3.0"
+        },
+        {
+          "column_position": 37,
+          "column_name": "Fwd PSH Flags",
+          "original_value": "0"
+        },
+        {
+          "column_position": 38,
+          "column_name": "Bwd PSH Flags",
+          "original_value": "0"
+        },
+        {
+          "column_position": 39,
+          "column_name": "Fwd URG Flags",
+          "original_value": "0"
+        },
+        {
+          "column_position": 40,
+          "column_name": "Bwd URG Flags",
+          "original_value": "0"
+        },
+        {
+          "column_position": 41,
+          "column_name": "Fwd Header Length",
+          "original_value": "544"
+        },
+        {
+          "column_position": 42,
+          "column_name": "Bwd Header Length",
+          "original_value": "448"
+        },
+        {
+          "column_position": 43,
+          "column_name": "Fwd Packets/s",
+          "original_value": "0.14166669618056169"
+        },
+        {
+          "column_position": 44,
+          "column_name": "Bwd Packets/s",
+          "original_value": "0.11666669097222727"
+        },
+        {
+          "column_position": 45,
+          "column_name": "Min Packet Length",
+          "original_value": "0.0"
+        },
+        {
+          "column_position": 46,
+          "column_name": "Max Packet Length",
+          "original_value": "722.0"
+        },
+        {
+          "column_position": 47,
+          "column_name": "Packet Length Mean",
+          "original_value": "96.21875"
+        },
+        {
+          "column_position": 48,
+          "column_name": "Packet Length Std",
+          "original_value": "222.63027855037905"
+        },
+        {
+          "column_position": 49,
+          "column_name": "Packet Length Variance",
+          "original_value": "49564.24092741936"
+        },
+        {
+          "column_position": 50,
+          "column_name": "FIN Flag Count",
+          "original_value": "0"
+        },
+        {
+          "column_position": 51,
+          "column_name": "SYN Flag Count",
+          "original_value": "0"
+        },
+        {
+          "column_position": 52,
+          "column_name": "RST Flag Count",
+          "original_value": "0"
+        },
+        {
+          "column_position": 53,
+          "column_name": "PSH Flag Count",
+          "original_value": "0"
+        },
+        {
+          "column_position": 54,
+          "column_name": "ACK Flag Count",
+          "original_value": "1"
+        },
+        {
+          "column_position": 55,
+          "column_name": "URG Flag Count",
+          "original_value": "0"
+        },
+        {
+          "column_position": 56,
+          "column_name": "CWE Flag Count",
+          "original_value": "0"
+        },
+        {
+          "column_position": 57,
+          "column_name": "ECE Flag Count",
+          "original_value": "0"
+        },
+        {
+          "column_position": 58,
+          "column_name": "Down/Up Ratio",
+          "original_value": "0.0"
+        },
+        {
+          "column_position": 59,
+          "column_name": "Average Packet Size",
+          "original_value": "99.3225806451613"
+        },
+        {
+          "column_position": 60,
+          "column_name": "Avg Fwd Segment Size",
+          "original_value": "68.70588235294117"
+        },
+        {
+          "column_position": 61,
+          "column_name": "Avg Bwd Segment Size",
+          "original_value": "136.5"
+        },
+        {
+          "column_position": 62,
+          "column_name": "Fwd Header Length",
+          "original_value": "544"
+        },
+        {
+          "column_position": 63,
+          "column_name": "Fwd Avg Bytes/Bulk",
+          "original_value": "0"
+        },
+        {
+          "column_position": 64,
+          "column_name": "Fwd Avg Packets/Bulk",
+          "original_value": "0"
+        },
+        {
+          "column_position": 65,
+          "column_name": "Fwd Avg Bulk Rate",
+          "original_value": "0"
+        },
+        {
+          "column_position": 66,
+          "column_name": "Bwd Avg Bytes/Bulk",
+          "original_value": "0"
+        },
+        {
+          "column_position": 67,
+          "column_name": "Bwd Avg Packets/Bulk",
+          "original_value": "0"
+        },
+        {
+          "column_position": 68,
+          "column_name": "Bwd Avg Bulk Rate",
+          "original_value": "0"
+        },
+        {
+          "column_position": 69,
+          "column_name": "Subflow Fwd Packets",
+          "original_value": "17"
+        },
+        {
+          "column_position": 70,
+          "column_name": "Subflow Fwd Bytes",
+          "original_value": "1168"
+        },
+        {
+          "column_position": 71,
+          "column_name": "Subflow Bwd Packets",
+          "original_value": "14"
+        },
+        {
+          "column_position": 72,
+          "column_name": "Subflow Bwd Bytes",
+          "original_value": "1911"
+        },
+        {
+          "column_position": 73,
+          "column_name": "Init_Win_bytes_forward",
+          "original_value": "716"
+        },
+        {
+          "column_position": 74,
+          "column_name": "Init_Win_bytes_backward",
+          "original_value": "305"
+        },
+        {
+          "column_position": 75,
+          "column_name": "act_data_pkt_fwd",
+          "original_value": "2"
+        },
+        {
+          "column_position": 76,
+          "column_name": "min_seg_size_forward",
+          "original_value": "32"
+        },
+        {
+          "column_position": 77,
+          "column_name": "Active Mean",
+          "original_value": "23356.25"
+        },
+        {
+          "column_position": 78,
+          "column_name": "Active Std",
+          "original_value": "470.99104894022986"
+        },
+        {
+          "column_position": 79,
+          "column_name": "Active Max",
+          "original_value": "24334.0"
+        },
+        {
+          "column_position": 80,
+          "column_name": "Active Min",
+          "original_value": "23041.0"
+        },
+        {
+          "column_position": 81,
+          "column_name": "Idle Mean",
+          "original_value": "9976641.666666666"
+        },
+        {
+          "column_position": 82,
+          "column_name": "Idle Std",
+          "original_value": "112195.45218244923"
+        },
+        {
+          "column_position": 83,
+          "column_name": "Idle Max",
+          "original_value": "1.0027261E7"
+        },
+        {
+          "column_position": 84,
+          "column_name": "Idle Min",
+          "original_value": "9733266.0"
+        },
+        {
+          "column_position": 85,
+          "column_name": "Label",
+          "original_value": "BENIGN"
+        }
+      ]
+    },
+    {
+      "parsed_source_record": 327607,
+      "fields": [
+        {
+          "column_position": 1,
+          "column_name": "Flow ID",
+          "original_value": "192.168.10.3-192.168.10.15-53-55421-17"
+        },
+        {
+          "column_position": 2,
+          "column_name": "Source IP",
+          "original_value": "192.168.10.15"
+        },
+        {
+          "column_position": 3,
+          "column_name": "Source Port",
+          "original_value": "55421"
+        },
+        {
+          "column_position": 4,
+          "column_name": "Destination IP",
+          "original_value": "192.168.10.3"
+        },
+        {
+          "column_position": 5,
+          "column_name": "Destination Port",
+          "original_value": "53"
+        },
+        {
+          "column_position": 6,
+          "column_name": "Protocol",
+          "original_value": "17"
+        },
+        {
+          "column_position": 7,
+          "column_name": "Timestamp",
+          "original_value": "03/07/2017 04:46:54"
+        },
+        {
+          "column_position": 8,
+          "column_name": "Flow Duration",
+          "original_value": "119999965"
+        },
+        {
+          "column_position": 9,
+          "column_name": "Total Fwd Packets",
+          "original_value": "4"
+        },
+        {
+          "column_position": 10,
+          "column_name": "Total Backward Packets",
+          "original_value": "2"
+        },
+        {
+          "column_position": 11,
+          "column_name": "Total Length of Fwd Packets",
+          "original_value": "208.0"
+        },
+        {
+          "column_position": 12,
+          "column_name": "Total Length of Bwd Packets",
+          "original_value": "180.0"
+        },
+        {
+          "column_position": 13,
+          "column_name": "Fwd Packet Length Max",
+          "original_value": "74.0"
+        },
+        {
+          "column_position": 14,
+          "column_name": "Fwd Packet Length Min",
+          "original_value": "30.0"
+        },
+        {
+          "column_position": 15,
+          "column_name": "Fwd Packet Length Mean",
+          "original_value": "52.0"
+        },
+        {
+          "column_position": 16,
+          "column_name": "Fwd Packet Length Std",
+          "original_value": "25.403411844343534"
+        },
+        {
+          "column_position": 17,
+          "column_name": "Bwd Packet Length Max",
+          "original_value": "90.0"
+        },
+        {
+          "column_position": 18,
+          "column_name": "Bwd Packet Length Min",
+          "original_value": "90.0"
+        },
+        {
+          "column_position": 19,
+          "column_name": "Bwd Packet Length Mean",
+          "original_value": "90.0"
+        },
+        {
+          "column_position": 20,
+          "column_name": "Bwd Packet Length Std",
+          "original_value": "0.0"
+        },
+        {
+          "column_position": 21,
+          "column_name": "Flow Bytes/s",
+          "original_value": "3.2333342763891637"
+        },
+        {
+          "column_position": 22,
+          "column_name": "Flow Packets/s",
+          "original_value": "0.05000001458333759"
+        },
+        {
+          "column_position": 23,
+          "column_name": "Flow IAT Mean",
+          "original_value": "2.3999993E7"
+        },
+        {
+          "column_position": 24,
+          "column_name": "Flow IAT Std",
+          "original_value": "5.3665487233612925E7"
+        },
+        {
+          "column_position": 25,
+          "column_name": "Flow IAT Max",
+          "original_value": "1.19999735E8"
+        },
+        {
+          "column_position": 26,
+          "column_name": "Flow IAT Min",
+          "original_value": "48.0"
+        },
+        {
+          "column_position": 27,
+          "column_name": "Fwd IAT Total",
+          "original_value": "1.19999965E8"
+        },
+        {
+          "column_position": 28,
+          "column_name": "Fwd IAT Mean",
+          "original_value": "3.999998833333333E7"
+        },
+        {
+          "column_position": 29,
+          "column_name": "Fwd IAT Std",
+          "original_value": "6.928192895705691E7"
+        },
+        {
+          "column_position": 30,
+          "column_name": "Fwd IAT Max",
+          "original_value": "1.19999869E8"
+        },
+        {
+          "column_position": 31,
+          "column_name": "Fwd IAT Min",
+          "original_value": "48.0"
+        },
+        {
+          "column_position": 32,
+          "column_name": "Bwd IAT Total",
+          "original_value": "48.0"
+        },
+        {
+          "column_position": 33,
+          "column_name": "Bwd IAT Mean",
+          "original_value": "48.0"
+        },
+        {
+          "column_position": 34,
+          "column_name": "Bwd IAT Std",
+          "original_value": "0.0"
+        },
+        {
+          "column_position": 35,
+          "column_name": "Bwd IAT Max",
+          "original_value": "48.0"
+        },
+        {
+          "column_position": 36,
+          "column_name": "Bwd IAT Min",
+          "original_value": "48.0"
+        },
+        {
+          "column_position": 37,
+          "column_name": "Fwd PSH Flags",
+          "original_value": "0"
+        },
+        {
+          "column_position": 38,
+          "column_name": "Bwd PSH Flags",
+          "original_value": "0"
+        },
+        {
+          "column_position": 39,
+          "column_name": "Fwd URG Flags",
+          "original_value": "0"
+        },
+        {
+          "column_position": 40,
+          "column_name": "Bwd URG Flags",
+          "original_value": "0"
+        },
+        {
+          "column_position": 41,
+          "column_name": "Fwd Header Length",
+          "original_value": "104"
+        },
+        {
+          "column_position": 42,
+          "column_name": "Bwd Header Length",
+          "original_value": "64"
+        },
+        {
+          "column_position": 43,
+          "column_name": "Fwd Packets/s",
+          "original_value": "0.03333334305555839"
+        },
+        {
+          "column_position": 44,
+          "column_name": "Bwd Packets/s",
+          "original_value": "0.016666671527779196"
+        },
+        {
+          "column_position": 45,
+          "column_name": "Min Packet Length",
+          "original_value": "30.0"
+        },
+        {
+          "column_position": 46,
+          "column_name": "Max Packet Length",
+          "original_value": "90.0"
+        },
+        {
+          "column_position": 47,
+          "column_name": "Packet Length Mean",
+          "original_value": "66.0"
+        },
+        {
+          "column_position": 48,
+          "column_name": "Packet Length Std",
+          "original_value": "25.612496949731394"
+        },
+        {
+          "column_position": 49,
+          "column_name": "Packet Length Variance",
+          "original_value": "656.0"
+        },
+        {
+          "column_position": 50,
+          "column_name": "FIN Flag Count",
+          "original_value": "0"
+        },
+        {
+          "column_position": 51,
+          "column_name": "SYN Flag Count",
+          "original_value": "0"
+        },
+        {
+          "column_position": 52,
+          "column_name": "RST Flag Count",
+          "original_value": "0"
+        },
+        {
+          "column_position": 53,
+          "column_name": "PSH Flag Count",
+          "original_value": "0"
+        },
+        {
+          "column_position": 54,
+          "column_name": "ACK Flag Count",
+          "original_value": "0"
+        },
+        {
+          "column_position": 55,
+          "column_name": "URG Flag Count",
+          "original_value": "0"
+        },
+        {
+          "column_position": 56,
+          "column_name": "CWE Flag Count",
+          "original_value": "0"
+        },
+        {
+          "column_position": 57,
+          "column_name": "ECE Flag Count",
+          "original_value": "0"
+        },
+        {
+          "column_position": 58,
+          "column_name": "Down/Up Ratio",
+          "original_value": "0.0"
+        },
+        {
+          "column_position": 59,
+          "column_name": "Average Packet Size",
+          "original_value": "77.0"
+        },
+        {
+          "column_position": 60,
+          "column_name": "Avg Fwd Segment Size",
+          "original_value": "52.0"
+        },
+        {
+          "column_position": 61,
+          "column_name": "Avg Bwd Segment Size",
+          "original_value": "90.0"
+        },
+        {
+          "column_position": 62,
+          "column_name": "Fwd Header Length",
+          "original_value": "104"
+        },
+        {
+          "column_position": 63,
+          "column_name": "Fwd Avg Bytes/Bulk",
+          "original_value": "0"
+        },
+        {
+          "column_position": 64,
+          "column_name": "Fwd Avg Packets/Bulk",
+          "original_value": "0"
+        },
+        {
+          "column_position": 65,
+          "column_name": "Fwd Avg Bulk Rate",
+          "original_value": "0"
+        },
+        {
+          "column_position": 66,
+          "column_name": "Bwd Avg Bytes/Bulk",
+          "original_value": "0"
+        },
+        {
+          "column_position": 67,
+          "column_name": "Bwd Avg Packets/Bulk",
+          "original_value": "0"
+        },
+        {
+          "column_position": 68,
+          "column_name": "Bwd Avg Bulk Rate",
+          "original_value": "0"
+        },
+        {
+          "column_position": 69,
+          "column_name": "Subflow Fwd Packets",
+          "original_value": "4"
+        },
+        {
+          "column_position": 70,
+          "column_name": "Subflow Fwd Bytes",
+          "original_value": "208"
+        },
+        {
+          "column_position": 71,
+          "column_name": "Subflow Bwd Packets",
+          "original_value": "2"
+        },
+        {
+          "column_position": 72,
+          "column_name": "Subflow Bwd Bytes",
+          "original_value": "180"
+        },
+        {
+          "column_position": 73,
+          "column_name": "Init_Win_bytes_forward",
+          "original_value": "-1"
+        },
+        {
+          "column_position": 74,
+          "column_name": "Init_Win_bytes_backward",
+          "original_value": "-1"
+        },
+        {
+          "column_position": 75,
+          "column_name": "act_data_pkt_fwd",
+          "original_value": "3"
+        },
+        {
+          "column_position": 76,
+          "column_name": "min_seg_size_forward",
+          "original_value": "20"
+        },
+        {
+          "column_position": 77,
+          "column_name": "Active Mean",
+          "original_value": "182.0"
+        },
+        {
+          "column_position": 78,
+          "column_name": "Active Std",
+          "original_value": "0.0"
+        },
+        {
+          "column_position": 79,
+          "column_name": "Active Max",
+          "original_value": "182.0"
+        },
+        {
+          "column_position": 80,
+          "column_name": "Active Min",
+          "original_value": "182.0"
+        },
+        {
+          "column_position": 81,
+          "column_name": "Idle Mean",
+          "original_value": "1.19999735E8"
+        },
+        {
+          "column_position": 82,
+          "column_name": "Idle Std",
+          "original_value": "0.0"
+        },
+        {
+          "column_position": 83,
+          "column_name": "Idle Max",
+          "original_value": "1.19999735E8"
+        },
+        {
+          "column_position": 84,
+          "column_name": "Idle Min",
+          "original_value": "1.19999735E8"
+        },
+        {
+          "column_position": 85,
+          "column_name": "Label",
+          "original_value": "BENIGN"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Original CSV survey only; not a candidate exporter test.",
+    "Duration above one second does not prove an inter-packet gap above one second.",
+    "Equality with totals does not by itself prove the historical subflow algorithm.",
+    "Longest examples are selected for investigation, not random or independent evaluation data."
+  ],
+  "input_modified": false,
+  "model_inference_performed": false
+}

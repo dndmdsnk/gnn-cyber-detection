@@ -1,0 +1,44 @@
+{
+  "status": "extraction_complete",
+  "source_pcap": "D:\\gnn-cyber-detection\\data\\raw\\cicids2017\\pcap\\Monday-WorkingHours_compat.pcap",
+  "source_sha256": "e17f020123d1d1996ae388abf6dbf412cf05c0bb1bc70dc1c5bc9855b4dbc1f0",
+  "counts": {
+    "scanned_packets": 11709971,
+    "non_ipv4_frames": 83479
+  },
+  "fixtures": {
+    "tcp_60537": {
+      "selected_packets": 499,
+      "selected_bytes": 81258,
+      "first_epoch_ns": 1499094168090649000,
+      "last_epoch_ns": 1499095397951952000,
+      "timestamps_decreased": 0,
+      "truncated_packets": 0,
+      "pcap_sha256": "4608bd40f5259c200a17e521b021a4bb48eec41fdae92824588bf686edb5ed4a"
+    },
+    "tcp_39778": {
+      "selected_packets": 261,
+      "selected_bytes": 61167,
+      "first_epoch_ns": 1499103777267803000,
+      "last_epoch_ns": 1499104677357001000,
+      "timestamps_decreased": 0,
+      "truncated_packets": 0,
+      "pcap_sha256": "7c7ecfc6c772c44467d32d8fe73c7b6a81e5f5002105a7722b1c3e6392ae3759"
+    },
+    "udp_55421": {
+      "selected_packets": 18,
+      "selected_bytes": 2370,
+      "first_epoch_ns": 1499111089421830000,
+      "last_epoch_ns": 1499111334081700000,
+      "timestamps_decreased": 0,
+      "truncated_packets": 0,
+      "pcap_sha256": "ec694b8fe81ccc489c6e98b0c42e2cdf153b7b613b98141cf4dc05c98630b320"
+    }
+  },
+  "scope": "All packets matching each selected IPv4 endpoint pair in both directions, across the whole capture; may contain multiple flow segments or reused connections.",
+  "timestamps_shifted": false,
+  "packet_bytes_modified": false,
+  "input_modified": false,
+  "model_inference_performed": false,
+  "compatibility_approved": false
+}

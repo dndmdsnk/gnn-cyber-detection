@@ -1,0 +1,21 @@
+{
+  "javascript_syntax": "passed",
+  "dom_contract_and_state_tests": "passed_using_synthetic_fixture_only",
+  "tested_behaviors": [
+    "readiness",
+    "result rendering",
+    "pagination",
+    "filter",
+    "group tab",
+    "ratio chart data",
+    "reset",
+    "confirmation",
+    "zero-alert state"
+  ],
+  "installer_backup_and_backend_preservation": "passed",
+  "browser_layout_rendering": "not_verified_browser_binary_unavailable_download_blocked",
+  "actual_model_inference": "unchanged_backend_not_run_here",
+  "modified_target_files": [
+    "gnn_dashboard/web/index.html"
+  ]
+}

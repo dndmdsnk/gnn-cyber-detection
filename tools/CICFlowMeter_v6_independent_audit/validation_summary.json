@@ -1,0 +1,12 @@
+{
+  "status": "local_workflow_checks_passed",
+  "checks": [
+    "Recomputed all 48 reviewed V6 native feature comparisons and reproduced their context fixture byte-for-byte",
+    "Fragment evidence revalidated against newly supplied reference bytes; actual selected fragmented endpoint rejected",
+    "All 77 previous reference flows belong to the 76 excluded bidirectional endpoint pairs",
+    "New-seed selector is deterministic, header-independent, respects endpoint exclusions and yields eight unique references in each of six strata",
+    "Ambiguous matches and perturbed features remain explicit non-success outcomes"
+  ],
+  "new_full_monday_sample_executed_locally": false,
+  "native_windows_audit_executed_locally": false
+}

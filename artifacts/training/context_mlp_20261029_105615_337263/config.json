@@ -1,0 +1,26 @@
+{
+  "model_type": "context_mlp",
+  "model": {
+    "node_features": 152,
+    "edge_features": 75,
+    "hidden": 32,
+    "dropout": 0.2
+  },
+  "parameter_count": 34274,
+  "seed": 42,
+  "epoch_seed_policy": "42 + epoch",
+  "maximum_epochs": 10,
+  "patience": 3,
+  "device": "cuda",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "gradient_accumulation_graphs": 4,
+  "class_weights": [
+    0.5950473546981812,
+    3.1302685737609863
+  ],
+  "input_description": "152 node features and 75 flow features, attention pooling, no learned message passing",
+  "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+  "graph_manifest_sha256": "7c63e5b8852d7e47685c71ef816cd05207922d0950042753632f039583944748",
+  "torch_version": "2.8.0+cu126"
+}

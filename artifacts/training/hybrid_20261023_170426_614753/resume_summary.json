@@ -1,0 +1,9 @@
+{
+  "last_completed_epoch": 7,
+  "best_epoch": 4,
+  "best_validation_average_precision": 0.9267240494250003,
+  "stopped_early": true,
+  "best_checkpoint": "D:\\gnn-cyber-detection\\artifacts\\training\\hybrid_20261023_170426_614753\\best.pt",
+  "target_total_epochs": 10,
+  "patience": 3
+}

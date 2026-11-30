@@ -1,0 +1,66 @@
+{
+  "total_rows": 2830743,
+  "window_minutes": 5,
+  "window_definition": "Non-overlapping intervals [start, start + 5 minutes), using timestamp_interpreted. Empty windows not included.",
+  "nonempty_windows": 496,
+  "minimum_rows_per_window": 1,
+  "median_rows_per_window": 4271.0,
+  "maximum_rows_per_window": 97730,
+  "daily": [
+    {
+      "date": "2017-07-03",
+      "rows": 529918,
+      "nonempty_windows": 98,
+      "label_counts": {
+        "BENIGN": 529918
+      }
+    },
+    {
+      "date": "2017-07-04",
+      "rows": 445909,
+      "nonempty_windows": 99,
+      "label_counts": {
+        "BENIGN": 432074,
+        "FTP-Patator": 7938,
+        "SSH-Patator": 5897
+      }
+    },
+    {
+      "date": "2017-07-05",
+      "rows": 692703,
+      "nonempty_windows": 103,
+      "label_counts": {
+        "BENIGN": 440031,
+        "DoS GoldenEye": 10293,
+        "DoS Hulk": 231073,
+        "DoS Slowhttptest": 5499,
+        "DoS slowloris": 5796,
+        "Heartbleed": 11
+      }
+    },
+    {
+      "date": "2017-07-06",
+      "rows": 458968,
+      "nonempty_windows": 98,
+      "label_counts": {
+        "BENIGN": 456752,
+        "Infiltration": 36,
+        "Web Attack – Brute Force": 1507,
+        "Web Attack – Sql Injection": 21,
+        "Web Attack – XSS": 652
+      }
+    },
+    {
+      "date": "2017-07-07",
+      "rows": 703245,
+      "nonempty_windows": 98,
+      "label_counts": {
+        "BENIGN": 414322,
+        "Bot": 1966,
+        "DDoS": 128027,
+        "PortScan": 158930
+      }
+    }
+  ],
+  "note": "Inventory only: no graph construction, splitting, deduplication, imputation, or scaling performed."
+}

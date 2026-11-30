@@ -1,0 +1,12 @@
+{
+  "native_regression_verified": true,
+  "reference_flows": 77,
+  "exact_float32_feature_matches": 5775,
+  "candidate_jar_sha256": "b14ee797f304bd8cbdcb72a846efe8dec7349cdff9f52cf740e10203d2c7cc79",
+  "raw_difference_counts": {
+    "Bwd Avg Bytes/Bulk": 37,
+    "Bwd Avg Packets/Bulk": 37,
+    "Bwd Avg Bulk Rate": 37
+  },
+  "independent_validation": false
+}

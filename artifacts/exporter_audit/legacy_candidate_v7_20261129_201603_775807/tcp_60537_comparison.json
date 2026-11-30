@@ -1,0 +1,79 @@
+{
+  "status": "v7_development_regression_complete",
+  "candidate_jar_sha256": "5fdd58df87bee51f7140b5f2cde668a488eaf2dd7536ecf5b27f70b983d04cfb",
+  "reference_flows": 1,
+  "summary": {
+    "model_features_match": 1
+  },
+  "by_protocol_and_duration": {
+    "6_long_tcp_development": {
+      "model_features_match": 1
+    }
+  },
+  "counts": {
+    "native_csv_rows": 12
+  },
+  "records": [
+    {
+      "original_record": 170343,
+      "protocol": 6,
+      "duration_group": "long_tcp_development",
+      "endpoints": [
+        "192.168.10.19",
+        60537,
+        "212.77.101.100",
+        443
+      ],
+      "matching_segments": 1,
+      "status": "model_features_match",
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0,
+      "numeric_mismatches": [
+        {
+          "field": "Bwd Avg Bytes/Bulk",
+          "original_column_position": 66,
+          "original": "0",
+          "candidate": "24",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Packets/Bulk",
+          "original_column_position": 67,
+          "original": "0",
+          "candidate": "4",
+          "matches": false
+        },
+        {
+          "field": "Bwd Avg Bulk Rate",
+          "original_column_position": 68,
+          "original": "0",
+          "candidate": "167",
+          "matches": false
+        }
+      ],
+      "candidate_start_epoch_us": "1499095150316511",
+      "candidate_end_epoch_us": "1499095270316498"
+    }
+  ],
+  "rtol": 1e-06,
+  "atol": 1e-06,
+  "matching_rule": "Unique exact directed endpoints, protocol, duration, forward/backward packet counts and payload-byte totals. Headers and remaining features are excluded from matching. Unmatched and ambiguous cases are not successes.",
+  "limitations": [
+    "All 127 references are development regressions for V7, including the former V6 independent sample; they are not an independent V7 holdout.",
+    "Deterministic stratified engineering sample, not a statistically representative sample or ML holdout.",
+    "Only uniquely aligned flows can be compared; do not ignore unmatched or ambiguous cases.",
+    "No full capture/window parity, node aggregation, prediction, IPv6 or fragmentation validation."
+  ],
+  "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+  "preprocessing_refitted": false,
+  "separate_candidate_built": true,
+  "existing_exporter_modified": false,
+  "independent_validation": false,
+  "model_inference_performed": false,
+  "full_exporter_compatibility_established": false,
+  "profile": "legacy_candidate_v7",
+  "native_csv_sha256": "9b9acad26a7307fcf9580fb9bd760c088d10efca6baefd2ffb33655576f35335",
+  "fixture_sha256": "4608bd40f5259c200a17e521b021a4bb48eec41fdae92824588bf686edb5ed4a"
+}

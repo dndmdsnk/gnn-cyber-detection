@@ -1,0 +1,48 @@
+--- v2/BasicFlow.java
++++ v3/BasicFlow.java
+@@ -330,26 +330,27 @@
+ 
+ 
+ 	public long getSflow_fbytes(){
+-		if(sfCount <= 0) return 0;
+-		return this.forwardBytes/sfCount;
++		// Experimental CSV compatibility: retain whole-flow totals.
++		return this.forwardBytes;
+ 	}
+ 
+ 	public long getSflow_fpackets(){
+-		if(sfCount <= 0) return 0;
+-		return this.forward.size()/sfCount;
++		// Experimental CSV compatibility: retain whole-flow totals.
++		return this.forward.size();
+ 	}
+ 
+ 	public long getSflow_bbytes(){
+-		if(sfCount <= 0) return 0;
+-		return this.backwardBytes/sfCount;
++		// Experimental CSV compatibility: retain whole-flow totals.
++		return this.backwardBytes;
+ 	}
+ 	public long getSflow_bpackets(){
+-		if(sfCount <= 0) return 0;
+-		return this.backward.size()/sfCount;
++		// Experimental CSV compatibility: retain whole-flow totals.
++		return this.backward.size();
+ 	}
+ 
+ 	private long sfLastPacketTS=-1;
+-	// EXPERIMENTAL v2: a nonempty flow starts with one subflow.
++	// Gap tracking remains unchanged for Active/Idle updates.
++	// V3 exported Subflow fields use totals; this counter is not their divisor.
+ 	private int sfCount=1;
+ 	private long sfAcHelper=-1;
+ 
+@@ -1273,7 +1274,7 @@
+         dump.append(separator).append(exportFirstPacketFlags.toCsv());
+         dump.append(separator).append(flowStartTime);
+         dump.append(separator).append(flowLastSeen);
+-        dump.append(separator).append("legacy_candidate_v2");
++        dump.append(separator).append("legacy_candidate_v3");
+ 
+     	
+     	return dump.toString();

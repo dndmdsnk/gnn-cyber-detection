@@ -1,0 +1,492 @@
+[
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 08:55:00",
+    "original_valid_unique_flows": 734,
+    "export_valid_unique_flows_under_offset_scenario": 734
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 09:00:00",
+    "original_valid_unique_flows": 1327,
+    "export_valid_unique_flows_under_offset_scenario": 1326
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 09:05:00",
+    "export_valid_unique_flows_under_offset_scenario": 4392,
+    "original_valid_unique_flows": 4392
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 09:10:00",
+    "export_valid_unique_flows_under_offset_scenario": 2870,
+    "original_valid_unique_flows": 2880
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 09:15:00",
+    "export_valid_unique_flows_under_offset_scenario": 6006,
+    "original_valid_unique_flows": 5996
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 09:20:00",
+    "original_valid_unique_flows": 6164,
+    "export_valid_unique_flows_under_offset_scenario": 6162
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 09:25:00",
+    "export_valid_unique_flows_under_offset_scenario": 6878,
+    "original_valid_unique_flows": 6880
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 09:30:00",
+    "export_valid_unique_flows_under_offset_scenario": 7551,
+    "original_valid_unique_flows": 7546
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 09:35:00",
+    "original_valid_unique_flows": 4647,
+    "export_valid_unique_flows_under_offset_scenario": 4643
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 09:40:00",
+    "original_valid_unique_flows": 6275,
+    "export_valid_unique_flows_under_offset_scenario": 6275
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 09:45:00",
+    "export_valid_unique_flows_under_offset_scenario": 11615,
+    "original_valid_unique_flows": 11611
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 09:50:00",
+    "original_valid_unique_flows": 9478,
+    "export_valid_unique_flows_under_offset_scenario": 9472
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 09:55:00",
+    "original_valid_unique_flows": 6595,
+    "export_valid_unique_flows_under_offset_scenario": 6599
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 10:00:00",
+    "original_valid_unique_flows": 10404,
+    "export_valid_unique_flows_under_offset_scenario": 10396
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 10:05:00",
+    "export_valid_unique_flows_under_offset_scenario": 7857,
+    "original_valid_unique_flows": 7849
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 10:10:00",
+    "original_valid_unique_flows": 6919,
+    "export_valid_unique_flows_under_offset_scenario": 6921
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 10:15:00",
+    "original_valid_unique_flows": 4522,
+    "export_valid_unique_flows_under_offset_scenario": 4520
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 10:20:00",
+    "export_valid_unique_flows_under_offset_scenario": 8251,
+    "original_valid_unique_flows": 8253
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 10:25:00",
+    "export_valid_unique_flows_under_offset_scenario": 8301,
+    "original_valid_unique_flows": 8304
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 10:30:00",
+    "export_valid_unique_flows_under_offset_scenario": 8007,
+    "original_valid_unique_flows": 8000
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 10:35:00",
+    "original_valid_unique_flows": 3374,
+    "export_valid_unique_flows_under_offset_scenario": 3372
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 10:40:00",
+    "export_valid_unique_flows_under_offset_scenario": 8099,
+    "original_valid_unique_flows": 8097
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 10:45:00",
+    "original_valid_unique_flows": 3956,
+    "export_valid_unique_flows_under_offset_scenario": 3940
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 10:50:00",
+    "export_valid_unique_flows_under_offset_scenario": 10309,
+    "original_valid_unique_flows": 10298
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 10:55:00",
+    "export_valid_unique_flows_under_offset_scenario": 4866,
+    "original_valid_unique_flows": 4865
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 11:00:00",
+    "export_valid_unique_flows_under_offset_scenario": 8461,
+    "original_valid_unique_flows": 8457
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 11:05:00",
+    "original_valid_unique_flows": 7322,
+    "export_valid_unique_flows_under_offset_scenario": 7321
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 11:10:00",
+    "original_valid_unique_flows": 7964,
+    "export_valid_unique_flows_under_offset_scenario": 7963
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 11:15:00",
+    "export_valid_unique_flows_under_offset_scenario": 6567,
+    "original_valid_unique_flows": 6567
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 11:20:00",
+    "export_valid_unique_flows_under_offset_scenario": 6569,
+    "original_valid_unique_flows": 6567
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 11:25:00",
+    "original_valid_unique_flows": 7500,
+    "export_valid_unique_flows_under_offset_scenario": 7486
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 11:30:00",
+    "original_valid_unique_flows": 8185,
+    "export_valid_unique_flows_under_offset_scenario": 8199
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 11:35:00",
+    "original_valid_unique_flows": 5541,
+    "export_valid_unique_flows_under_offset_scenario": 5541
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 11:40:00",
+    "original_valid_unique_flows": 7139,
+    "export_valid_unique_flows_under_offset_scenario": 7138
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 11:45:00",
+    "original_valid_unique_flows": 7997,
+    "export_valid_unique_flows_under_offset_scenario": 7996
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 11:50:00",
+    "original_valid_unique_flows": 6320,
+    "export_valid_unique_flows_under_offset_scenario": 6321
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 11:55:00",
+    "original_valid_unique_flows": 9165,
+    "export_valid_unique_flows_under_offset_scenario": 9159
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 12:00:00",
+    "export_valid_unique_flows_under_offset_scenario": 7658,
+    "original_valid_unique_flows": 7654
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 12:05:00",
+    "original_valid_unique_flows": 5824,
+    "export_valid_unique_flows_under_offset_scenario": 5827
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 12:10:00",
+    "original_valid_unique_flows": 4986,
+    "export_valid_unique_flows_under_offset_scenario": 4983
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 12:15:00",
+    "export_valid_unique_flows_under_offset_scenario": 6036,
+    "original_valid_unique_flows": 6033
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 12:20:00",
+    "original_valid_unique_flows": 4126,
+    "export_valid_unique_flows_under_offset_scenario": 4123
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 12:25:00",
+    "export_valid_unique_flows_under_offset_scenario": 4883,
+    "original_valid_unique_flows": 4887
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 12:30:00",
+    "export_valid_unique_flows_under_offset_scenario": 4779,
+    "original_valid_unique_flows": 4773
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 12:35:00",
+    "export_valid_unique_flows_under_offset_scenario": 2884,
+    "original_valid_unique_flows": 2890
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 12:40:00",
+    "export_valid_unique_flows_under_offset_scenario": 3776,
+    "original_valid_unique_flows": 3769
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 12:45:00",
+    "original_valid_unique_flows": 3145,
+    "export_valid_unique_flows_under_offset_scenario": 3145
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 12:50:00",
+    "original_valid_unique_flows": 5303,
+    "export_valid_unique_flows_under_offset_scenario": 5294
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 12:55:00",
+    "export_valid_unique_flows_under_offset_scenario": 4465,
+    "original_valid_unique_flows": 4456
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 13:00:00",
+    "original_valid_unique_flows": 4026,
+    "export_valid_unique_flows_under_offset_scenario": 4025
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 13:05:00",
+    "original_valid_unique_flows": 3659,
+    "export_valid_unique_flows_under_offset_scenario": 3660
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 13:10:00",
+    "original_valid_unique_flows": 3268,
+    "export_valid_unique_flows_under_offset_scenario": 3260
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 13:15:00",
+    "original_valid_unique_flows": 3915,
+    "export_valid_unique_flows_under_offset_scenario": 3923
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 13:20:00",
+    "original_valid_unique_flows": 2314,
+    "export_valid_unique_flows_under_offset_scenario": 2314
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 13:25:00",
+    "original_valid_unique_flows": 3870,
+    "export_valid_unique_flows_under_offset_scenario": 3870
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 13:30:00",
+    "original_valid_unique_flows": 4168,
+    "export_valid_unique_flows_under_offset_scenario": 4166
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 13:35:00",
+    "export_valid_unique_flows_under_offset_scenario": 6677,
+    "original_valid_unique_flows": 6678
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 13:40:00",
+    "original_valid_unique_flows": 4664,
+    "export_valid_unique_flows_under_offset_scenario": 4666
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 13:45:00",
+    "original_valid_unique_flows": 8884,
+    "export_valid_unique_flows_under_offset_scenario": 8875
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 13:50:00",
+    "export_valid_unique_flows_under_offset_scenario": 7273,
+    "original_valid_unique_flows": 7270
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 13:55:00",
+    "export_valid_unique_flows_under_offset_scenario": 4544,
+    "original_valid_unique_flows": 4537
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 14:00:00",
+    "original_valid_unique_flows": 5168,
+    "export_valid_unique_flows_under_offset_scenario": 5166
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 14:05:00",
+    "export_valid_unique_flows_under_offset_scenario": 4349,
+    "original_valid_unique_flows": 4347
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 14:10:00",
+    "original_valid_unique_flows": 4743,
+    "export_valid_unique_flows_under_offset_scenario": 4740
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 14:15:00",
+    "original_valid_unique_flows": 3270,
+    "export_valid_unique_flows_under_offset_scenario": 3267
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 14:20:00",
+    "original_valid_unique_flows": 5742,
+    "export_valid_unique_flows_under_offset_scenario": 5745
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 14:25:00",
+    "original_valid_unique_flows": 3676,
+    "export_valid_unique_flows_under_offset_scenario": 3679
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 14:30:00",
+    "original_valid_unique_flows": 3918,
+    "export_valid_unique_flows_under_offset_scenario": 3917
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 14:35:00",
+    "original_valid_unique_flows": 2700,
+    "export_valid_unique_flows_under_offset_scenario": 2701
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 14:40:00",
+    "original_valid_unique_flows": 3396,
+    "export_valid_unique_flows_under_offset_scenario": 3395
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 14:45:00",
+    "original_valid_unique_flows": 2686,
+    "export_valid_unique_flows_under_offset_scenario": 2683
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 14:50:00",
+    "original_valid_unique_flows": 4017,
+    "export_valid_unique_flows_under_offset_scenario": 4016
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 14:55:00",
+    "original_valid_unique_flows": 4642,
+    "export_valid_unique_flows_under_offset_scenario": 4646
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 15:00:00",
+    "export_valid_unique_flows_under_offset_scenario": 4448,
+    "original_valid_unique_flows": 4449
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 15:05:00",
+    "original_valid_unique_flows": 3868,
+    "export_valid_unique_flows_under_offset_scenario": 3869
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 15:10:00",
+    "export_valid_unique_flows_under_offset_scenario": 3731,
+    "original_valid_unique_flows": 3730
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 15:15:00",
+    "original_valid_unique_flows": 6026,
+    "export_valid_unique_flows_under_offset_scenario": 6025
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 15:20:00",
+    "original_valid_unique_flows": 5342,
+    "export_valid_unique_flows_under_offset_scenario": 5342
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 15:25:00",
+    "original_valid_unique_flows": 3661,
+    "export_valid_unique_flows_under_offset_scenario": 3658
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 15:30:00",
+    "original_valid_unique_flows": 3744,
+    "export_valid_unique_flows_under_offset_scenario": 3746
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 15:35:00",
+    "original_valid_unique_flows": 1950,
+    "export_valid_unique_flows_under_offset_scenario": 1952
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 15:40:00",
+    "original_valid_unique_flows": 2828,
+    "export_valid_unique_flows_under_offset_scenario": 2828
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 15:45:00",
+    "original_valid_unique_flows": 3796,
+    "export_valid_unique_flows_under_offset_scenario": 3784
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 15:50:00",
+    "export_valid_unique_flows_under_offset_scenario": 4303,
+    "original_valid_unique_flows": 4291
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 15:55:00",
+    "original_valid_unique_flows": 5081,
+    "export_valid_unique_flows_under_offset_scenario": 5081
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 16:00:00",
+    "original_valid_unique_flows": 5243,
+    "export_valid_unique_flows_under_offset_scenario": 5243
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 16:05:00",
+    "original_valid_unique_flows": 4612,
+    "export_valid_unique_flows_under_offset_scenario": 4612
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 16:10:00",
+    "original_valid_unique_flows": 3270,
+    "export_valid_unique_flows_under_offset_scenario": 3263
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 16:15:00",
+    "export_valid_unique_flows_under_offset_scenario": 5186,
+    "original_valid_unique_flows": 5179
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 16:20:00",
+    "original_valid_unique_flows": 4242,
+    "export_valid_unique_flows_under_offset_scenario": 4238
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 16:25:00",
+    "export_valid_unique_flows_under_offset_scenario": 4398,
+    "original_valid_unique_flows": 4395
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 16:30:00",
+    "original_valid_unique_flows": 8604,
+    "export_valid_unique_flows_under_offset_scenario": 8603
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 16:35:00",
+    "original_valid_unique_flows": 4994,
+    "export_valid_unique_flows_under_offset_scenario": 4996
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 16:40:00",
+    "original_valid_unique_flows": 6882,
+    "export_valid_unique_flows_under_offset_scenario": 6881
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 16:45:00",
+    "original_valid_unique_flows": 8343,
+    "export_valid_unique_flows_under_offset_scenario": 8339
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 16:50:00",
+    "original_valid_unique_flows": 6062,
+    "export_valid_unique_flows_under_offset_scenario": 6065
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 16:55:00",
+    "original_valid_unique_flows": 3874,
+    "export_valid_unique_flows_under_offset_scenario": 3876
+  },
+  {
+    "window_start_wall_clock_scenario": "2017-07-03 17:00:00",
+    "original_valid_unique_flows": 1978,
+    "export_valid_unique_flows_under_offset_scenario": 1978
+  }
+]

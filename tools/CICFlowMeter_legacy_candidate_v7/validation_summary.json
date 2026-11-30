@@ -1,0 +1,58 @@
+{
+  "java_source_compilation": "passed; Java 8 source/target compatibility using host JDK",
+  "reference_flows": 127,
+  "exact_75_float32_matches": 127,
+  "tasks": [
+    {
+      "name": "v5_failed_audit_regression",
+      "summary": {
+        "model_features_match": 48
+      }
+    },
+    {
+      "name": "previous_udp_development",
+      "summary": {
+        "model_features_match": 25
+      }
+    },
+    {
+      "name": "previous_short_tcp",
+      "summary": {
+        "model_features_match": 2
+      }
+    },
+    {
+      "name": "tcp_60537",
+      "summary": {
+        "model_features_match": 1
+      }
+    },
+    {
+      "name": "tcp_39778",
+      "summary": {
+        "model_features_match": 1
+      }
+    },
+    {
+      "name": "v6_holdout_now_regression",
+      "summary": {
+        "model_features_match": 48
+      }
+    },
+    {
+      "name": "udp_padding_development",
+      "summary": {
+        "model_features_match": 2
+      }
+    }
+  ],
+  "test_method": "Python packet decoding to actual Java FlowGenerator/BasicFlow core; native Windows jNetPcap PacketReader not executed locally.",
+  "native_windows_validation": "pending user run",
+  "full_monday_validation": "not performed",
+  "remaining_known_v6_issues": [
+    "protocol-zero sentinel/classification",
+    "UDP historical header anomalies",
+    "unresolved TCP segmentation/classification",
+    "ambiguous flow identities"
+  ]
+}

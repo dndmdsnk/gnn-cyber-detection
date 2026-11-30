@@ -1,0 +1,995 @@
+{
+  "total_rows": 2830743,
+  "numeric_columns_checked": 80,
+  "columns": {
+    "Source Port": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 65535.0
+    },
+    "Destination Port": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 65535.0
+    },
+    "Protocol": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 17.0
+    },
+    "Flow Duration": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 115,
+      "finite_count": 2830743,
+      "finite_min": -13.0,
+      "finite_max": 119999998.0
+    },
+    "Total Fwd Packets": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 1.0,
+      "finite_max": 219759.0
+    },
+    "Total Backward Packets": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 291922.0
+    },
+    "Total Length of Fwd Packets": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 12900000.0
+    },
+    "Total Length of Bwd Packets": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 655453030.0
+    },
+    "Fwd Packet Length Max": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 24820.0
+    },
+    "Fwd Packet Length Min": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 2325.0
+    },
+    "Fwd Packet Length Mean": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 5940.857143
+    },
+    "Fwd Packet Length Std": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 7125.596845843696
+    },
+    "Bwd Packet Length Max": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 19530.0
+    },
+    "Bwd Packet Length Min": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 2896.0
+    },
+    "Bwd Packet Length Mean": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 5800.5
+    },
+    "Bwd Packet Length Std": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 8194.660487
+    },
+    "Flow Bytes/s": {
+      "missing": 1358,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 1509,
+      "negative_infinity": 0,
+      "negative_finite": 85,
+      "finite_count": 2827876,
+      "finite_min": -261000000.0,
+      "finite_max": 2071000000.0
+    },
+    "Flow Packets/s": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 2867,
+      "negative_infinity": 0,
+      "negative_finite": 115,
+      "finite_count": 2827876,
+      "finite_min": -2000000.0,
+      "finite_max": 4000000.0
+    },
+    "Flow IAT Mean": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 115,
+      "finite_count": 2830743,
+      "finite_min": -13.0,
+      "finite_max": 120000000.0
+    },
+    "Flow IAT Std": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 84800261.56640792
+    },
+    "Flow IAT Max": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 115,
+      "finite_count": 2830743,
+      "finite_min": -13.0,
+      "finite_max": 120000000.0
+    },
+    "Flow IAT Min": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 2891,
+      "finite_count": 2830743,
+      "finite_min": -14.0,
+      "finite_max": 120000000.0
+    },
+    "Fwd IAT Total": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 120000000.0
+    },
+    "Fwd IAT Mean": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 120000000.0
+    },
+    "Fwd IAT Std": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 84602929.27698219
+    },
+    "Fwd IAT Max": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 120000000.0
+    },
+    "Fwd IAT Min": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 17,
+      "finite_count": 2830743,
+      "finite_min": -12.0,
+      "finite_max": 120000000.0
+    },
+    "Bwd IAT Total": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 120000000.0
+    },
+    "Bwd IAT Mean": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 120000000.0
+    },
+    "Bwd IAT Std": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 84418013.7826341
+    },
+    "Bwd IAT Max": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 120000000.0
+    },
+    "Bwd IAT Min": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 120000000.0
+    },
+    "Fwd PSH Flags": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 1.0
+    },
+    "Bwd PSH Flags": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 0.0
+    },
+    "Fwd URG Flags": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 1.0
+    },
+    "Bwd URG Flags": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 0.0
+    },
+    "Fwd Header Length": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 35,
+      "finite_count": 2830743,
+      "finite_min": -32212234632.0,
+      "finite_max": 4644908.0
+    },
+    "Bwd Header Length": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 22,
+      "finite_count": 2830743,
+      "finite_min": -1073741320.0,
+      "finite_max": 5838440.0
+    },
+    "Fwd Packets/s": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 3000000.0
+    },
+    "Bwd Packets/s": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 2000000.0
+    },
+    "Min Packet Length": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 1448.0
+    },
+    "Max Packet Length": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 24820.0
+    },
+    "Packet Length Mean": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 3337.142857
+    },
+    "Packet Length Std": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 4731.522394
+    },
+    "Packet Length Variance": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 22400000.0
+    },
+    "FIN Flag Count": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 1.0
+    },
+    "SYN Flag Count": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 1.0
+    },
+    "RST Flag Count": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 1.0
+    },
+    "PSH Flag Count": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 1.0
+    },
+    "ACK Flag Count": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 1.0
+    },
+    "URG Flag Count": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 1.0
+    },
+    "CWE Flag Count": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 1.0
+    },
+    "ECE Flag Count": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 1.0
+    },
+    "Down/Up Ratio": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 156.0
+    },
+    "Average Packet Size": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 3893.333333
+    },
+    "Avg Fwd Segment Size": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 5940.857143
+    },
+    "Avg Bwd Segment Size": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 5800.5
+    },
+    "Fwd Header Length.1": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 35,
+      "finite_count": 2830743,
+      "finite_min": -32212234632.0,
+      "finite_max": 4644908.0
+    },
+    "Fwd Avg Bytes/Bulk": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 0.0
+    },
+    "Fwd Avg Packets/Bulk": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 0.0
+    },
+    "Fwd Avg Bulk Rate": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 0.0
+    },
+    "Bwd Avg Bytes/Bulk": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 0.0
+    },
+    "Bwd Avg Packets/Bulk": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 0.0
+    },
+    "Bwd Avg Bulk Rate": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 0.0
+    },
+    "Subflow Fwd Packets": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 1.0,
+      "finite_max": 219759.0
+    },
+    "Subflow Fwd Bytes": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 12870338.0
+    },
+    "Subflow Bwd Packets": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 291922.0
+    },
+    "Subflow Bwd Bytes": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 655453030.0
+    },
+    "Init_Win_bytes_forward": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 1001189,
+      "finite_count": 2830743,
+      "finite_min": -1.0,
+      "finite_max": 65535.0
+    },
+    "Init_Win_bytes_backward": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 1441552,
+      "finite_count": 2830743,
+      "finite_min": -1.0,
+      "finite_max": 65535.0
+    },
+    "act_data_pkt_fwd": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 213557.0
+    },
+    "min_seg_size_forward": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 35,
+      "finite_count": 2830743,
+      "finite_min": -536870661.0,
+      "finite_max": 138.0
+    },
+    "Active Mean": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 110000000.0
+    },
+    "Active Std": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 74200000.0
+    },
+    "Active Max": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 110000000.0
+    },
+    "Active Min": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 110000000.0
+    },
+    "Idle Mean": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 120000000.0
+    },
+    "Idle Std": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 76900000.0
+    },
+    "Idle Max": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 120000000.0
+    },
+    "Idle Min": {
+      "missing": 0,
+      "invalid_nonmissing": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative_finite": 0,
+      "finite_count": 2830743,
+      "finite_min": 0.0,
+      "finite_max": 120000000.0
+    }
+  },
+  "forward_header_comparison": {
+    "rows_checked": 2830743,
+    "both_finite": 2830743,
+    "equal_finite": 2830743,
+    "different_finite": 0,
+    "not_comparable": 0
+  },
+  "problem_examples": [
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "184",
+      "column": "Flow IAT Min",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "282",
+      "column": "Flow IAT Min",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "359",
+      "column": "Flow IAT Min",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "1434",
+      "column": "Flow IAT Min",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "2643",
+      "column": "Flow IAT Min",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "2651",
+      "column": "Flow IAT Min",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "2658",
+      "column": "Flow IAT Min",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "7144",
+      "column": "Flow IAT Min",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "7692",
+      "column": "Flow IAT Min",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "11765",
+      "column": "Flow IAT Min",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "12276",
+      "column": "Flow IAT Min",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "13772",
+      "column": "Flow IAT Min",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "15494",
+      "column": "Flow IAT Min",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "16324",
+      "column": "Flow IAT Min",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "17942",
+      "column": "Flow IAT Min",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "72",
+      "column": "Init_Win_bytes_forward",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "73",
+      "column": "Init_Win_bytes_forward",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "88",
+      "column": "Init_Win_bytes_forward",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "89",
+      "column": "Init_Win_bytes_forward",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "92",
+      "column": "Init_Win_bytes_forward",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "98",
+      "column": "Init_Win_bytes_forward",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "99",
+      "column": "Init_Win_bytes_forward",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "100",
+      "column": "Init_Win_bytes_forward",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "101",
+      "column": "Init_Win_bytes_forward",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "102",
+      "column": "Init_Win_bytes_forward",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "103",
+      "column": "Init_Win_bytes_forward",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "104",
+      "column": "Init_Win_bytes_forward",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "105",
+      "column": "Init_Win_bytes_forward",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "106",
+      "column": "Init_Win_bytes_forward",
+      "value": "-1"
+    },
+    {
+      "source_file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "source_record": "107",
+      "column": "Init_Win_bytes_forward",
+      "value": "-1"
+    }
+  ]
+}
