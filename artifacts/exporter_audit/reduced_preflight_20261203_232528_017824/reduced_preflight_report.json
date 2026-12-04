@@ -1,0 +1,13 @@
+{
+  "status": "reduced_graph_and_model_checks_passed",
+  "feature_schema_sha256": "67dd573b910bf0d3e313cb8ada99f07618847b2a7bc1da473f8339527139ee61",
+  "training_graph": "train/20170704T091500.pt",
+  "edge_features": 52,
+  "node_features": 106,
+  "edges": 9199,
+  "removed_feature_isolation_passed": true,
+  "all_three_branch_gradients_checked": true,
+  "optimizer_updates": 0,
+  "test_split_opened": false,
+  "full_exporter_compatibility_established": false
+}

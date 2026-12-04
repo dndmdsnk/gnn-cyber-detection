@@ -1,0 +1,19 @@
+{
+  "input_packets": 8685,
+  "csv_flow_rows": 922,
+  "csv_physical_lines": 923,
+  "csv_forward_packets": 5951,
+  "csv_backward_packets": 2565,
+  "csv_packet_total": 8516,
+  "packets_not_represented_in_csv": 169,
+  "independent_replay_exportable_flows": 922,
+  "independent_replay_omitted_singleton_flows": 169,
+  "omitted_packet_count": 169,
+  "expected_flow_records_missing": 0,
+  "unexpected_csv_flow_records": 0,
+  "all_flow_keys_times_and_packet_counts_match": true,
+  "scope": "Reviewed small filtered fixture; counting lifecycle only, not feature or model compatibility",
+  "model_inference_performed": false,
+  "full_exporter_compatibility_established": false,
+  "packet_accounting_passed": true
+}

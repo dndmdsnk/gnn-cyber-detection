@@ -1,0 +1,28 @@
+{
+  "status": "reference_selection_frozen",
+  "reference_count": 24,
+  "selection_seed": "reduced-52-independent-endpoint-selection-v1",
+  "strata": "4 endpoint pairs per TCP/UDP and duration group: under 1 second, 1 to under 60 seconds, 60 to 120 seconds",
+  "source_csv_sha256": "96f26aea87d513073769b48ce204c2921791149e1c6225f7db65a3fed7973820",
+  "feature_schema_sha256": "67dd573b910bf0d3e313cb8ada99f07618847b2a7bc1da473f8339527139ee61",
+  "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+  "selected_references_sha256": "376be69f695158ad9508bb7199939bbda841fbd040535c18b6228ae195538235",
+  "excluded_development_endpoint_pairs": 126,
+  "overlap_with_development_endpoints": 0,
+  "selection_counts": {
+    "original_records": 529918,
+    "eligible_6_under_1_second": 201703,
+    "previously_used_endpoint_records_excluded": 1303,
+    "eligible_6_1_to_under_60_seconds": 61711,
+    "eligible_6_60_to_120_seconds": 41856,
+    "eligible_17_60_to_120_seconds": 6525,
+    "eligible_17_1_to_under_60_seconds": 7558,
+    "eligible_17_under_1_second": 208930,
+    "ineligible_core": 15
+  },
+  "export_performed": false,
+  "model_inference_performed": false,
+  "full_exporter_compatibility_established": false,
+  "scope": "New endpoint pairs relative to the supplied 127 feature-selection reference records. Monday training data; not an ML holdout or proof of exclusion from every historical whole-day audit.",
+  "next_step": "Extract packets for these fixed endpoint pairs, preserve needed UDP context, inspect fragmentation, run frozen guard and compare retained features. Do not replace references based on results."
+}

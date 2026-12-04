@@ -1,0 +1,334 @@
+{
+  "capture_counts": {
+    "packets_scanned": 11551954
+  },
+  "selected_examples": [
+    {
+      "fixture": {
+        "original_record": 330343,
+        "export_record": 330427,
+        "key": [
+          17,
+          "192.168.10.12",
+          33230,
+          "255.255.255.255",
+          3289
+        ],
+        "start_us": 1499180811880972,
+        "end_us": 1499180811880990,
+        "fwd_packets": 13,
+        "bwd_packets": 0,
+        "original_fwd_bytes": 195,
+        "original_bwd_bytes": 0,
+        "export_fwd_bytes": 234,
+        "export_bwd_bytes": 0
+      },
+      "observed": {
+        "fwd_packets": 13,
+        "fwd_declared_payload": 195,
+        "fwd_captured_after_transport": 234,
+        "fwd_captured_beyond_ip_end": 39,
+        "truncated_packets": 0
+      },
+      "packet_counts_match": true,
+      "declared_payload_sums_match_original": true,
+      "captured_after_transport_sums_match_export": true,
+      "packet_evidence_usable": true
+    },
+    {
+      "fixture": {
+        "original_record": 315104,
+        "export_record": 315101,
+        "key": [
+          17,
+          "192.168.10.12",
+          40042,
+          "255.255.255.255",
+          3289
+        ],
+        "start_us": 1499180846146172,
+        "end_us": 1499180846146194,
+        "fwd_packets": 13,
+        "bwd_packets": 0,
+        "original_fwd_bytes": 195,
+        "original_bwd_bytes": 0,
+        "export_fwd_bytes": 234,
+        "export_bwd_bytes": 0
+      },
+      "observed": {
+        "fwd_packets": 13,
+        "fwd_declared_payload": 195,
+        "fwd_captured_after_transport": 234,
+        "fwd_captured_beyond_ip_end": 39,
+        "truncated_packets": 0
+      },
+      "packet_counts_match": true,
+      "declared_payload_sums_match_original": true,
+      "captured_after_transport_sums_match_export": true,
+      "packet_evidence_usable": true
+    },
+    {
+      "fixture": {
+        "original_record": 291185,
+        "export_record": 291224,
+        "key": [
+          17,
+          "192.168.10.12",
+          40183,
+          "255.255.255.255",
+          3289
+        ],
+        "start_us": 1499183568501380,
+        "end_us": 1499183568501398,
+        "fwd_packets": 13,
+        "bwd_packets": 0,
+        "original_fwd_bytes": 195,
+        "original_bwd_bytes": 0,
+        "export_fwd_bytes": 234,
+        "export_bwd_bytes": 0
+      },
+      "observed": {
+        "fwd_packets": 13,
+        "fwd_declared_payload": 195,
+        "fwd_captured_after_transport": 234,
+        "fwd_captured_beyond_ip_end": 39,
+        "truncated_packets": 0
+      },
+      "packet_counts_match": true,
+      "declared_payload_sums_match_original": true,
+      "captured_after_transport_sums_match_export": true,
+      "packet_evidence_usable": true
+    },
+    {
+      "fixture": {
+        "original_record": 261040,
+        "export_record": 261043,
+        "key": [
+          6,
+          "1.193.219.24",
+          443,
+          "192.168.10.17",
+          39089
+        ],
+        "start_us": 1499197016278116,
+        "end_us": 1499197016280825,
+        "fwd_packets": 2,
+        "bwd_packets": 1,
+        "original_fwd_bytes": 258,
+        "original_bwd_bytes": 0,
+        "export_fwd_bytes": 258,
+        "export_bwd_bytes": 6
+      },
+      "observed": {
+        "fwd_packets": 2,
+        "fwd_declared_payload": 258,
+        "fwd_captured_after_transport": 258,
+        "fwd_captured_beyond_ip_end": 0,
+        "truncated_packets": 0,
+        "bwd_packets": 1,
+        "bwd_declared_payload": 0,
+        "bwd_captured_after_transport": 6,
+        "bwd_captured_beyond_ip_end": 6
+      },
+      "packet_counts_match": true,
+      "declared_payload_sums_match_original": true,
+      "captured_after_transport_sums_match_export": true,
+      "packet_evidence_usable": true
+    },
+    {
+      "fixture": {
+        "original_record": 279402,
+        "export_record": 390171,
+        "key": [
+          6,
+          "1.193.219.24",
+          443,
+          "192.168.10.17",
+          39089
+        ],
+        "start_us": 1499197016280829,
+        "end_us": 1499197017108756,
+        "fwd_packets": 2,
+        "bwd_packets": 3,
+        "original_fwd_bytes": 258,
+        "original_bwd_bytes": 0,
+        "export_fwd_bytes": 258,
+        "export_bwd_bytes": 18
+      },
+      "observed": {
+        "fwd_packets": 2,
+        "fwd_declared_payload": 258,
+        "fwd_captured_after_transport": 258,
+        "fwd_captured_beyond_ip_end": 0,
+        "truncated_packets": 0,
+        "bwd_packets": 3,
+        "bwd_declared_payload": 0,
+        "bwd_captured_after_transport": 18,
+        "bwd_captured_beyond_ip_end": 18
+      },
+      "packet_counts_match": true,
+      "declared_payload_sums_match_original": true,
+      "captured_after_transport_sums_match_export": true,
+      "packet_evidence_usable": true
+    },
+    {
+      "fixture": {
+        "original_record": 316009,
+        "export_record": 289877,
+        "key": [
+          6,
+          "101.69.185.254",
+          443,
+          "192.168.10.14",
+          55213
+        ],
+        "start_us": 1499189310386387,
+        "end_us": 1499189317323180,
+        "fwd_packets": 4,
+        "bwd_packets": 1,
+        "original_fwd_bytes": 152,
+        "original_bwd_bytes": 0,
+        "export_fwd_bytes": 152,
+        "export_bwd_bytes": 6
+      },
+      "observed": {
+        "fwd_packets": 4,
+        "fwd_declared_payload": 152,
+        "fwd_captured_after_transport": 152,
+        "fwd_captured_beyond_ip_end": 0,
+        "truncated_packets": 0,
+        "bwd_packets": 1,
+        "bwd_declared_payload": 0,
+        "bwd_captured_after_transport": 6,
+        "bwd_captured_beyond_ip_end": 6
+      },
+      "packet_counts_match": true,
+      "declared_payload_sums_match_original": true,
+      "captured_after_transport_sums_match_export": true,
+      "packet_evidence_usable": true
+    },
+    {
+      "fixture": {
+        "original_record": 345579,
+        "export_record": 384749,
+        "key": [
+          6,
+          "1.9.56.9",
+          80,
+          "192.168.10.5",
+          55781
+        ],
+        "start_us": 1499178125154340,
+        "end_us": 1499178125154415,
+        "fwd_packets": 1,
+        "bwd_packets": 1,
+        "original_fwd_bytes": 0,
+        "original_bwd_bytes": 0,
+        "export_fwd_bytes": 6,
+        "export_bwd_bytes": 6
+      },
+      "observed": {
+        "fwd_packets": 1,
+        "fwd_declared_payload": 0,
+        "fwd_captured_after_transport": 6,
+        "fwd_captured_beyond_ip_end": 6,
+        "truncated_packets": 0,
+        "bwd_packets": 1,
+        "bwd_declared_payload": 0,
+        "bwd_captured_after_transport": 6,
+        "bwd_captured_beyond_ip_end": 6
+      },
+      "packet_counts_match": true,
+      "declared_payload_sums_match_original": true,
+      "captured_after_transport_sums_match_export": true,
+      "packet_evidence_usable": true
+    },
+    {
+      "fixture": {
+        "original_record": 361950,
+        "export_record": 388362,
+        "key": [
+          6,
+          "1.9.56.9",
+          80,
+          "192.168.10.9",
+          4091
+        ],
+        "start_us": 1499178608348633,
+        "end_us": 1499178608348772,
+        "fwd_packets": 1,
+        "bwd_packets": 1,
+        "original_fwd_bytes": 0,
+        "original_bwd_bytes": 0,
+        "export_fwd_bytes": 6,
+        "export_bwd_bytes": 6
+      },
+      "observed": {
+        "fwd_packets": 1,
+        "fwd_declared_payload": 0,
+        "fwd_captured_after_transport": 6,
+        "fwd_captured_beyond_ip_end": 6,
+        "truncated_packets": 0,
+        "bwd_packets": 1,
+        "bwd_declared_payload": 0,
+        "bwd_captured_after_transport": 6,
+        "bwd_captured_beyond_ip_end": 6
+      },
+      "packet_counts_match": true,
+      "declared_payload_sums_match_original": true,
+      "captured_after_transport_sums_match_export": true,
+      "packet_evidence_usable": true
+    },
+    {
+      "fixture": {
+        "original_record": 179463,
+        "export_record": 179461,
+        "key": [
+          6,
+          "101.69.185.254",
+          443,
+          "192.168.10.14",
+          55212
+        ],
+        "start_us": 1499189310451476,
+        "end_us": 1499189310768979,
+        "fwd_packets": 2,
+        "bwd_packets": 1,
+        "original_fwd_bytes": 38,
+        "original_bwd_bytes": 0,
+        "export_fwd_bytes": 44,
+        "export_bwd_bytes": 6
+      },
+      "observed": {
+        "fwd_packets": 2,
+        "fwd_declared_payload": 38,
+        "fwd_captured_after_transport": 44,
+        "fwd_captured_beyond_ip_end": 6,
+        "truncated_packets": 0,
+        "bwd_packets": 1,
+        "bwd_declared_payload": 0,
+        "bwd_captured_after_transport": 6,
+        "bwd_captured_beyond_ip_end": 6
+      },
+      "packet_counts_match": true,
+      "declared_payload_sums_match_original": true,
+      "captured_after_transport_sums_match_export": true,
+      "packet_evidence_usable": true
+    }
+  ],
+  "status": "selected_packet_length_inspection_complete",
+  "pcap": "D:\\gnn-cyber-detection\\data\\raw\\cicids2017\\pcap\\Tuesday-WorkingHours_compat.pcap",
+  "pcap_size": 10848634318,
+  "pcap_hash_recomputed": false,
+  "input_modified": false,
+  "model_inference_performed": false,
+  "exporter_modified": false,
+  "full_compatibility_established": false,
+  "limitations": [
+    "Selected examples only, not an all-flow compatibility test.",
+    "Uses export Unix start/last-seen bounds inclusively; original timestamp identity has not been independently validated.",
+    "Bytes beyond the IPv4 total-length boundary are observed trailing bytes; no blanket assumption is made that all are padding.",
+    "Fragments on any selected address pair mark all example conclusions unusable pending separate reassembly analysis.",
+    "No packet payload content is written to outputs."
+  ]
+}

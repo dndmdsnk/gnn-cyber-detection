@@ -1,0 +1,36 @@
+{
+  "status": "packet_policy_preparation_complete",
+  "policy": "ipv4_tcp_udp_unfragmented_v1",
+  "input_file": "D:\\gnn-cyber-detection\\tools\\CICFlowMeter_payload_candidate_v8\\fixtures\\padding_context.pcap",
+  "input_sha256": "e4b7f2e33963bb591d2e2a4b093ba634af236f8b523c40f6e35d6c97a8225cf7",
+  "output_file": "D:\\gnn-cyber-detection\\artifacts\\exporter_audit\\export_wrapper_20261203_230742_056860\\supported_capture_20261203_230742_059065\\supported_packets.pcap",
+  "output_sha256": "f7b0dbfeb50f2538320e479c2589f7d57811d6d1e5de144831a91834aa844ffd",
+  "input_packets": 11406,
+  "accepted_packets": 8685,
+  "excluded_packets": 2721,
+  "counts_by_reason": {
+    "accepted_tcp": 4517,
+    "unsupported_ether_type": 775,
+    "unsupported_ipv4_protocol": 36,
+    "accepted_udp": 4168,
+    "unsupported_ipv6": 1902,
+    "fragmented_ipv4": 8
+  },
+  "accounting_passed": true,
+  "input_modified": false,
+  "accepted_packet_bytes_and_timestamps_preserved": true,
+  "payload_lengths_rewritten": false,
+  "packet_checksums_validated": false,
+  "flow_completeness_guaranteed": false,
+  "exporter_run": false,
+  "model_inference_performed": false,
+  "model_inference_approved": false,
+  "full_exporter_compatibility_established": false,
+  "limitations": [
+    "Exclusion means unsupported or malformed, not benign or malicious.",
+    "IPv6, ICMP and other protocols are outside this initial packet policy.",
+    "No fragment reassembly. Filtering may remove parts of otherwise related communication; complete flows/windows are not guaranteed.",
+    "Passing this policy does not resolve historical payload/header differences or approve model inference.",
+    "IPv4 and transport checksums are not validated. Ethernet trailing bytes are preserved."
+  ]
+}

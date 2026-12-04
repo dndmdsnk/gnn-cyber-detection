@@ -1,0 +1,61 @@
+{
+  "candidate_statistics": {
+    "groups_visited": 134410,
+    "groups_without_counterpart": 3,
+    "unmatched_rows_without_exact_endpoint_packetcount_counterpart": 3,
+    "original_unmatched_without_interval_candidate": 135882,
+    "groups_examined": 134407,
+    "mutually_unique_exploratory_pairs": 1
+  },
+  "candidate_labels": {
+    "BENIGN": 1
+  },
+  "candidate_coverage_complete": true,
+  "total_candidate_groups": 134410,
+  "comparison_products_reserved": 147557,
+  "elapsed_seconds": 3.519,
+  "status": "candidate_scan_complete",
+  "source_audit_directory": "D:\\gnn-cyber-detection\\artifacts\\exporter_audit\\v7_tuesday_precision_v2_20261130_202750_114569",
+  "source_cache_sha256": "1359e10c6350fd7ba0e77df1e10a42ab424e42663e20177e2fcfdcd55d73008d",
+  "query_plans": {
+    "original": [
+      "SEARCH r USING INDEX rk (k=? AND side=?)",
+      "USE TEMP B-TREE FOR ORDER BY"
+    ],
+    "export": [
+      "SEARCH r USING INDEX rk (k=? AND side=?)",
+      "USE TEMP B-TREE FOR ORDER BY"
+    ]
+  },
+  "implementation_version": "cached_candidates_v2_indexed",
+  "source_precision_report_sha256": "07c41ce578e46c9d3b7fa4609f0f55027e475c2c64017f54a0ef2aa9846638eb",
+  "source_database_sha256": "2e09de70126cee03ae7fc0e1c4d599d353740aea9e151c5d55e557dd3e0dab38",
+  "strict_pair_classifications_from_prior_report": {
+    "within_original_feature_tolerance": 272906,
+    "remaining_differences": 402,
+    "rounding_consistent_interior": 34451,
+    "rounding_consistent_with_boundary": 258
+  },
+  "strict_pairs_recomputed": false,
+  "cache_provenance": "Schema and census checked against reviewed report; cache was not regenerated from original database.",
+  "max_group_product": 250000,
+  "max_comparisons": 10000000,
+  "max_seconds": 1800,
+  "input_modified": false,
+  "full_compatibility_established": false,
+  "model_inference_performed": false,
+  "limitations": [
+    "Scientific-notation intervals are a rounding hypothesis, not proof of historical serialization. Boundaries include either tie convention.",
+    "Only positive decimal exponents in explicit scientific notation are relaxed. Plain integer fields stay exact.",
+    "Exploratory matching keeps directed endpoints, protocol and packet counts exact. Duration and byte totals use original precision intervals.",
+    "Uniqueness checked against all rows in each assessed group; no greedy pairing, labels/timestamps/row order not used for matching.",
+    "Budget-skipped and large groups are explicitly unassessed. No claim of exhaustive matching when groups are skipped.",
+    "Candidate identity is not validated and candidate pairs do not replace strict benchmark pairs.",
+    "Packet-count precision loss, if present, is reported but not relaxed.",
+    "No packet extraction, timestamp alignment, model inference or preprocessing refit performed.",
+    "This scan reassesses all cached candidate groups, including the previously assessed groups.",
+    "Complete means all cached groups were handled within the stated matching rule; it does not validate flow identity or exporter compatibility.",
+    "The 402 strict-pair differences are not repaired by this scan.",
+    "Time budget is checked between groups; validation and final hashing are outside that budget."
+  ]
+}

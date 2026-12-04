@@ -1,0 +1,56 @@
+{
+  "status": "diagnostic_run_complete",
+  "export_exit_code": 0,
+  "events": [
+    {
+      "epoch_us": "1499083001708710",
+      "ip_offset": "14",
+      "transport_offset": "62",
+      "parsed_transport_header": "8",
+      "udp_branch": "true",
+      "ip_total": "56",
+      "available": "8",
+      "declared_transport_length": "58",
+      "captured_length": "70",
+      "ip_version_ihl": "69",
+      "ip_protocol": "1"
+    },
+    {
+      "epoch_us": "1499083003207582",
+      "ip_offset": "14",
+      "transport_offset": "62",
+      "parsed_transport_header": "8",
+      "udp_branch": "true",
+      "ip_total": "56",
+      "available": "8",
+      "declared_transport_length": "58",
+      "captured_length": "70",
+      "ip_version_ihl": "69",
+      "ip_protocol": "1"
+    },
+    {
+      "epoch_us": "1499083004707590",
+      "ip_offset": "14",
+      "transport_offset": "62",
+      "parsed_transport_header": "8",
+      "udp_branch": "true",
+      "ip_total": "56",
+      "available": "8",
+      "declared_transport_length": "58",
+      "captured_length": "70",
+      "ip_version_ihl": "69",
+      "ip_protocol": "1"
+    }
+  ],
+  "unsupported_marker_count": 3,
+  "fragment_fallback_count": 4,
+  "original_jar_sha256": "d6918ee8c29aec2185d50c656f38f9e58b756892fb31943d80791b0a07e2ef7d",
+  "diagnostic_jar_sha256": "57fc3424258fb7560402a2834ba9194fd93f07c2b000dea4064c39e21088feb2",
+  "fixture_sha256": "e4b7f2e33963bb591d2e2a4b093ba634af236f8b523c40f6e35d6c97a8225cf7",
+  "reader_source_sha256": "a563cc59585de5924689caa97a64fc92f2e4739af3021a1d0d788fa3f814d816",
+  "existing_artifacts_modified": false,
+  "model_inference_performed": false,
+  "full_capture_scanned": false,
+  "full_exporter_compatibility_established": false,
+  "scope": "Logging-only diagnostic; unsupported packet handling and all length calculations remain unchanged."
+}

@@ -1,0 +1,398 @@
+{
+  "status": "existing_outputs_collected_and_rechecked",
+  "candidate_jar_sha256": "26c2fe08fc3aa818190034fe706eb54f895c31949533f6864914d6f1559d4852",
+  "source_run": "D:\\gnn-cyber-detection\\artifacts\\exporter_audit\\v8_protocol_guard_20261203_164601_805760",
+  "monday_tasks": [
+    {
+      "task": "v5_failed_audit_regression",
+      "log_markers": {
+        "LEGACY_CONTEXT_MISSING": 0,
+        "PAYLOAD_EXPERIMENT_UNSUPPORTED_PACKET": 0,
+        "PAYLOAD_EXPERIMENT_FRAGMENT_FALLBACK": 0
+      },
+      "valid_result": true,
+      "reference_flows": 48,
+      "summary": {
+        "model_features_match": 35,
+        "unmatched": 13
+      },
+      "exact_75_feature_matches": 35
+    },
+    {
+      "task": "previous_udp_development",
+      "log_markers": {
+        "LEGACY_CONTEXT_MISSING": 0,
+        "PAYLOAD_EXPERIMENT_UNSUPPORTED_PACKET": 0,
+        "PAYLOAD_EXPERIMENT_FRAGMENT_FALLBACK": 0
+      },
+      "valid_result": true,
+      "reference_flows": 25,
+      "summary": {
+        "model_features_match": 25
+      },
+      "exact_75_feature_matches": 25
+    },
+    {
+      "task": "previous_short_tcp",
+      "log_markers": {
+        "LEGACY_CONTEXT_MISSING": 0,
+        "PAYLOAD_EXPERIMENT_UNSUPPORTED_PACKET": 0,
+        "PAYLOAD_EXPERIMENT_FRAGMENT_FALLBACK": 0
+      },
+      "valid_result": true,
+      "reference_flows": 2,
+      "summary": {
+        "unmatched": 2
+      },
+      "exact_75_feature_matches": 0
+    },
+    {
+      "task": "tcp_60537",
+      "log_markers": {
+        "LEGACY_CONTEXT_MISSING": 0,
+        "PAYLOAD_EXPERIMENT_UNSUPPORTED_PACKET": 0,
+        "PAYLOAD_EXPERIMENT_FRAGMENT_FALLBACK": 0
+      },
+      "valid_result": true,
+      "reference_flows": 1,
+      "summary": {
+        "unmatched": 1
+      },
+      "exact_75_feature_matches": 0
+    },
+    {
+      "task": "tcp_39778",
+      "log_markers": {
+        "LEGACY_CONTEXT_MISSING": 0,
+        "PAYLOAD_EXPERIMENT_UNSUPPORTED_PACKET": 0,
+        "PAYLOAD_EXPERIMENT_FRAGMENT_FALLBACK": 0
+      },
+      "valid_result": true,
+      "reference_flows": 1,
+      "summary": {
+        "model_features_match": 1
+      },
+      "exact_75_feature_matches": 1
+    },
+    {
+      "task": "v6_holdout_now_regression",
+      "log_markers": {
+        "LEGACY_CONTEXT_MISSING": 0,
+        "PAYLOAD_EXPERIMENT_UNSUPPORTED_PACKET": 0,
+        "PAYLOAD_EXPERIMENT_FRAGMENT_FALLBACK": 0
+      },
+      "valid_result": true,
+      "reference_flows": 48,
+      "summary": {
+        "model_features_match": 36,
+        "unmatched": 12
+      },
+      "exact_75_feature_matches": 36
+    },
+    {
+      "task": "udp_padding_development",
+      "log_markers": {
+        "LEGACY_CONTEXT_MISSING": 0,
+        "PAYLOAD_EXPERIMENT_UNSUPPORTED_PACKET": 0,
+        "PAYLOAD_EXPERIMENT_FRAGMENT_FALLBACK": 4
+      },
+      "valid_result": true,
+      "reference_flows": 2,
+      "summary": {
+        "unmatched": 2
+      },
+      "exact_75_feature_matches": 0
+    }
+  ],
+  "tuesday_examples": [
+    {
+      "original_record": 330343,
+      "log_markers": {
+        "LEGACY_CONTEXT_MISSING": 0,
+        "PAYLOAD_EXPERIMENT_UNSUPPORTED_PACKET": 0,
+        "PAYLOAD_EXPERIMENT_FRAGMENT_FALLBACK": 0
+      },
+      "expected": [
+        1499180811880972,
+        1499180811880990,
+        18,
+        13,
+        0,
+        195,
+        0
+      ],
+      "candidate_segments": [
+        [
+          1499180811880972,
+          1499180811880990,
+          18,
+          13,
+          0,
+          195,
+          0
+        ]
+      ],
+      "passed": true,
+      "full_feature_parity_tested": false
+    },
+    {
+      "original_record": 315104,
+      "log_markers": {
+        "LEGACY_CONTEXT_MISSING": 0,
+        "PAYLOAD_EXPERIMENT_UNSUPPORTED_PACKET": 0,
+        "PAYLOAD_EXPERIMENT_FRAGMENT_FALLBACK": 0
+      },
+      "expected": [
+        1499180846146172,
+        1499180846146194,
+        22,
+        13,
+        0,
+        195,
+        0
+      ],
+      "candidate_segments": [
+        [
+          1499180846146172,
+          1499180846146194,
+          22,
+          13,
+          0,
+          195,
+          0
+        ]
+      ],
+      "passed": true,
+      "full_feature_parity_tested": false
+    },
+    {
+      "original_record": 291185,
+      "log_markers": {
+        "LEGACY_CONTEXT_MISSING": 0,
+        "PAYLOAD_EXPERIMENT_UNSUPPORTED_PACKET": 0,
+        "PAYLOAD_EXPERIMENT_FRAGMENT_FALLBACK": 0
+      },
+      "expected": [
+        1499183568501380,
+        1499183568501398,
+        18,
+        13,
+        0,
+        195,
+        0
+      ],
+      "candidate_segments": [
+        [
+          1499183568501380,
+          1499183568501398,
+          18,
+          13,
+          0,
+          195,
+          0
+        ]
+      ],
+      "passed": true,
+      "full_feature_parity_tested": false
+    },
+    {
+      "original_record": 261040,
+      "log_markers": {
+        "LEGACY_CONTEXT_MISSING": 0,
+        "PAYLOAD_EXPERIMENT_UNSUPPORTED_PACKET": 0,
+        "PAYLOAD_EXPERIMENT_FRAGMENT_FALLBACK": 0
+      },
+      "expected": [
+        1499197016278116,
+        1499197016280825,
+        2709,
+        2,
+        1,
+        258,
+        0
+      ],
+      "candidate_segments": [
+        [
+          1499197016278116,
+          1499197016280825,
+          2709,
+          2,
+          1,
+          258,
+          0
+        ]
+      ],
+      "passed": true,
+      "full_feature_parity_tested": false
+    },
+    {
+      "original_record": 279402,
+      "log_markers": {
+        "LEGACY_CONTEXT_MISSING": 0,
+        "PAYLOAD_EXPERIMENT_UNSUPPORTED_PACKET": 0,
+        "PAYLOAD_EXPERIMENT_FRAGMENT_FALLBACK": 0
+      },
+      "expected": [
+        1499197016280829,
+        1499197017108756,
+        827927,
+        2,
+        3,
+        258,
+        0
+      ],
+      "candidate_segments": [
+        [
+          1499197016280829,
+          1499197017108756,
+          827927,
+          2,
+          3,
+          258,
+          0
+        ]
+      ],
+      "passed": true,
+      "full_feature_parity_tested": false
+    },
+    {
+      "original_record": 316009,
+      "log_markers": {
+        "LEGACY_CONTEXT_MISSING": 0,
+        "PAYLOAD_EXPERIMENT_UNSUPPORTED_PACKET": 0,
+        "PAYLOAD_EXPERIMENT_FRAGMENT_FALLBACK": 0
+      },
+      "expected": [
+        1499189310386387,
+        1499189317323180,
+        6936793,
+        4,
+        1,
+        152,
+        0
+      ],
+      "candidate_segments": [
+        [
+          1499189310386387,
+          1499189317323180,
+          6936793,
+          4,
+          1,
+          152,
+          0
+        ]
+      ],
+      "passed": true,
+      "full_feature_parity_tested": false
+    },
+    {
+      "original_record": 345579,
+      "log_markers": {
+        "LEGACY_CONTEXT_MISSING": 0,
+        "PAYLOAD_EXPERIMENT_UNSUPPORTED_PACKET": 0,
+        "PAYLOAD_EXPERIMENT_FRAGMENT_FALLBACK": 0
+      },
+      "expected": [
+        1499178125154340,
+        1499178125154415,
+        75,
+        1,
+        1,
+        0,
+        0
+      ],
+      "candidate_segments": [
+        [
+          1499178125154340,
+          1499178125154415,
+          75,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "passed": true,
+      "full_feature_parity_tested": false
+    },
+    {
+      "original_record": 361950,
+      "log_markers": {
+        "LEGACY_CONTEXT_MISSING": 0,
+        "PAYLOAD_EXPERIMENT_UNSUPPORTED_PACKET": 0,
+        "PAYLOAD_EXPERIMENT_FRAGMENT_FALLBACK": 0
+      },
+      "expected": [
+        1499178608348633,
+        1499178608348772,
+        139,
+        1,
+        1,
+        0,
+        0
+      ],
+      "candidate_segments": [
+        [
+          1499178608348633,
+          1499178608348772,
+          139,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "passed": true,
+      "full_feature_parity_tested": false
+    },
+    {
+      "original_record": 179463,
+      "log_markers": {
+        "LEGACY_CONTEXT_MISSING": 0,
+        "PAYLOAD_EXPERIMENT_UNSUPPORTED_PACKET": 0,
+        "PAYLOAD_EXPERIMENT_FRAGMENT_FALLBACK": 0
+      },
+      "expected": [
+        1499189310451476,
+        1499189310768979,
+        317503,
+        2,
+        1,
+        38,
+        0
+      ],
+      "candidate_segments": [
+        [
+          1499189310451476,
+          1499189310768979,
+          317503,
+          2,
+          1,
+          38,
+          0
+        ]
+      ],
+      "passed": true,
+      "full_feature_parity_tested": false
+    }
+  ],
+  "tuesday_core_matches": 9,
+  "icmp_quoted_udp_probe": {
+    "tcp_udp_rows": 0,
+    "total_rows": 1,
+    "log_markers": {
+      "LEGACY_CONTEXT_MISSING": 0,
+      "PAYLOAD_EXPERIMENT_UNSUPPORTED_PACKET": 0,
+      "PAYLOAD_EXPERIMENT_FRAGMENT_FALLBACK": 0
+    },
+    "passed": true,
+    "scope": "No TCP/UDP rows from the three quoted-UDP ICMP packets; no ICMP detection claim."
+  },
+  "full_exporter_compatibility_established": false,
+  "fragment_semantics_validated": false,
+  "model_inference_performed": false,
+  "candidate_rebuilt": false,
+  "pcap_scanned": false,
+  "native_exit_codes_recovered": false,
+  "note": "Checks recomputed from existing CSVs/logs. Original runner stopped at csv module name shadowing after exporting ICMP probe."
+}

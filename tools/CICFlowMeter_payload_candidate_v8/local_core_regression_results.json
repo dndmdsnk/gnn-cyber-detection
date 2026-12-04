@@ -1,0 +1,3636 @@
+[
+  {
+    "task": "v5_failed_audit_regression",
+    "comparison": {
+      "status": "v7_development_regression_complete",
+      "candidate_jar_sha256": "not_set",
+      "reference_flows": 48,
+      "summary": {
+        "model_features_match": 35,
+        "unmatched": 13
+      },
+      "by_protocol_and_duration": {
+        "6_under_1_second": {
+          "model_features_match": 3,
+          "unmatched": 5
+        },
+        "6_1_to_under_60_seconds": {
+          "unmatched": 5,
+          "model_features_match": 3
+        },
+        "6_60_to_120_seconds": {
+          "unmatched": 3,
+          "model_features_match": 5
+        },
+        "17_under_1_second": {
+          "model_features_match": 8
+        },
+        "17_1_to_under_60_seconds": {
+          "model_features_match": 8
+        },
+        "17_60_to_120_seconds": {
+          "model_features_match": 8
+        }
+      },
+      "counts": {
+        "native_csv_rows": 588
+      },
+      "records": [
+        {
+          "original_record": 235347,
+          "protocol": 6,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.16",
+            47626,
+            "23.194.140.72",
+            443
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "100144",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "63",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "139072",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499101894467684",
+          "candidate_end_epoch_us": "1499101895221454"
+        },
+        {
+          "original_record": 195633,
+          "protocol": 6,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.14",
+            54789,
+            "188.165.32.247",
+            443
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 191005,
+          "protocol": 6,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.14",
+            54408,
+            "129.146.12.101",
+            443
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 351246,
+          "protocol": 6,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "172.217.10.226",
+            443,
+            "192.168.10.19",
+            36904
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499109946120403",
+          "candidate_end_epoch_us": "1499109946120453"
+        },
+        {
+          "original_record": 348024,
+          "protocol": 6,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.25",
+            58137,
+            "172.217.10.226",
+            443
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499091293595324",
+          "candidate_end_epoch_us": "1499091293631993"
+        },
+        {
+          "original_record": 377161,
+          "protocol": 6,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.51",
+            39108,
+            "192.0.79.32",
+            443
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 200600,
+          "protocol": 6,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.25",
+            61192,
+            "93.184.215.245",
+            443
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 501941,
+          "protocol": 6,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "72.21.91.29",
+            80,
+            "192.168.10.9",
+            64227
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 136053,
+          "protocol": 6,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.5",
+            59246,
+            "64.147.131.201",
+            443
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 58945,
+          "protocol": 6,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.51",
+            54338,
+            "78.109.86.56",
+            80
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499088090656254",
+          "candidate_end_epoch_us": "1499088095973068"
+        },
+        {
+          "original_record": 79214,
+          "protocol": 6,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.16",
+            42386,
+            "104.19.194.102",
+            443
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 277805,
+          "protocol": 6,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.9",
+            6738,
+            "192.168.10.3",
+            135
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 69518,
+          "protocol": 6,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.51",
+            36210,
+            "52.21.27.87",
+            80
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499088693750608",
+          "candidate_end_epoch_us": "1499088699760919"
+        },
+        {
+          "original_record": 83729,
+          "protocol": 6,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.5",
+            55668,
+            "64.147.131.201",
+            443
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 22306,
+          "protocol": 6,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.5",
+            51779,
+            "52.15.54.115",
+            443
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 167508,
+          "protocol": 6,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.25",
+            53106,
+            "169.45.253.37",
+            443
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "2071",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "8",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "3300",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499095087767694",
+          "candidate_end_epoch_us": "1499095090233682"
+        },
+        {
+          "original_record": 303735,
+          "protocol": 6,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.14",
+            59278,
+            "129.146.12.99",
+            80
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 8423,
+          "protocol": 6,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.51",
+            36899,
+            "23.194.181.179",
+            443
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "27072",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "18",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "25114",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499084547138262",
+          "candidate_end_epoch_us": "1499084664177535"
+        },
+        {
+          "original_record": 188508,
+          "protocol": 6,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.12",
+            33760,
+            "98.139.225.35",
+            443
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "4958",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "9",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "13158",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499097120139216",
+          "candidate_end_epoch_us": "1499097181169689"
+        },
+        {
+          "original_record": 104344,
+          "protocol": 6,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.9",
+            2306,
+            "52.84.134.63",
+            443
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 60676,
+          "protocol": 6,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.51",
+            34987,
+            "72.249.192.56",
+            443
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "5241",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "9",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "69047",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499088088509388",
+          "candidate_end_epoch_us": "1499088203985037"
+        },
+        {
+          "original_record": 302126,
+          "protocol": 6,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.19",
+            33234,
+            "199.16.156.75",
+            443
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "5844",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "10",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "23615",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499109185140655",
+          "candidate_end_epoch_us": "1499109302624158"
+        },
+        {
+          "original_record": 287172,
+          "protocol": 6,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.8",
+            57126,
+            "54.235.110.123",
+            443
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 260587,
+          "protocol": 6,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.17",
+            49663,
+            "172.217.3.36",
+            443
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "1787",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "5",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "16132",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499104733151502",
+          "candidate_end_epoch_us": "1499104850768269"
+        },
+        {
+          "original_record": 345652,
+          "protocol": 17,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.25",
+            62851,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "336",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "4",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "14032",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499097503885972",
+          "candidate_end_epoch_us": "1499097503909916"
+        },
+        {
+          "original_record": 493328,
+          "protocol": 17,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.50",
+            36691,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "160",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "4",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "975609",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499103459728145",
+          "candidate_end_epoch_us": "1499103459728309"
+        },
+        {
+          "original_record": 235613,
+          "protocol": 17,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.3",
+            61768,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499100857132317",
+          "candidate_end_epoch_us": "1499100857162643"
+        },
+        {
+          "original_record": 29692,
+          "protocol": 17,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.3",
+            60248,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499085865308456",
+          "candidate_end_epoch_us": "1499085865332046"
+        },
+        {
+          "original_record": 479441,
+          "protocol": 17,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.19",
+            17625,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "724",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "4",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "556495",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499106912742263",
+          "candidate_end_epoch_us": "1499106912743564"
+        },
+        {
+          "original_record": 412306,
+          "protocol": 17,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.16",
+            44477,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "254",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "4",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "1372972",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499105257690097",
+          "candidate_end_epoch_us": "1499105257690282"
+        },
+        {
+          "original_record": 459415,
+          "protocol": 17,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.9",
+            61469,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "554",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "4",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "9020",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499100532825479",
+          "candidate_end_epoch_us": "1499100532886898"
+        },
+        {
+          "original_record": 413691,
+          "protocol": 17,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.19",
+            31653,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "826",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "4",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "2888111",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499091337883910",
+          "candidate_end_epoch_us": "1499091337884196"
+        },
+        {
+          "original_record": 63213,
+          "protocol": 17,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            62050,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499086118311487",
+          "candidate_end_epoch_us": "1499086172190766"
+        },
+        {
+          "original_record": 160897,
+          "protocol": 17,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            61484,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499093973694894",
+          "candidate_end_epoch_us": "1499093974756361"
+        },
+        {
+          "original_record": 219627,
+          "protocol": 17,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            60927,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499100354109246",
+          "candidate_end_epoch_us": "1499100394391682"
+        },
+        {
+          "original_record": 316421,
+          "protocol": 17,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            60779,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499110385300197",
+          "candidate_end_epoch_us": "1499110390270242"
+        },
+        {
+          "original_record": 461843,
+          "protocol": 17,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.5",
+            54421,
+            "172.217.6.194",
+            443
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "18054",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "36",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "31115",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499087377555117",
+          "candidate_end_epoch_us": "1499087398466616"
+        },
+        {
+          "original_record": 18223,
+          "protocol": 17,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            60823,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499084902184077",
+          "candidate_end_epoch_us": "1499084913977953"
+        },
+        {
+          "original_record": 483656,
+          "protocol": 17,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.9",
+            51680,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "238",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "4",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "15195",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499100578077313",
+          "candidate_end_epoch_us": "1499100585309769"
+        },
+        {
+          "original_record": 414449,
+          "protocol": 17,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.19",
+            54316,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499086056356878",
+          "candidate_end_epoch_us": "1499086070405468"
+        },
+        {
+          "original_record": 118333,
+          "protocol": 17,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            61523,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499090824017072",
+          "candidate_end_epoch_us": "1499090941479549"
+        },
+        {
+          "original_record": 328662,
+          "protocol": 17,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            60920,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499110313683752",
+          "candidate_end_epoch_us": "1499110392274180"
+        },
+        {
+          "original_record": 22594,
+          "protocol": 17,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.19",
+            123,
+            "69.165.222.176",
+            123
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499085700016618",
+          "candidate_end_epoch_us": "1499085766044867"
+        },
+        {
+          "original_record": 2861,
+          "protocol": 17,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.17",
+            123,
+            "152.2.133.52",
+            123
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499083897333048",
+          "candidate_end_epoch_us": "1499083964379294"
+        },
+        {
+          "original_record": 456048,
+          "protocol": 17,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            61250,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499111090407572",
+          "candidate_end_epoch_us": "1499111186545761"
+        },
+        {
+          "original_record": 252584,
+          "protocol": 17,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            62191,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499103276061685",
+          "candidate_end_epoch_us": "1499103348728446"
+        },
+        {
+          "original_record": 29590,
+          "protocol": 17,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            60992,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499084095025296",
+          "candidate_end_epoch_us": "1499084201819715"
+        },
+        {
+          "original_record": 26970,
+          "protocol": 17,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.50",
+            123,
+            "206.108.0.133",
+            123
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499085968363058",
+          "candidate_end_epoch_us": "1499086037369921"
+        }
+      ],
+      "rtol": 1e-06,
+      "atol": 1e-06,
+      "matching_rule": "Unique exact directed endpoints, protocol, duration, forward/backward packet counts and payload-byte totals. Headers and remaining features are excluded from matching. Unmatched and ambiguous cases are not successes.",
+      "limitations": [
+        "All 127 references are development regressions for V7, including the former V6 independent sample; they are not an independent V7 holdout.",
+        "Deterministic stratified engineering sample, not a statistically representative sample or ML holdout.",
+        "Only uniquely aligned flows can be compared; do not ignore unmatched or ambiguous cases.",
+        "No full capture/window parity, node aggregation, prediction, IPv6 or fragmentation validation."
+      ],
+      "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+      "preprocessing_refitted": false,
+      "separate_candidate_built": true,
+      "existing_exporter_modified": false,
+      "independent_validation": false,
+      "model_inference_performed": false,
+      "full_exporter_compatibility_established": false
+    }
+  },
+  {
+    "task": "previous_udp_development",
+    "comparison": {
+      "status": "v7_development_regression_complete",
+      "candidate_jar_sha256": "not_set",
+      "reference_flows": 25,
+      "summary": {
+        "model_features_match": 25
+      },
+      "by_protocol_and_duration": {
+        "17_60_to_120_seconds": {
+          "model_features_match": 8
+        },
+        "17_1_to_under_60_seconds": {
+          "model_features_match": 8
+        },
+        "17_under_1_second": {
+          "model_features_match": 8
+        },
+        "17_previous_development_anchor": {
+          "model_features_match": 1
+        }
+      },
+      "counts": {
+        "native_csv_rows": 452
+      },
+      "records": [
+        {
+          "original_record": 289,
+          "protocol": 17,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.17",
+            123,
+            "199.199.208.25",
+            123
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499083222332617",
+          "candidate_end_epoch_us": "1499083291382828"
+        },
+        {
+          "original_record": 8833,
+          "protocol": 17,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            60755,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499084382317921",
+          "candidate_end_epoch_us": "1499084490960185"
+        },
+        {
+          "original_record": 18151,
+          "protocol": 17,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            61357,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499084632075346",
+          "candidate_end_epoch_us": "1499084707019795"
+        },
+        {
+          "original_record": 39248,
+          "protocol": 17,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            61444,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499086713666530",
+          "candidate_end_epoch_us": "1499086736347235"
+        },
+        {
+          "original_record": 51174,
+          "protocol": 17,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            61571,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499086680802951",
+          "candidate_end_epoch_us": "1499086772826700"
+        },
+        {
+          "original_record": 74929,
+          "protocol": 17,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            60764,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499088521969168",
+          "candidate_end_epoch_us": "1499088536801660"
+        },
+        {
+          "original_record": 131752,
+          "protocol": 17,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.3",
+            60190,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499092373912735",
+          "candidate_end_epoch_us": "1499092374003014"
+        },
+        {
+          "original_record": 149451,
+          "protocol": 17,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            62536,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499092643437726",
+          "candidate_end_epoch_us": "1499092754495881"
+        },
+        {
+          "original_record": 217209,
+          "protocol": 17,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            60653,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499100203855990",
+          "candidate_end_epoch_us": "1499100266417199"
+        },
+        {
+          "original_record": 246523,
+          "protocol": 17,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            60993,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499099822683739",
+          "candidate_end_epoch_us": "1499099823738252"
+        },
+        {
+          "original_record": 307123,
+          "protocol": 17,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.14",
+            57398,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "368",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "6",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "1423",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499083958410515",
+          "candidate_end_epoch_us": "1499083958669068"
+        },
+        {
+          "original_record": 311818,
+          "protocol": 17,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.3",
+            61428,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499106483030640",
+          "candidate_end_epoch_us": "1499106483101330"
+        },
+        {
+          "original_record": 323248,
+          "protocol": 17,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            61812,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499110207880010",
+          "candidate_end_epoch_us": "1499110244883717"
+        },
+        {
+          "original_record": 326897,
+          "protocol": 17,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.5",
+            57807,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "416",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "4",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "2236559",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499099282747936",
+          "candidate_end_epoch_us": "1499099282748122"
+        },
+        {
+          "original_record": 327607,
+          "protocol": 17,
+          "duration_group": "previous_development_anchor",
+          "endpoints": [
+            "192.168.10.15",
+            55421,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "328",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "4",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "1802197",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499111214081570",
+          "candidate_end_epoch_us": "1499111334081535"
+        },
+        {
+          "original_record": 327983,
+          "protocol": 17,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.5",
+            49189,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "298",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "4",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "1980066",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499108923657462",
+          "candidate_end_epoch_us": "1499109009828742"
+        },
+        {
+          "original_record": 353090,
+          "protocol": 17,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.5",
+            60584,
+            "239.255.255.250",
+            1900
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "3016",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "17",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "9045",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499083859311409",
+          "candidate_end_epoch_us": "1499083862312991"
+        },
+        {
+          "original_record": 364868,
+          "protocol": 17,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.15",
+            51338,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "339",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "4",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "1904494",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499111341496715",
+          "candidate_end_epoch_us": "1499111362082541"
+        },
+        {
+          "original_record": 378929,
+          "protocol": 17,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            61692,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499110286056256",
+          "candidate_end_epoch_us": "1499110288021002"
+        },
+        {
+          "original_record": 382426,
+          "protocol": 17,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.14",
+            63331,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "284",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "4",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "3670",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499108753828521",
+          "candidate_end_epoch_us": "1499108753905905"
+        },
+        {
+          "original_record": 400623,
+          "protocol": 17,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.17",
+            45013,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "358",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "4",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "1570175",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499099714438602",
+          "candidate_end_epoch_us": "1499099714438830"
+        },
+        {
+          "original_record": 430088,
+          "protocol": 17,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            60442,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499111090481566",
+          "candidate_end_epoch_us": "1499111187588322"
+        },
+        {
+          "original_record": 430543,
+          "protocol": 17,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.5",
+            59607,
+            "172.217.10.33",
+            443
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "114239",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "134",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "96129",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499085544242790",
+          "candidate_end_epoch_us": "1499085562128346"
+        },
+        {
+          "original_record": 451650,
+          "protocol": 17,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.5",
+            55473,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "284",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "4",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "5888",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499089795736473",
+          "candidate_end_epoch_us": "1499089795784706"
+        },
+        {
+          "original_record": 467625,
+          "protocol": 17,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.15",
+            61971,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "316",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "4",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "1511961",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499111083124774",
+          "candidate_end_epoch_us": "1499111083124983"
+        }
+      ],
+      "rtol": 1e-06,
+      "atol": 1e-06,
+      "matching_rule": "Unique exact directed endpoints, protocol, duration, forward/backward packet counts and payload-byte totals. Headers and remaining features are excluded from matching. Unmatched and ambiguous cases are not successes.",
+      "limitations": [
+        "All 127 references are development regressions for V7, including the former V6 independent sample; they are not an independent V7 holdout.",
+        "Deterministic stratified engineering sample, not a statistically representative sample or ML holdout.",
+        "Only uniquely aligned flows can be compared; do not ignore unmatched or ambiguous cases.",
+        "No full capture/window parity, node aggregation, prediction, IPv6 or fragmentation validation."
+      ],
+      "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+      "preprocessing_refitted": false,
+      "separate_candidate_built": true,
+      "existing_exporter_modified": false,
+      "independent_validation": false,
+      "model_inference_performed": false,
+      "full_exporter_compatibility_established": false
+    }
+  },
+  {
+    "task": "previous_short_tcp",
+    "comparison": {
+      "status": "v7_development_regression_complete",
+      "candidate_jar_sha256": "not_set",
+      "reference_flows": 2,
+      "summary": {
+        "unmatched": 2
+      },
+      "by_protocol_and_duration": {
+        "6_short_tcp_development": {
+          "unmatched": 2
+        }
+      },
+      "counts": {
+        "native_csv_rows": 2
+      },
+      "records": [
+        {
+          "original_record": 9,
+          "protocol": 6,
+          "duration_group": "short_tcp_development",
+          "endpoints": [
+            "192.168.10.9",
+            1031,
+            "192.168.10.3",
+            88
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 426718,
+          "protocol": 6,
+          "duration_group": "short_tcp_development",
+          "endpoints": [
+            "192.168.10.9",
+            1031,
+            "192.168.10.3",
+            88
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        }
+      ],
+      "rtol": 1e-06,
+      "atol": 1e-06,
+      "matching_rule": "Unique exact directed endpoints, protocol, duration, forward/backward packet counts and payload-byte totals. Headers and remaining features are excluded from matching. Unmatched and ambiguous cases are not successes.",
+      "limitations": [
+        "All 127 references are development regressions for V7, including the former V6 independent sample; they are not an independent V7 holdout.",
+        "Deterministic stratified engineering sample, not a statistically representative sample or ML holdout.",
+        "Only uniquely aligned flows can be compared; do not ignore unmatched or ambiguous cases.",
+        "No full capture/window parity, node aggregation, prediction, IPv6 or fragmentation validation."
+      ],
+      "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+      "preprocessing_refitted": false,
+      "separate_candidate_built": true,
+      "existing_exporter_modified": false,
+      "independent_validation": false,
+      "model_inference_performed": false,
+      "full_exporter_compatibility_established": false
+    }
+  },
+  {
+    "task": "tcp_60537",
+    "comparison": {
+      "status": "v7_development_regression_complete",
+      "candidate_jar_sha256": "not_set",
+      "reference_flows": 1,
+      "summary": {
+        "unmatched": 1
+      },
+      "by_protocol_and_duration": {
+        "6_long_tcp_development": {
+          "unmatched": 1
+        }
+      },
+      "counts": {
+        "native_csv_rows": 12
+      },
+      "records": [
+        {
+          "original_record": 170343,
+          "protocol": 6,
+          "duration_group": "long_tcp_development",
+          "endpoints": [
+            "192.168.10.19",
+            60537,
+            "212.77.101.100",
+            443
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        }
+      ],
+      "rtol": 1e-06,
+      "atol": 1e-06,
+      "matching_rule": "Unique exact directed endpoints, protocol, duration, forward/backward packet counts and payload-byte totals. Headers and remaining features are excluded from matching. Unmatched and ambiguous cases are not successes.",
+      "limitations": [
+        "All 127 references are development regressions for V7, including the former V6 independent sample; they are not an independent V7 holdout.",
+        "Deterministic stratified engineering sample, not a statistically representative sample or ML holdout.",
+        "Only uniquely aligned flows can be compared; do not ignore unmatched or ambiguous cases.",
+        "No full capture/window parity, node aggregation, prediction, IPv6 or fragmentation validation."
+      ],
+      "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+      "preprocessing_refitted": false,
+      "separate_candidate_built": true,
+      "existing_exporter_modified": false,
+      "independent_validation": false,
+      "model_inference_performed": false,
+      "full_exporter_compatibility_established": false
+    }
+  },
+  {
+    "task": "tcp_39778",
+    "comparison": {
+      "status": "v7_development_regression_complete",
+      "candidate_jar_sha256": "not_set",
+      "reference_flows": 1,
+      "summary": {
+        "model_features_match": 1
+      },
+      "by_protocol_and_duration": {
+        "6_long_tcp_development": {
+          "model_features_match": 1
+        }
+      },
+      "counts": {
+        "native_csv_rows": 10
+      },
+      "records": [
+        {
+          "original_record": 254659,
+          "protocol": 6,
+          "duration_group": "long_tcp_development",
+          "endpoints": [
+            "192.168.10.17",
+            39778,
+            "93.184.216.172",
+            443
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499104017830149",
+          "candidate_end_epoch_us": "1499104137830124"
+        }
+      ],
+      "rtol": 1e-06,
+      "atol": 1e-06,
+      "matching_rule": "Unique exact directed endpoints, protocol, duration, forward/backward packet counts and payload-byte totals. Headers and remaining features are excluded from matching. Unmatched and ambiguous cases are not successes.",
+      "limitations": [
+        "All 127 references are development regressions for V7, including the former V6 independent sample; they are not an independent V7 holdout.",
+        "Deterministic stratified engineering sample, not a statistically representative sample or ML holdout.",
+        "Only uniquely aligned flows can be compared; do not ignore unmatched or ambiguous cases.",
+        "No full capture/window parity, node aggregation, prediction, IPv6 or fragmentation validation."
+      ],
+      "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+      "preprocessing_refitted": false,
+      "separate_candidate_built": true,
+      "existing_exporter_modified": false,
+      "independent_validation": false,
+      "model_inference_performed": false,
+      "full_exporter_compatibility_established": false
+    }
+  },
+  {
+    "task": "v6_holdout_now_regression",
+    "comparison": {
+      "status": "v7_development_regression_complete",
+      "candidate_jar_sha256": "not_set",
+      "reference_flows": 48,
+      "summary": {
+        "model_features_match": 36,
+        "unmatched": 12
+      },
+      "by_protocol_and_duration": {
+        "6_under_1_second": {
+          "model_features_match": 4,
+          "unmatched": 4
+        },
+        "6_1_to_under_60_seconds": {
+          "unmatched": 5,
+          "model_features_match": 3
+        },
+        "6_60_to_120_seconds": {
+          "model_features_match": 5,
+          "unmatched": 3
+        },
+        "17_under_1_second": {
+          "model_features_match": 8
+        },
+        "17_1_to_under_60_seconds": {
+          "model_features_match": 8
+        },
+        "17_60_to_120_seconds": {
+          "model_features_match": 8
+        }
+      },
+      "counts": {
+        "native_csv_rows": 452
+      },
+      "records": [
+        {
+          "original_record": 134536,
+          "protocol": 6,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "52.84.145.18",
+            443,
+            "192.168.10.25",
+            62600
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499092989894936",
+          "candidate_end_epoch_us": "1499092989895100"
+        },
+        {
+          "original_record": 117109,
+          "protocol": 6,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.25",
+            59802,
+            "104.16.27.92",
+            443
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 159937,
+          "protocol": 6,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.17",
+            55124,
+            "178.172.160.2",
+            443
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "48491",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "30",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "82412",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499094480859841",
+          "candidate_end_epoch_us": "1499094481595093"
+        },
+        {
+          "original_record": 370990,
+          "protocol": 6,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.51",
+            37636,
+            "212.95.74.42",
+            80
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499088214100569",
+          "candidate_end_epoch_us": "1499088214218273"
+        },
+        {
+          "original_record": 48200,
+          "protocol": 6,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "151.101.193.34",
+            443,
+            "192.168.10.19",
+            60047
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499087293988793",
+          "candidate_end_epoch_us": "1499087293988841"
+        },
+        {
+          "original_record": 263357,
+          "protocol": 6,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.5",
+            49509,
+            "178.255.83.1",
+            80
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 102534,
+          "protocol": 6,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.8",
+            51457,
+            "125.212.216.123",
+            443
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 45172,
+          "protocol": 6,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.5",
+            52901,
+            "162.208.22.34",
+            443
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 140920,
+          "protocol": 6,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.8",
+            52525,
+            "64.210.147.100",
+            80
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 97165,
+          "protocol": 6,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.8",
+            50608,
+            "207.244.76.83",
+            80
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 125186,
+          "protocol": 6,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.5",
+            58005,
+            "209.48.71.250",
+            443
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 174327,
+          "protocol": 6,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.51",
+            46449,
+            "192.168.10.50",
+            22
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "9618",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "50",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "30201",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499095717711349",
+          "candidate_end_epoch_us": "1499095719026474"
+        },
+        {
+          "original_record": 217142,
+          "protocol": 6,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.16",
+            54334,
+            "68.67.178.110",
+            443
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "9043",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "9",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "93590",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499100355318975",
+          "candidate_end_epoch_us": "1499100365447982"
+        },
+        {
+          "original_record": 135062,
+          "protocol": 6,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.5",
+            59214,
+            "64.147.131.201",
+            443
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 305044,
+          "protocol": 6,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.12",
+            59726,
+            "104.88.54.24",
+            443
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499109664195988",
+          "candidate_end_epoch_us": "1499109668429319"
+        },
+        {
+          "original_record": 158043,
+          "protocol": 6,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.5",
+            61483,
+            "107.154.133.27",
+            443
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 409,
+          "protocol": 6,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.12",
+            36258,
+            "54.192.37.41",
+            443
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "10413",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "10",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "54555",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499083335860393",
+          "candidate_end_epoch_us": "1499083455328746"
+        },
+        {
+          "original_record": 275801,
+          "protocol": 6,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.14",
+            58258,
+            "107.167.184.173",
+            443
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 40873,
+          "protocol": 6,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.16",
+            43014,
+            "104.88.89.135",
+            443
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "1516",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "5",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "2533",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499086781928785",
+          "candidate_end_epoch_us": "1499086897801873"
+        },
+        {
+          "original_record": 261915,
+          "protocol": 6,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.19",
+            39699,
+            "54.192.36.71",
+            80
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499104889802615",
+          "candidate_end_epoch_us": "1499105005105101"
+        },
+        {
+          "original_record": 22917,
+          "protocol": 6,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.25",
+            49762,
+            "23.36.34.44",
+            443
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "5397",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "7",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "9458",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499085788257580",
+          "candidate_end_epoch_us": "1499085849165323"
+        },
+        {
+          "original_record": 216221,
+          "protocol": 6,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.8",
+            53738,
+            "34.225.90.101",
+            443
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 286479,
+          "protocol": 6,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.12",
+            52472,
+            "23.50.75.27",
+            80
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499107830706229",
+          "candidate_end_epoch_us": "1499107896457263"
+        },
+        {
+          "original_record": 227470,
+          "protocol": 6,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.8",
+            54299,
+            "151.101.20.249",
+            443
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 63222,
+          "protocol": 17,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.3",
+            60735,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499087190144695",
+          "candidate_end_epoch_us": "1499087190170373"
+        },
+        {
+          "original_record": 380874,
+          "protocol": 17,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.19",
+            17880,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "228",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "4",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "1381818",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499111555332939",
+          "candidate_end_epoch_us": "1499111555333104"
+        },
+        {
+          "original_record": 424247,
+          "protocol": 17,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.51",
+            34280,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "460",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "4",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "2129629",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499092569282880",
+          "candidate_end_epoch_us": "1499092569283096"
+        },
+        {
+          "original_record": 380813,
+          "protocol": 17,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.12",
+            8721,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "172",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "4",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "5528",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499099872810024",
+          "candidate_end_epoch_us": "1499099872841134"
+        },
+        {
+          "original_record": 501379,
+          "protocol": 17,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.16",
+            59587,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "248",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "4",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "1995",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499093822625835",
+          "candidate_end_epoch_us": "1499093822750137"
+        },
+        {
+          "original_record": 505299,
+          "protocol": 17,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.16",
+            5396,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "244",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "4",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "233940",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499096729628159",
+          "candidate_end_epoch_us": "1499096729629202"
+        },
+        {
+          "original_record": 509713,
+          "protocol": 17,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.19",
+            32425,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "236",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "4",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "1113207",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499106505228807",
+          "candidate_end_epoch_us": "1499106505229019"
+        },
+        {
+          "original_record": 364025,
+          "protocol": 17,
+          "duration_group": "under_1_second",
+          "endpoints": [
+            "192.168.10.14",
+            57688,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "224",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "4",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "7227",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499083622141302",
+          "candidate_end_epoch_us": "1499083622172295"
+        },
+        {
+          "original_record": 120425,
+          "protocol": 17,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            60581,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499088586170292",
+          "candidate_end_epoch_us": "1499088638204036"
+        },
+        {
+          "original_record": 223927,
+          "protocol": 17,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            62435,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499100526483370",
+          "candidate_end_epoch_us": "1499100582387373"
+        },
+        {
+          "original_record": 28497,
+          "protocol": 17,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            60889,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499085951481266",
+          "candidate_end_epoch_us": "1499085960505965"
+        },
+        {
+          "original_record": 221350,
+          "protocol": 17,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.9",
+            64876,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "320",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "4",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "10367",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499085947460393",
+          "candidate_end_epoch_us": "1499085950258372"
+        },
+        {
+          "original_record": 476635,
+          "protocol": 17,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.5",
+            59000,
+            "172.217.12.168",
+            443
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "21434",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "31",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "208615",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499094014210416",
+          "candidate_end_epoch_us": "1499094029273306"
+        },
+        {
+          "original_record": 77186,
+          "protocol": 17,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            60369,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499088534429708",
+          "candidate_end_epoch_us": "1499088535725014"
+        },
+        {
+          "original_record": 307638,
+          "protocol": 17,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            61752,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499109810062054",
+          "candidate_end_epoch_us": "1499109830659036"
+        },
+        {
+          "original_record": 350453,
+          "protocol": 17,
+          "duration_group": "1_to_under_60_seconds",
+          "endpoints": [
+            "192.168.10.19",
+            32150,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499085925661695",
+          "candidate_end_epoch_us": "1499085943344746"
+        },
+        {
+          "original_record": 119851,
+          "protocol": 17,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            60375,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499091225795124",
+          "candidate_end_epoch_us": "1499091324702261"
+        },
+        {
+          "original_record": 56341,
+          "protocol": 17,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            60284,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499087192150826",
+          "candidate_end_epoch_us": "1499087278648488"
+        },
+        {
+          "original_record": 33627,
+          "protocol": 17,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.9",
+            52885,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "238",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "4",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "8966",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499085957629482",
+          "candidate_end_epoch_us": "1499086066321962"
+        },
+        {
+          "original_record": 213008,
+          "protocol": 17,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            61440,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499099815466154",
+          "candidate_end_epoch_us": "1499099900797422"
+        },
+        {
+          "original_record": 290926,
+          "protocol": 17,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.5",
+            56471,
+            "192.168.10.3",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "467",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "5",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "29814",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499108078009010",
+          "candidate_end_epoch_us": "1499108168250360"
+        },
+        {
+          "original_record": 280599,
+          "protocol": 17,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.3",
+            60933,
+            "192.168.10.1",
+            53
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499106443524554",
+          "candidate_end_epoch_us": "1499106534971825"
+        },
+        {
+          "original_record": 6721,
+          "protocol": 17,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.19",
+            123,
+            "159.203.158.197",
+            123
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [],
+          "candidate_start_epoch_us": "1499084324218540",
+          "candidate_end_epoch_us": "1499084392242007"
+        },
+        {
+          "original_record": 2811,
+          "protocol": 17,
+          "duration_group": "60_to_120_seconds",
+          "endpoints": [
+            "192.168.10.9",
+            137,
+            "192.168.10.3",
+            137
+          ],
+          "matching_segments": 1,
+          "status": "model_features_match",
+          "feature_count": 75,
+          "exactly_equal_float32_features": 75,
+          "differences_beyond_tolerance": [],
+          "maximum_absolute_difference": 0.0,
+          "numeric_mismatches": [
+            {
+              "field": "Bwd Avg Bytes/Bulk",
+              "original_column_position": 66,
+              "original": "0",
+              "candidate": "473",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Packets/Bulk",
+              "original_column_position": 67,
+              "original": "0",
+              "candidate": "8",
+              "matches": false
+            },
+            {
+              "field": "Bwd Avg Bulk Rate",
+              "original_column_position": 68,
+              "original": "0",
+              "candidate": "14073",
+              "matches": false
+            }
+          ],
+          "candidate_start_epoch_us": "1499082997897192",
+          "candidate_end_epoch_us": "1499083080965600"
+        }
+      ],
+      "rtol": 1e-06,
+      "atol": 1e-06,
+      "matching_rule": "Unique exact directed endpoints, protocol, duration, forward/backward packet counts and payload-byte totals. Headers and remaining features are excluded from matching. Unmatched and ambiguous cases are not successes.",
+      "limitations": [
+        "All 127 references are development regressions for V7, including the former V6 independent sample; they are not an independent V7 holdout.",
+        "Deterministic stratified engineering sample, not a statistically representative sample or ML holdout.",
+        "Only uniquely aligned flows can be compared; do not ignore unmatched or ambiguous cases.",
+        "No full capture/window parity, node aggregation, prediction, IPv6 or fragmentation validation."
+      ],
+      "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+      "preprocessing_refitted": false,
+      "separate_candidate_built": true,
+      "existing_exporter_modified": false,
+      "independent_validation": false,
+      "model_inference_performed": false,
+      "full_exporter_compatibility_established": false
+    }
+  },
+  {
+    "task": "udp_padding_development",
+    "comparison": {
+      "status": "v7_development_regression_complete",
+      "candidate_jar_sha256": "not_set",
+      "reference_flows": 2,
+      "summary": {
+        "unmatched": 2
+      },
+      "by_protocol_and_duration": {
+        "17_padding_development": {
+          "unmatched": 2
+        }
+      },
+      "counts": {
+        "native_csv_rows": 922
+      },
+      "records": [
+        {
+          "original_record": 364,
+          "protocol": 17,
+          "duration_group": "padding_development",
+          "endpoints": [
+            "192.168.10.12",
+            8612,
+            "192.168.10.255",
+            8612
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        },
+        {
+          "original_record": 346263,
+          "protocol": 17,
+          "duration_group": "padding_development",
+          "endpoints": [
+            "192.168.10.12",
+            33241,
+            "255.255.255.255",
+            3289
+          ],
+          "matching_segments": 0,
+          "status": "unmatched",
+          "candidate_start_end_us": []
+        }
+      ],
+      "rtol": 1e-06,
+      "atol": 1e-06,
+      "matching_rule": "Unique exact directed endpoints, protocol, duration, forward/backward packet counts and payload-byte totals. Headers and remaining features are excluded from matching. Unmatched and ambiguous cases are not successes.",
+      "limitations": [
+        "All 127 references are development regressions for V7, including the former V6 independent sample; they are not an independent V7 holdout.",
+        "Deterministic stratified engineering sample, not a statistically representative sample or ML holdout.",
+        "Only uniquely aligned flows can be compared; do not ignore unmatched or ambiguous cases.",
+        "No full capture/window parity, node aggregation, prediction, IPv6 or fragmentation validation."
+      ],
+      "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+      "preprocessing_refitted": false,
+      "separate_candidate_built": true,
+      "existing_exporter_modified": false,
+      "independent_validation": false,
+      "model_inference_performed": false,
+      "full_exporter_compatibility_established": false
+    }
+  }
+]

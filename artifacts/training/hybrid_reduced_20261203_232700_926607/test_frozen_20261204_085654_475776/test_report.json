@@ -1,0 +1,70 @@
+{
+  "model_type": "hybrid_gnn_reduced",
+  "checkpoint_epoch": 7,
+  "checkpoint_sha256": "d2d91025ddb0e31cac034730c2aa638d4c95321e39bb003dbba34dfb42e2a8a4",
+  "feature_schema_sha256": "67dd573b910bf0d3e313cb8ada99f07618847b2a7bc1da473f8339527139ee61",
+  "evaluation_split": "test",
+  "threshold_selection_split": "validation",
+  "rows": 703198,
+  "attack_rows": 288923,
+  "graphs": 97,
+  "average_precision": 0.9209551237158576,
+  "roc_auc": 0.9545095447648684,
+  "selected": {
+    "threshold": 0.9845188856124878,
+    "precision": 0.9142341879976335,
+    "recall": 0.44391412244784945,
+    "f1": 0.5976393949842969,
+    "false_positive_rate": 0.029043509745941706,
+    "predicted_attack_flows": 140289,
+    "confusion_matrix": [
+      [
+        402243,
+        12032
+      ],
+      [
+        160666,
+        128257
+      ]
+    ],
+    "confusion_matrix_layout": "[[TN, FP], [FN, TP]]",
+    "per_original_label": {
+      "BENIGN": {
+        "rows": 414275,
+        "flagged_as_attack": 12032,
+        "not_flagged": 402243,
+        "false_positive_rate": 0.029043509745941706
+      },
+      "Bot": {
+        "rows": 1966,
+        "flagged_as_attack": 0,
+        "not_flagged": 1966,
+        "recall": 0.0
+      },
+      "DDoS": {
+        "rows": 128027,
+        "flagged_as_attack": 128024,
+        "not_flagged": 3,
+        "recall": 0.999976567442805
+      },
+      "PortScan": {
+        "rows": 158930,
+        "flagged_as_attack": 233,
+        "not_flagged": 158697,
+        "recall": 0.001466054237714717
+      }
+    }
+  },
+  "decision_policy_sha256": "270b2483e8280b118a897df1155fba85e98b9e44be29f84c027fba58c306c575",
+  "graph_manifest_sha256": "7c63e5b8852d7e47685c71ef816cd05207922d0950042753632f039583944748",
+  "device": "cuda",
+  "threshold_tuned_on_test": false,
+  "optimizer_updates": 0,
+  "preprocessing_refitted": false,
+  "full_exporter_compatibility_established": false,
+  "live_deployment_validated": false,
+  "evaluation_note": "Friday split previously used for the original baseline; this is a model comparison on that same split.",
+  "score_file": "test_scores.npz",
+  "test_scores_sha256": "80836b912d63f462e2e18a0a0bdbe22683878f0d50b38e5190b821978cdbd18c",
+  "evaluation_script_sha256": "1aafdc573b8a0b15479cb486d84d3995b958332eca2af7c0af77fe0116fa7672"
+}

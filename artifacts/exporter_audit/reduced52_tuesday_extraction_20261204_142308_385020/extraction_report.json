@@ -1,0 +1,124 @@
+{
+  "status": "extraction_complete",
+  "source_sha256": "6a1477e2a74e19705fb954714d5cc77a2b7e641e15a04f444015bbc9bf014ca2",
+  "fixture_sha256": "0aa0a11ebd8e598cdc06b2de244a367a8d1c140566c0f6b46e0a466db3761237",
+  "endpoint_packet_counts": [
+    {
+      "reference_index": 0,
+      "packets": 70
+    },
+    {
+      "reference_index": 1,
+      "packets": 28
+    },
+    {
+      "reference_index": 2,
+      "packets": 230
+    },
+    {
+      "reference_index": 3,
+      "packets": 47
+    },
+    {
+      "reference_index": 4,
+      "packets": 26
+    },
+    {
+      "reference_index": 5,
+      "packets": 11
+    },
+    {
+      "reference_index": 6,
+      "packets": 16
+    },
+    {
+      "reference_index": 7,
+      "packets": 21
+    },
+    {
+      "reference_index": 8,
+      "packets": 35
+    },
+    {
+      "reference_index": 9,
+      "packets": 35
+    },
+    {
+      "reference_index": 10,
+      "packets": 32
+    },
+    {
+      "reference_index": 11,
+      "packets": 53
+    },
+    {
+      "reference_index": 12,
+      "packets": 56
+    },
+    {
+      "reference_index": 13,
+      "packets": 68
+    },
+    {
+      "reference_index": 14,
+      "packets": 8
+    },
+    {
+      "reference_index": 15,
+      "packets": 262
+    },
+    {
+      "reference_index": 16,
+      "packets": 54
+    },
+    {
+      "reference_index": 17,
+      "packets": 60
+    },
+    {
+      "reference_index": 18,
+      "packets": 58
+    },
+    {
+      "reference_index": 19,
+      "packets": 62
+    },
+    {
+      "reference_index": 20,
+      "packets": 260
+    },
+    {
+      "reference_index": 21,
+      "packets": 202
+    },
+    {
+      "reference_index": 22,
+      "packets": 64
+    },
+    {
+      "reference_index": 23,
+      "packets": 56
+    }
+  ],
+  "counts": {
+    "scanned_packets": 11551954,
+    "non_ipv4": 82218,
+    "ipv4_tcp": 10710230,
+    "ipv4_udp": 758490,
+    "fragmented_ipv4_skipped": 532,
+    "other_ipv4_protocol": 484,
+    "additional_context_tcp_packets": 1089,
+    "selected_udp_packets": 1210,
+    "selected_tcp_packets": 604
+  },
+  "packet_bytes_modified": false,
+  "packet_order_preserved": true,
+  "scope": "Unfragmented packets for 24 fixed endpoint pairs plus preceding IPv4 TCP context. Fragment involvement blocks export eligibility; not a complete graph window.",
+  "selected_reference_sha256": "a21caf1d7130aff8c2af04c117a617787df832e410b86e87b7a99dfc5997c032",
+  "reference_count": 24,
+  "export_eligible": true,
+  "exporter_run": false,
+  "model_inference_performed": false,
+  "full_exporter_compatibility_established": false,
+  "fixture_file": "endpoint_context.pcap"
+}

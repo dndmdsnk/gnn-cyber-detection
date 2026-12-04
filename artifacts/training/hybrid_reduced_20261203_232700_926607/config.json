@@ -1,0 +1,30 @@
+{
+  "experiment": "hybrid_without_payload_features_v1",
+  "source_sha256": {
+    "train_reduced_hybrid.py": "ebabf4898017c465ff46746bb5191e36e170be67fbb856d58bdbf2aa19a4ced8",
+    "hybrid_gnn.py": "8330776c710bb1e75ace376a760f807aedfb39489d011ede2c2c8e52cb5c8a15",
+    "reduced_features.py": "602b1bb73eb7fba86b46c6c134a9cf75510c9e0ab811e0c241d0f7502cb4324b"
+  },
+  "feature_schema_sha256": "67dd573b910bf0d3e313cb8ada99f07618847b2a7bc1da473f8339527139ee61",
+  "patience": 3,
+  "baseline_checkpoint_loaded": false,
+  "model": {
+    "node_features": 106,
+    "edge_features": 52,
+    "hidden": 32,
+    "dropout": 0.2
+  },
+  "seed": 42,
+  "epochs": 10,
+  "device": "cuda",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "gradient_accumulation_graphs": 4,
+  "class_weights": [
+    0.5950473546981812,
+    3.1302685737609863
+  ],
+  "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+  "graph_manifest_sha256": "7c63e5b8852d7e47685c71ef816cd05207922d0950042753632f039583944748",
+  "torch_version": "2.8.0+cu126"
+}

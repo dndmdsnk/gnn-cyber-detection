@@ -1,0 +1,164 @@
+{
+  "packets_scanned": 11551954,
+  "fixtures": [
+    {
+      "original_record": 330343,
+      "packets": {
+        "fwd": 13
+      },
+      "context_frame": 8190308,
+      "selected_frames": [
+        8190309,
+        8190310,
+        8190311,
+        8190312,
+        8190313,
+        8190314,
+        8190315,
+        8190316,
+        8190317,
+        8190318,
+        8190319,
+        8190320,
+        8190321
+      ],
+      "pcap_sha256": "1057802fa423ba98e90acf16d0cd1e96c16506ed2731f7028c77de240f272240"
+    },
+    {
+      "original_record": 315104,
+      "packets": {
+        "fwd": 13
+      },
+      "context_frame": 8192146,
+      "selected_frames": [
+        8192147,
+        8192148,
+        8192149,
+        8192150,
+        8192151,
+        8192152,
+        8192153,
+        8192154,
+        8192155,
+        8192156,
+        8192157,
+        8192158,
+        8192159
+      ],
+      "pcap_sha256": "a08ec336503bc03be94c628f5fd695492e1ffdc597068999a2a5a06c1b475254"
+    },
+    {
+      "original_record": 291185,
+      "packets": {
+        "fwd": 13
+      },
+      "context_frame": 8397176,
+      "selected_frames": [
+        8397281,
+        8397282,
+        8397283,
+        8397284,
+        8397285,
+        8397286,
+        8397287,
+        8397288,
+        8397289,
+        8397290,
+        8397291,
+        8397292,
+        8397293
+      ],
+      "pcap_sha256": "91eef829a586a0163b7aa2bbae2b04f8acda694e924a65fad24463a3ff9d7e9e"
+    },
+    {
+      "original_record": 261040,
+      "packets": {
+        "fwd": 2,
+        "bwd": 1
+      },
+      "context_frame": null,
+      "selected_frames": [
+        11211377,
+        11211378,
+        11211379
+      ],
+      "pcap_sha256": "86cbe2b298a289f5cd5523e6418640476fc76cdd24fcf33140d370af9a767e4a"
+    },
+    {
+      "original_record": 279402,
+      "packets": {
+        "fwd": 2,
+        "bwd": 3
+      },
+      "context_frame": null,
+      "selected_frames": [
+        11211380,
+        11211381,
+        11211382,
+        11211464,
+        11211465
+      ],
+      "pcap_sha256": "f4a812d29256b5d3df3ac57bc69243a61430aecab9a4b5e8e9328e19ac4276f8"
+    },
+    {
+      "original_record": 316009,
+      "packets": {
+        "fwd": 4,
+        "bwd": 1
+      },
+      "context_frame": null,
+      "selected_frames": [
+        9580227,
+        9580229,
+        9580750,
+        9581784,
+        9582360
+      ],
+      "pcap_sha256": "a40e3065c72769debcb93df272f78dbc6c884939014307107b94e416ad3e17d0"
+    },
+    {
+      "original_record": 345579,
+      "packets": {
+        "fwd": 1,
+        "bwd": 1
+      },
+      "context_frame": null,
+      "selected_frames": [
+        7691669,
+        7691670
+      ],
+      "pcap_sha256": "b93b86bbea607c82de52340f546b41bfd4c6fff575d3f59ca71124d9de70c9f0"
+    },
+    {
+      "original_record": 361950,
+      "packets": {
+        "fwd": 1,
+        "bwd": 1
+      },
+      "context_frame": null,
+      "selected_frames": [
+        7773030,
+        7773031
+      ],
+      "pcap_sha256": "9a8365789675f80b6c7d5b7ed9d41254535c0906415c2f92e959b41f2bbfffc1"
+    },
+    {
+      "original_record": 179463,
+      "packets": {
+        "fwd": 2,
+        "bwd": 1
+      },
+      "context_frame": null,
+      "selected_frames": [
+        9580261,
+        9580262,
+        9580357
+      ],
+      "pcap_sha256": "6b786befdbf0e96a5a39de6ab29b736bb307756b4b02d6466295fdab21dcf691"
+    }
+  ],
+  "capture_size": 10848634318,
+  "capture_sha256_recomputed": false,
+  "input_modified": false,
+  "scope": "Exact export bounds; preceding IPv4 TCP packet included for UDP header context. Bounded development fixtures, not full endpoint or window replay."
+}

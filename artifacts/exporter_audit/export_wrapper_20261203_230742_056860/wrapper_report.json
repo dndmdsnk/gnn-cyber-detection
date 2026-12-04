@@ -1,0 +1,36 @@
+{
+  "status": "fixture_export_and_accounting_passed",
+  "mode": "reviewed_fixture_export_wrapper",
+  "model_inference_performed": false,
+  "full_exporter_compatibility_established": false,
+  "flow_completeness_guaranteed": false,
+  "input_file": "D:\\gnn-cyber-detection\\tools\\CICFlowMeter_payload_candidate_v8\\fixtures\\padding_context.pcap",
+  "input_packets": 11406,
+  "accepted_packets": 8685,
+  "excluded_packets": 2721,
+  "exclusion_counts": {
+    "unsupported_ether_type": 775,
+    "unsupported_ipv4_protocol": 36,
+    "unsupported_ipv6": 1902,
+    "fragmented_ipv4": 8
+  },
+  "exported_flow_rows": 922,
+  "exported_flow_packets": 8516,
+  "omitted_single_packet_flows": 169,
+  "omitted_packets": 169,
+  "packet_accounting_passed": true,
+  "protocol_flow_counts": {
+    "6": 521,
+    "17": 401
+  },
+  "candidate_jar_sha256": "26c2fe08fc3aa818190034fe706eb54f895c31949533f6864914d6f1559d4852",
+  "input_sha256": "e4b7f2e33963bb591d2e2a4b093ba634af236f8b523c40f6e35d6c97a8225cf7",
+  "filtered_capture_sha256": "f7b0dbfeb50f2538320e479c2589f7d57811d6d1e5de144831a91834aa844ffd",
+  "export_directory": "D:\\gnn-cyber-detection\\artifacts\\exporter_audit\\export_wrapper_20261203_230742_056860\\export\\supported_export_20261203_230742_689625",
+  "limitations": [
+    "Only the reviewed small fixture is supported by wrapper v1.",
+    "Single-packet flows are omitted by the frozen exporter, not classified as benign.",
+    "Unsupported packets are excluded and logged; no fragment reassembly.",
+    "Historical payload-feature differences remain unresolved; no model inference."
+  ]
+}

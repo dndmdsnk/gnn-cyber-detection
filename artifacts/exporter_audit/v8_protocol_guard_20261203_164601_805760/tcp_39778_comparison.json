@@ -1,0 +1,54 @@
+{
+  "status": "payload_candidate_v8_regression_complete",
+  "candidate_jar_sha256": "26c2fe08fc3aa818190034fe706eb54f895c31949533f6864914d6f1559d4852",
+  "reference_flows": 1,
+  "summary": {
+    "model_features_match": 1
+  },
+  "by_protocol_and_duration": {
+    "6_long_tcp_development": {
+      "model_features_match": 1
+    }
+  },
+  "counts": {
+    "native_csv_rows": 10
+  },
+  "records": [
+    {
+      "original_record": 254659,
+      "protocol": 6,
+      "duration_group": "long_tcp_development",
+      "endpoints": [
+        "192.168.10.17",
+        39778,
+        "93.184.216.172",
+        443
+      ],
+      "matching_segments": 1,
+      "status": "model_features_match",
+      "feature_count": 75,
+      "exactly_equal_float32_features": 75,
+      "differences_beyond_tolerance": [],
+      "maximum_absolute_difference": 0.0,
+      "numeric_mismatches": [],
+      "candidate_start_epoch_us": "1499104017830149",
+      "candidate_end_epoch_us": "1499104137830124"
+    }
+  ],
+  "rtol": 1e-06,
+  "atol": 1e-06,
+  "matching_rule": "Unique exact directed endpoints, protocol, duration, forward/backward packet counts and payload-byte totals. Headers and remaining features are excluded from matching. Unmatched and ambiguous cases are not successes.",
+  "limitations": [
+    "All 127 references are development regressions for V7, including the former V6 independent sample; they are not an independent V7 holdout.",
+    "Deterministic stratified engineering sample, not a statistically representative sample or ML holdout.",
+    "Only uniquely aligned flows can be compared; do not ignore unmatched or ambiguous cases.",
+    "No full capture/window parity, node aggregation, prediction, IPv6 or fragmentation validation."
+  ],
+  "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+  "preprocessing_refitted": false,
+  "separate_candidate_built": true,
+  "existing_exporter_modified": false,
+  "independent_validation": false,
+  "model_inference_performed": false,
+  "full_exporter_compatibility_established": false
+}

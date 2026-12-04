@@ -1,0 +1,10 @@
+{
+  "model_type": "hybrid_gnn_reduced",
+  "checkpoint_sha256": "d2d91025ddb0e31cac034730c2aa638d4c95321e39bb003dbba34dfb42e2a8a4",
+  "feature_schema_sha256": "67dd573b910bf0d3e313cb8ada99f07618847b2a7bc1da473f8339527139ee61",
+  "parent_preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+  "threshold": 0.9845188856124878,
+  "comparison": ">=",
+  "selection_split": "validation",
+  "live_deployment_validated": false
+}

@@ -1,0 +1,34 @@
+import sys,struct,subprocess,json,ipaddress,contextlib,io
+from pathlib import Path
+base=Path('legacy_experiment/delivery/CICFlowMeter_legacy_candidate_v7').resolve();sys.path.insert(0,str(base))
+import compare_regression as compare
+from packet_audit_support import decode,MAGIC
+root=Path('payload_candidate_delivery/local_test').resolve();root.mkdir(exist_ok=True);classes=Path('legacy_experiment/test_v7/classes').resolve();config=json.loads(Path('upload/numeric_preprocessor.json').read_text());manifest=json.loads((base/'manifest.json').read_text())
+cp=':'.join(map(str,[classes,Path('legacy_experiment/test_classes_v2').resolve(),Path('long_flow_audit').resolve(),*[p.resolve() for p in Path('legacy_experiment/deps').glob('*.jar')]]))
+results=[]
+for task in manifest['tasks']:
+ lines=[];previous=None
+ with (base/'fixtures'/task['pcap']).open('rb') as h:
+  gh=h.read(24);order,res=MAGIC[gh[:4]]
+  while rh:=h.read(16):
+   sec,fraction,size,wire=struct.unpack(order+'IIII',rh);p=h.read(size);d,_=decode(p,set())
+   if d is None:continue
+   a,ap,b,bp,proto,header,payload=d
+   off=14;kind=struct.unpack_from('!H',p,12)[0]
+   while kind in (0x8100,0x88a8,0x9100):kind=struct.unpack_from('!H',p,off+2)[0];off+=4
+   t=off+(p[off]&15)*4
+   if proto==6:
+    previous=header;payload=int.from_bytes(p[off+2:off+4],'big')-(p[off]&15)*4-header;win=struct.unpack_from('!H',p,t+14)[0];flags=p[t+13]
+   else:
+    assert previous is not None;payload=int.from_bytes(p[t+4:t+6],'big')-8;header=previous;win=0;flags=0
+   lines.append('\t'.join(map(str,[sec*1000000+fraction*1000000//res,str(ipaddress.IPv4Address(a)),ap,str(ipaddress.IPv4Address(b)),bp,proto,payload,header,win,flags])))
+ tsv=root/(task['name']+'.tsv');tsv.write_text('\n'.join(lines)+'\n');csv=root/(task['name']+'.csv')
+ r=subprocess.run(['java','-cp',cp,'LongCoreCheck',str(tsv),str(csv)],capture_output=True,text=True);r.check_returncode()
+ refs=json.loads((base/'fixtures'/task['references']).read_text())
+ with contextlib.redirect_stdout(io.StringIO()):result=compare.compare(csv,refs,config)
+ print(task['name'],result['summary'],sum(r.get('exactly_equal_float32_features',0) for r in result['records']))
+ results.append({'task':task['name'],'comparison':result})
+
+
+(root/'regression_results.json').write_text(json.dumps(results,indent=2))
+print('DECLARED PAYLOAD EXPERIMENT COMPLETE; native PacketReader not executed')

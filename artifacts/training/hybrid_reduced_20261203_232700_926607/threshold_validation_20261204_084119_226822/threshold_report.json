@@ -1,0 +1,118 @@
+{
+  "model_type": "hybrid_gnn_reduced",
+  "checkpoint_epoch": 7,
+  "checkpoint_sha256": "d2d91025ddb0e31cac034730c2aa638d4c95321e39bb003dbba34dfb42e2a8a4",
+  "feature_schema_sha256": "67dd573b910bf0d3e313cb8ada99f07618847b2a7bc1da473f8339527139ee61",
+  "selection_split": "validation",
+  "rows": 458953,
+  "attack_rows": 2216,
+  "average_precision": 0.9797268210014283,
+  "roc_auc": 0.995486593474324,
+  "selection_rule": "Maximum validation binary F1; highest observed threshold on exact rational F1 ties; ATTACK when score >= threshold.",
+  "baseline_0_5": {
+    "threshold": 0.5,
+    "precision": 0.339881509198628,
+    "recall": 0.983754512635379,
+    "f1": 0.5052143684820394,
+    "false_positive_rate": 0.009270105115197587,
+    "predicted_attack_flows": 6414,
+    "confusion_matrix": [
+      [
+        452503,
+        4234
+      ],
+      [
+        36,
+        2180
+      ]
+    ],
+    "confusion_matrix_layout": "[[TN, FP], [FN, TP]]",
+    "per_original_label": {
+      "BENIGN": {
+        "rows": 456737,
+        "flagged_as_attack": 4234,
+        "not_flagged": 452503,
+        "false_positive_rate": 0.009270105115197587
+      },
+      "Infiltration": {
+        "rows": 36,
+        "flagged_as_attack": 0,
+        "not_flagged": 36,
+        "recall": 0.0
+      },
+      "Web Attack \u2013 Brute Force": {
+        "rows": 1507,
+        "flagged_as_attack": 1507,
+        "not_flagged": 0,
+        "recall": 1.0
+      },
+      "Web Attack \u2013 Sql Injection": {
+        "rows": 21,
+        "flagged_as_attack": 21,
+        "not_flagged": 0,
+        "recall": 1.0
+      },
+      "Web Attack \u2013 XSS": {
+        "rows": 652,
+        "flagged_as_attack": 652,
+        "not_flagged": 0,
+        "recall": 1.0
+      }
+    }
+  },
+  "selected": {
+    "threshold": 0.9845188856124878,
+    "precision": 0.9814298978644382,
+    "recall": 0.953971119133574,
+    "f1": 0.9675057208237986,
+    "false_positive_rate": 8.757775262350106e-05,
+    "predicted_attack_flows": 2154,
+    "confusion_matrix": [
+      [
+        456697,
+        40
+      ],
+      [
+        102,
+        2114
+      ]
+    ],
+    "confusion_matrix_layout": "[[TN, FP], [FN, TP]]",
+    "per_original_label": {
+      "BENIGN": {
+        "rows": 456737,
+        "flagged_as_attack": 40,
+        "not_flagged": 456697,
+        "false_positive_rate": 8.757775262350106e-05
+      },
+      "Infiltration": {
+        "rows": 36,
+        "flagged_as_attack": 0,
+        "not_flagged": 36,
+        "recall": 0.0
+      },
+      "Web Attack \u2013 Brute Force": {
+        "rows": 1507,
+        "flagged_as_attack": 1467,
+        "not_flagged": 40,
+        "recall": 0.973457199734572
+      },
+      "Web Attack \u2013 Sql Injection": {
+        "rows": 21,
+        "flagged_as_attack": 0,
+        "not_flagged": 21,
+        "recall": 0.0
+      },
+      "Web Attack \u2013 XSS": {
+        "rows": 652,
+        "flagged_as_attack": 647,
+        "not_flagged": 5,
+        "recall": 0.9923312883435583
+      }
+    }
+  },
+  "test_split_evaluated": false,
+  "optimizer_updates": 0,
+  "full_exporter_compatibility_established": false,
+  "decision_policy_sha256": "270b2483e8280b118a897df1155fba85e98b9e44be29f84c027fba58c306c575"
+}

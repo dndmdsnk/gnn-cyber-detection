@@ -1,0 +1,28 @@
+{
+  "status": "reference_selection_frozen",
+  "reference_count": 24,
+  "selection_seed": "reduced-52-tuesday-endpoint-selection-v1",
+  "strata": "4 endpoint pairs per TCP/UDP and duration group: under 1 second, 1 to under 60 seconds, 60 to 120 seconds",
+  "source_csv_sha256": "ae9c88e10c41a8eb1ff454ae98bc513454925097d0b0b57180f94e79de445815",
+  "feature_schema_sha256": "67dd573b910bf0d3e313cb8ada99f07618847b2a7bc1da473f8339527139ee61",
+  "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+  "selected_references_sha256": "a21caf1d7130aff8c2af04c117a617787df832e410b86e87b7a99dfc5997c032",
+  "excluded_development_endpoint_pairs": 158,
+  "overlap_with_development_endpoints": 0,
+  "selection_counts": {
+    "original_records": 445909,
+    "eligible_6_under_1_second": 153798,
+    "eligible_6_1_to_under_60_seconds": 55504,
+    "eligible_6_60_to_120_seconds": 36448,
+    "eligible_17_60_to_120_seconds": 5121,
+    "previously_used_endpoint_records_excluded": 1096,
+    "eligible_17_under_1_second": 186700,
+    "eligible_17_1_to_under_60_seconds": 6909,
+    "ineligible_core": 17
+  },
+  "export_performed": false,
+  "model_inference_performed": false,
+  "full_exporter_compatibility_established": false,
+  "scope": "Endpoint pairs excluded from bundled Monday development/selection references and nine Tuesday payload examples. Tuesday was previously inspected in whole-day audits; this is a fixed prospective fixture check, not a wholly untouched dataset or ML holdout.",
+  "next_step": "Extract packets for these fixed endpoint pairs, preserve needed UDP context, inspect fragmentation, run frozen guard and compare retained features. Do not replace references based on results."
+}

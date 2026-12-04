@@ -1,0 +1,57 @@
+{
+  "python_tests_passed": 6,
+  "python_syntax": "passed",
+  "native_windows_execution": "pending",
+  "new_java_source_compilation": "pending Windows JDK 8",
+  "local_core_method": "Existing V7 Java FlowGenerator/BasicFlow; Python-decoded declared payload lengths. Does not execute changed PacketReader.",
+  "monday_references": 127,
+  "exact_75_feature_matches": 96,
+  "strict_core_unmatched": 31,
+  "full_compatibility_established": false,
+  "tasks": [
+    {
+      "task": "v5_failed_audit_regression",
+      "summary": {
+        "model_features_match": 35,
+        "unmatched": 13
+      }
+    },
+    {
+      "task": "previous_udp_development",
+      "summary": {
+        "model_features_match": 25
+      }
+    },
+    {
+      "task": "previous_short_tcp",
+      "summary": {
+        "unmatched": 2
+      }
+    },
+    {
+      "task": "tcp_60537",
+      "summary": {
+        "unmatched": 1
+      }
+    },
+    {
+      "task": "tcp_39778",
+      "summary": {
+        "model_features_match": 1
+      }
+    },
+    {
+      "task": "v6_holdout_now_regression",
+      "summary": {
+        "model_features_match": 36,
+        "unmatched": 12
+      }
+    },
+    {
+      "task": "udp_padding_development",
+      "summary": {
+        "unmatched": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "status": "payload_candidate_v8_regression_complete",
+  "candidate_jar_sha256": "d6918ee8c29aec2185d50c656f38f9e58b756892fb31943d80791b0a07e2ef7d",
+  "reference_flows": 1,
+  "summary": {
+    "unmatched": 1
+  },
+  "by_protocol_and_duration": {
+    "6_long_tcp_development": {
+      "unmatched": 1
+    }
+  },
+  "counts": {
+    "native_csv_rows": 12
+  },
+  "records": [
+    {
+      "original_record": 170343,
+      "protocol": 6,
+      "duration_group": "long_tcp_development",
+      "endpoints": [
+        "192.168.10.19",
+        60537,
+        "212.77.101.100",
+        443
+      ],
+      "matching_segments": 0,
+      "status": "unmatched",
+      "candidate_start_end_us": []
+    }
+  ],
+  "rtol": 1e-06,
+  "atol": 1e-06,
+  "matching_rule": "Unique exact directed endpoints, protocol, duration, forward/backward packet counts and payload-byte totals. Headers and remaining features are excluded from matching. Unmatched and ambiguous cases are not successes.",
+  "limitations": [
+    "All 127 references are development regressions for V7, including the former V6 independent sample; they are not an independent V7 holdout.",
+    "Deterministic stratified engineering sample, not a statistically representative sample or ML holdout.",
+    "Only uniquely aligned flows can be compared; do not ignore unmatched or ambiguous cases.",
+    "No full capture/window parity, node aggregation, prediction, IPv6 or fragmentation validation."
+  ],
+  "preprocessor_sha256": "9aa9347334324d48bed0cdd22249dea2c9f876c7798aec2de7d98b11c525b4d6",
+  "preprocessing_refitted": false,
+  "separate_candidate_built": true,
+  "existing_exporter_modified": false,
+  "independent_validation": false,
+  "model_inference_performed": false,
+  "full_exporter_compatibility_established": false,
+  "fragment_fallback_logged": false,
+  "profile": "payload_candidate_v8",
+  "native_csv_sha256": "93a55e573606a295ed3bc28375fe78d8afae2998aed49304b15f26c5d65e6262",
+  "fixture_sha256": "4608bd40f5259c200a17e521b021a4bb48eec41fdae92824588bf686edb5ed4a"
+}
